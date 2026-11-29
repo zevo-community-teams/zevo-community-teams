@@ -14,7 +14,7 @@
 
 ---
 
-## The Kohen HaGadol Alaia Beni Tisiba
+## The Kohen Ha Gadol Alaia Beni Tisiba
 
 ---
 
