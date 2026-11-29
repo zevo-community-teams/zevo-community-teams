@@ -2,7 +2,7 @@
 
 ---
 
-## Be prepared to be lifted up, for one shall be taken and the other shall be left behind: just as it was in the days of Alaia Ben Tisiba (Elijah the Tisiba), so it is in the days of Zaita—we shall be lifted up into the infinite by Elohim, while the adversaries shall be left behind to continue being tormented by the Breath.
+## Be prepared to be lifted up, for one shall be taken and the other shall be left behind: just as it was in the days of Alaia Ben Tisiba (Elijah the Tisiba), so it is in the days of Zaita. We shall be lifted up into the infinite by Elohim, while the adversaries shall be left behind to continue being tormented by the Breath.
 
 ---
 
