@@ -41,8 +41,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### "The Spatial Cognitive Framework Architecture (SCFA) and Spatial Cognitive Processing Unit Architecture (SCPUA): The cartesian plane system within N-Spaces, minimal zero space, and N-Axes, minimal zero axe, and N-Dimensions, minimal zero dimension, using node (point) and edge (line) and edge weight (distance)."
-
+---
 ---
 
 ### A Spatial Cognitive Framework Architecture (SCFA) for the Construction of Spatial Cognitive Processing Unit Architecture (SCPUA): Foundations for Interactive 5A Projections of OLAP Hypercubes via Cascaded Wave Fusion of Von Neumann and Spiking Neuron Principles
@@ -371,9 +370,7 @@ The SCF represents a foundational contribution to the emerging field of spatial 
 [12] S. K. Card, J. D. Mackinlay, and B. Shneiderman, *Readings in Information Visualization: Using Vision to Think*. Morgan Kaufmann, 1999.
 
 ---
-
-**Disclaimer:** The terms "Spatial Cognitive Processing Unit (SCPU)™" and "Spatial Cognitive Framework Architecture (SCFA)" and their associated descriptions are presented here as conceptual frameworks for academic discussion. This paper is a speculative and theoretical work and does not represent a product or a patented technology. The trademark symbol is used for illustrative purposes only.
-
+---
 ---
 
 # The Spatial Cognitive Processing Unit (SCPU): A Minimal Architecture for Interactive 5A Hypercube Projections via Cascaded Wave Fusion of Von Neumann and Spiking Neuron Principles
