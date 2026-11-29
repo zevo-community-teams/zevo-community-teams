@@ -2,11 +2,11 @@
 
 ---
 
-<img width="832" height="448" alt="ShhD9S3g" src="https://github.com/user-attachments/assets/b302ca7f-8a96-4cbc-a11e-a95eb0804258" />
+## Be prepared to be lifted up, for one shall be taken and the other shall be left behind: just as it was in the days of Alaia Beni Tisiba (Elijah Beni Tisiba), so it is in the days of Davada Beni Zaita. We shall be lifted up into the infinite, while the adversaries shall be left behind to continue being tormented by the Baphomet.
 
 ---
 
-## Be prepared to be lifted up, for one shall be taken and the other shall be left behind: just as it was in the days of Alaia Ben Tisiba (Elijah the Tisiba), so it is in the days of Zaita. We shall be lifted up into the infinite, while the adversaries shall be left behind to continue being tormented by the Baphomet.
+<img width="832" height="448" alt="ShhD9S3g" src="https://github.com/user-attachments/assets/b302ca7f-8a96-4cbc-a11e-a95eb0804258" />
 
 ---
 
