@@ -2,7 +2,7 @@
 
 ---
 
-## Be prepared to be lifted up, for one shall be taken and the other shall be left behind: just as it was in the days of Alaia Ben Tisiba (Elijah the Tisiba), so it is in the days of Zaita. We shall be lifted up into the infinite by Elohim, while the adversaries shall be left behind to continue being tormented by the Breath.
+## Be prepared to be lifted up, for one shall be taken and the other shall be left behind: just as it was in the days of Alaia Ben Tisiba (Elijah the Tisiba), so it is in the days of Zaita. We shall be lifted up into the infinite, while the adversaries shall be left behind to continue being tormented by the Baphomet.
 
 ---
 
@@ -15,6 +15,10 @@
 ---
 
 ## The Kohen Ha Gadol Alaia Beni Tisiba
+
+---
+
+<img width="832" height="448" alt="ZZLkQLBU" src="https://github.com/user-attachments/assets/da8dd4b3-10f1-458b-8a80-7c2a867bdc60" />
 
 ---
 
