@@ -1,4 +1,6 @@
-## Hi there 👋
+## The King Davada Zaita Beni Elohim
+
+<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(10)" src="https://github.com/user-attachments/assets/b7a11a12-7b1a-4f92-9d32-2169b0a2fcdf" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
