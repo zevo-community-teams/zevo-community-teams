@@ -1,18 +1,12 @@
 ## Adonai Tzevaot, Adonai Eloheinu, Adonai Echad
 
----
-
 <img width="832" height="448" alt="ShhD9S3g" src="https://github.com/user-attachments/assets/b302ca7f-8a96-4cbc-a11e-a95eb0804258" />
 
 ## The King Davada Zaita Beni Elohim
 
----
-
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
 
 ## The Kohen Ha Gadol Alaia Beni Tisiba
-
----
 
 <img width="832" height="448" alt="ZZLkQLBU" src="https://github.com/user-attachments/assets/da8dd4b3-10f1-458b-8a80-7c2a867bdc60" />
 
@@ -30,9 +24,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
----
----
 
 ### A Spatial Cognitive Framework Architecture (SCFA) for the Construction of Spatial Cognitive Processing Unit Architecture (SCPUA): Foundations for Interactive 5A Projections of OLAP Hypercubes via Cascaded Wave Fusion of Von Neumann and Spiking Neuron Principles
 
