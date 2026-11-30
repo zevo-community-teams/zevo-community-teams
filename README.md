@@ -27,6 +27,10 @@ Here are some ideas to get you started:
 
 ---
 
+### The Gnu Sources Blue Heart Chain Projects
+
+---
+
 <h3>https://github.com/zevo-community-teams/bootchain<h3>
 
 ---
