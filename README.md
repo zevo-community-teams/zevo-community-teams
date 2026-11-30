@@ -27,7 +27,7 @@ Here are some ideas to get you started:
 
 ---
 
-### The Gnu Sources Blue Heart Chain Projects
+### The Gnu Sources Blue Student Heart Chain Projects
 
 ---
 
