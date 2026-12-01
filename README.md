@@ -19,6 +19,743 @@ Here are some ideas to get you started:
 
 ---
 
+# Zevo Cognitive Spiking Real Time Operation System For Autonomous Driver Synthesis 
+
+```text 
+
+# ============================================================
+# AMD Complete Hardware Device Manifest
+# Generated: 2026-11-22 10:08:56
+# Hostname:  Zevo Spinking
+# Kernel:    7.3.4-100.fc43.x86_64
+# Arch:      Amd Mendocino x86_64
+# ============================================================
+
+ZEVO_SIGNATURE=0x5A45564F
+VERSION=2.3
+
+# ============================================================
+# CPU — Platform & Virtualization/Security Flags
+# ============================================================
+CPU_MODEL=AMD Ryzen 5 7520U with Radeon Graphics
+CPU_CORES=8
+CPU_SME=NO
+CPU_SEV=NO
+CPU_AVX2=YES
+CPU_FMA=YES
+
+# ============================================================
+# PCI DEVICES
+# ============================================================
+
+[PCI_DEVICE]
+BDF=0000:00:00.0
+VENDOR=0x1022
+DEVICE=0x14b5
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h PCIe Root Complex (rev 02)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:00.2
+VENDOR=0x1022
+DEVICE=0x14b6
+CLASS=0x080600
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h IOMMU
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=25
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:01.0
+VENDOR=0x1022
+DEVICE=0x14b7
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h PCIe Dummy Host Bridge (rev 02)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:02.0
+VENDOR=0x1022
+DEVICE=0x14b7
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h PCIe Dummy Host Bridge (rev 02)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:02.2
+VENDOR=0x1022
+DEVICE=0x14ba
+CLASS=0x060400
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h PCIe GPP Bridge (rev 02)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=33
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=pcieport
+
+[PCI_DEVICE]
+BDF=0000:00:02.3
+VENDOR=0x1022
+DEVICE=0x14ba
+CLASS=0x060400
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h PCIe GPP Bridge (rev 02)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=34
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=pcieport
+
+[PCI_DEVICE]
+BDF=0000:00:02.4
+VENDOR=0x1022
+DEVICE=0x14ba
+CLASS=0x060400
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h PCIe GPP Bridge (rev 02)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=35
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=pcieport
+
+[PCI_DEVICE]
+BDF=0000:00:08.0
+VENDOR=0x1022
+DEVICE=0x14b7
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h PCIe Dummy Host Bridge (rev 02)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:08.1
+VENDOR=0x1022
+DEVICE=0x14b9
+CLASS=0x060400
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h Internal PCIe GPP Bridge
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=36
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=pcieport
+
+[PCI_DEVICE]
+BDF=0000:00:08.3
+VENDOR=0x1022
+DEVICE=0x14b9
+CLASS=0x060400
+NAME=Advanced Micro Devices, Inc. [AMD] Family 17h-19h Internal PCIe GPP Bridge
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=37
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=pcieport
+
+[PCI_DEVICE]
+BDF=0000:00:14.0
+VENDOR=0x1022
+DEVICE=0x790b
+CLASS=0x0c0500
+NAME=Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller (rev 71)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=piix4_smbus
+
+[PCI_DEVICE]
+BDF=0000:00:14.3
+VENDOR=0x1022
+DEVICE=0x790e
+CLASS=0x060100
+NAME=Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge (rev 51)
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:18.0
+VENDOR=0x1022
+DEVICE=0x1724
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1724
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:18.1
+VENDOR=0x1022
+DEVICE=0x1725
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1725
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:18.2
+VENDOR=0x1022
+DEVICE=0x1726
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1726
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:18.3
+VENDOR=0x1022
+DEVICE=0x1727
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1727
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=k10temp
+
+[PCI_DEVICE]
+BDF=0000:00:18.4
+VENDOR=0x1022
+DEVICE=0x1728
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1728
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:18.5
+VENDOR=0x1022
+DEVICE=0x1729
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1729
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:18.6
+VENDOR=0x1022
+DEVICE=0x172a
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 172a
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:00:18.7
+VENDOR=0x1022
+DEVICE=0x172b
+CLASS=0x060000
+NAME=Advanced Micro Devices, Inc. [AMD] Device 172b
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=0
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=none
+
+[PCI_DEVICE]
+BDF=0000:01:00.0
+VENDOR=0x1c5c
+DEVICE=0x1d59
+CLASS=0x010802
+NAME=SK hynix BC901 NVMe Solid State Drive (DRAM-less) (rev 03)
+BAR0=0x00000000c0700000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=70
+VIRTIO_DRIVER=virtio-blk
+KERNEL_DRIVER=nvme
+
+[PCI_DEVICE]
+BDF=0000:02:00.0
+VENDOR=0x10ec
+DEVICE=0xc822
+CLASS=0x028000
+NAME=Realtek Semiconductor Co., Ltd. RTL8822CE 802.11ac PCIe Wireless Network Adapter
+BAR0=0x0000000000002000
+BAR1=0x0000000000000000
+BAR2=0x00000000c0600000
+IRQ=84
+VIRTIO_DRIVER=virtio-net
+KERNEL_DRIVER=rtw88_8822ce
+
+[PCI_DEVICE]
+BDF=0000:03:00.0
+VENDOR=0x10ec
+DEVICE=0x522a
+CLASS=0xff0000
+NAME=Realtek Semiconductor Co., Ltd. RTS522A PCI Express Card Reader (rev 01)
+BAR0=0x00000000c0500000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=68
+VIRTIO_DRIVER=none
+KERNEL_DRIVER=rtsx_pci
+
+[PCI_DEVICE]
+BDF=0000:04:00.0
+VENDOR=0x1002
+DEVICE=0x1506
+CLASS=0x030000
+NAME=Advanced Micro Devices, Inc. [AMD/ATI] Mendocino [Radeon 610M] (rev c1)
+BAR0=0x0000007ce0000000
+BAR1=0x0000000000000000
+BAR2=0x0000007cf0000000
+IRQ=47
+VIRTIO_DRIVER=virtio-gpu
+KERNEL_DRIVER=amdgpu
+
+[PCI_DEVICE]
+BDF=0000:04:00.1
+VENDOR=0x1002
+DEVICE=0x1640
+CLASS=0x040300
+NAME=Advanced Micro Devices, Inc. [AMD/ATI] Radeon High Definition Audio Controller
+BAR0=0x00000000c04c8000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=82
+VIRTIO_DRIVER=virtio-sound
+KERNEL_DRIVER=snd_hda_intel
+
+[PCI_DEVICE]
+BDF=0000:04:00.2
+VENDOR=0x1022
+DEVICE=0x1649
+CLASS=0x108000
+NAME=Advanced Micro Devices, Inc. [AMD] Family 19h PSP/CCP
+BAR0=0x0000000000000000
+BAR1=0x0000000000000000
+BAR2=0x00000000c0300000
+IRQ=24
+VIRTIO_DRIVER=virtio-rng
+KERNEL_DRIVER=ccp
+
+[PCI_DEVICE]
+BDF=0000:04:00.3
+VENDOR=0x1022
+DEVICE=0x1503
+CLASS=0x0c0330
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1503
+BAR0=0x00000000c0100000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=38
+VIRTIO_DRIVER=virtio-usb-xhci
+KERNEL_DRIVER=xhci_hcd
+
+[PCI_DEVICE]
+BDF=0000:04:00.4
+VENDOR=0x1022
+DEVICE=0x1504
+CLASS=0x0c0330
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1504
+BAR0=0x00000000c0200000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=47
+VIRTIO_DRIVER=virtio-usb-xhci
+KERNEL_DRIVER=xhci_hcd
+
+[PCI_DEVICE]
+BDF=0000:04:00.5
+VENDOR=0x1022
+DEVICE=0x15e2
+CLASS=0x048000
+NAME=Advanced Micro Devices, Inc. [AMD] Audio Coprocessor (rev 6f)
+BAR0=0x00000000c0480000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=81
+VIRTIO_DRIVER=virtio-sound
+KERNEL_DRIVER=snd_pci_acp6x
+
+[PCI_DEVICE]
+BDF=0000:04:00.6
+VENDOR=0x1022
+DEVICE=0x15e3
+CLASS=0x040300
+NAME=Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller
+BAR0=0x00000000c04c0000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=83
+VIRTIO_DRIVER=virtio-sound
+KERNEL_DRIVER=snd_hda_intel
+
+[PCI_DEVICE]
+BDF=0000:05:00.0
+VENDOR=0x1022
+DEVICE=0x1505
+CLASS=0x0c0330
+NAME=Advanced Micro Devices, Inc. [AMD] Device 1505
+BAR0=0x00000000c0000000
+BAR1=0x0000000000000000
+BAR2=0x0000000000000000
+IRQ=56
+VIRTIO_DRIVER=virtio-usb-xhci
+KERNEL_DRIVER=xhci_hcd
+
+# ============================================================
+# USB DEVICES
+# ============================================================
+
+[USB_DEVICE]
+VENDOR=0x0bda
+PRODUCT=0xc123
+CLASS=0xe0
+SPEED=12
+MANUFACTURER=Realtek
+PRODUCT_NAME=Bluetooth Radio
+KERNEL_DRIVER=usb
+
+[USB_DEVICE]
+VENDOR=0x17ef
+PRODUCT=0x6118
+CLASS=0x00
+SPEED=12
+MANUFACTURER=Lenovo
+PRODUCT_NAME=Lenovo USB-A Unified Pairing Receiver
+KERNEL_DRIVER=usb
+
+[USB_DEVICE]
+VENDOR=0x174f
+PRODUCT=0x2465
+CLASS=0xef
+SPEED=480
+MANUFACTURER=Unknown
+PRODUCT_NAME=Integrated Camera
+KERNEL_DRIVER=usb
+
+[USB_DEVICE]
+VENDOR=0x1d6b
+PRODUCT=0x0002
+CLASS=0x09
+SPEED=480
+MANUFACTURER=Linux 7.3.4-100.fc43.x86_64 xhci-hcd
+PRODUCT_NAME=xHCI Host Controller
+KERNEL_DRIVER=usb
+
+[USB_DEVICE]
+VENDOR=0x1d6b
+PRODUCT=0x0003
+CLASS=0x09
+SPEED=10000
+MANUFACTURER=Linux 7.3.4-100.fc43.x86_64 xhci-hcd
+PRODUCT_NAME=xHCI Host Controller
+KERNEL_DRIVER=usb
+
+[USB_DEVICE]
+VENDOR=0x1d6b
+PRODUCT=0x0002
+CLASS=0x09
+SPEED=480
+MANUFACTURER=Linux 7.3.4-100.fc43.x86_64 xhci-hcd
+PRODUCT_NAME=xHCI Host Controller
+KERNEL_DRIVER=usb
+
+[USB_DEVICE]
+VENDOR=0x1d6b
+PRODUCT=0x0003
+CLASS=0x09
+SPEED=10000
+MANUFACTURER=Linux 7.3.4-100.fc43.x86_64 xhci-hcd
+PRODUCT_NAME=xHCI Host Controller
+KERNEL_DRIVER=usb
+
+[USB_DEVICE]
+VENDOR=0x1d6b
+PRODUCT=0x0002
+CLASS=0x09
+SPEED=480
+MANUFACTURER=Linux 7.3.4-100.fc43.x86_64 xhci-hcd
+PRODUCT_NAME=xHCI Host Controller
+KERNEL_DRIVER=usb
+
+# ============================================================
+# USB INTERFACES (Camera, HID, Audio, Bluetooth)
+# ============================================================
+
+[USB_INTERFACE]
+DEVICE=1-2:1.0
+CLASS=0xe0
+SUBCLASS=0x01
+PROTOCOL=0x01
+VIRTIO_DRIVER=virtio-bluetooth
+KERNEL_DRIVER=btusb
+
+[USB_INTERFACE]
+DEVICE=1-2:1.1
+CLASS=0xe0
+SUBCLASS=0x01
+PROTOCOL=0x01
+VIRTIO_DRIVER=virtio-bluetooth
+KERNEL_DRIVER=btusb
+
+[USB_INTERFACE]
+DEVICE=3-2:1.0
+CLASS=0x03
+SUBCLASS=0x01
+PROTOCOL=0x01
+VIRTIO_DRIVER=virtio-hid
+KERNEL_DRIVER=usbhid
+
+[USB_INTERFACE]
+DEVICE=3-2:1.1
+CLASS=0x03
+SUBCLASS=0x01
+PROTOCOL=0x02
+VIRTIO_DRIVER=virtio-hid
+KERNEL_DRIVER=usbhid
+
+[USB_INTERFACE]
+DEVICE=3-2:1.2
+CLASS=0x03
+SUBCLASS=0x01
+PROTOCOL=0x02
+VIRTIO_DRIVER=virtio-hid
+KERNEL_DRIVER=usbhid
+
+[USB_INTERFACE]
+DEVICE=3-2:1.3
+CLASS=0x03
+SUBCLASS=0x01
+PROTOCOL=0x02
+VIRTIO_DRIVER=virtio-hid
+KERNEL_DRIVER=usbhid
+
+[USB_INTERFACE]
+DEVICE=5-1:1.0
+CLASS=0x0e
+SUBCLASS=0x01
+PROTOCOL=0x00
+VIRTIO_DRIVER=virtio-camera
+KERNEL_DRIVER=uvcvideo
+
+[USB_INTERFACE]
+DEVICE=5-1:1.1
+CLASS=0x0e
+SUBCLASS=0x02
+PROTOCOL=0x00
+VIRTIO_DRIVER=virtio-camera
+KERNEL_DRIVER=uvcvideo
+
+# ============================================================
+# I2C / SMBus DEVICES
+# ============================================================
+
+[I2C_ADAPTER]
+BUS=i2c-0
+NAME=Synopsys DesignWare I2C adapter
+
+[I2C_ADAPTER]
+BUS=i2c-1
+NAME=Synopsys DesignWare I2C adapter
+
+[I2C_ADAPTER]
+BUS=i2c-10
+NAME=SMBus PIIX4 adapter port 2 at 0b00
+
+[I2C_ADAPTER]
+BUS=i2c-11
+NAME=SMBus PIIX4 adapter port 1 at 0b20
+
+[I2C_ADAPTER]
+BUS=i2c-2
+NAME=AMDGPU DM i2c hw bus 0
+
+[I2C_ADAPTER]
+BUS=i2c-3
+NAME=AMDGPU DM i2c hw bus 1
+
+[I2C_ADAPTER]
+BUS=i2c-4
+NAME=AMDGPU DM i2c hw bus 2
+
+[I2C_ADAPTER]
+BUS=i2c-5
+NAME=AMDGPU DM i2c hw bus 3
+
+[I2C_ADAPTER]
+BUS=i2c-6
+NAME=AMDGPU DM aux hw bus 0
+
+[I2C_ADAPTER]
+BUS=i2c-7
+NAME=AMDGPU DM aux hw bus 2
+
+[I2C_ADAPTER]
+BUS=i2c-8
+NAME=AMDGPU DM aux hw bus 3
+
+[I2C_ADAPTER]
+BUS=i2c-9
+NAME=SMBus PIIX4 adapter port 0 at 0b00
+
+[I2C_ADAPTER]
+BUS=i2c-ELAN06FA:00
+NAME=ELAN06FA:00
+
+# ============================================================
+# INPUT DEVICES
+# ============================================================
+
+[INPUT_DEVICE]
+NAME=Power Button
+PHYS=PNP0C0C/button/input0
+TYPE=keyboard
+VIRTIO_DRIVER=virtio-input-keyboard
+
+[INPUT_DEVICE]
+NAME=Video Bus
+PHYS=LNXVIDEO/video/input0
+TYPE=keyboard
+VIRTIO_DRIVER=virtio-input-keyboard
+
+[INPUT_DEVICE]
+NAME=ELAN06FA:00 04F3:31BE Mouse
+PHYS=i2c-ELAN06FA:00
+TYPE=mouse
+VIRTIO_DRIVER=virtio-input-mouse
+
+[INPUT_DEVICE]
+NAME=ELAN06FA:00 04F3:31BE Touchpad
+PHYS=i2c-ELAN06FA:00
+TYPE=touchpad
+VIRTIO_DRIVER=virtio-input-touchpad
+
+[INPUT_DEVICE]
+NAME=Ideapad extra buttons
+PHYS=ideapad/input0
+TYPE=keyboard
+VIRTIO_DRIVER=virtio-input-keyboard
+
+[INPUT_DEVICE]
+NAME=AT Translated Set 2 keyboard
+PHYS=isa0060/serio0/input0
+TYPE=keyboard
+VIRTIO_DRIVER=virtio-input-keyboard
+
+[INPUT_DEVICE]
+NAME=Lenovo Lenovo USB-A Unified Pairing Receiver
+PHYS=usb-0000:04:00.4-2/input0
+TYPE=touchpad
+VIRTIO_DRIVER=virtio-input-touchpad
+
+[INPUT_DEVICE]
+NAME=Lenovo Lenovo USB-A Unified Pairing Receiver
+PHYS=usb-0000:04:00.4-2/input1
+TYPE=touchpad
+VIRTIO_DRIVER=virtio-input-touchpad
+
+[INPUT_DEVICE]
+NAME=Lenovo Lenovo USB-A Unified Pairing Receiver Consumer Control
+PHYS=usb-0000:04:00.4-2/input2
+TYPE=touchpad
+VIRTIO_DRIVER=virtio-input-touchpad
+
+[INPUT_DEVICE]
+NAME=Lenovo Lenovo USB-A Unified Pairing Receiver System Control
+PHYS=usb-0000:04:00.4-2/input2
+TYPE=keyboard
+VIRTIO_DRIVER=virtio-input-keyboard
+
+# ============================================================
+# DMI / SMBIOS SYSTEM INFORMATION
+# ============================================================
+
+DMI_SYS_VENDOR=LENOVO
+DMI_PRODUCT=82X5
+DMI_VERSION=IdeaPad 1 15AMN7
+DMI_BIOS=KSCN35WW
+
+# ============================================================
+# MANIFEST SUMMARY
+# ============================================================
+
+TOTAL_PCI_DEVICES=31
+TOTAL_USB_DEVICES=8
+TOTAL_VDS_DRIVERS=12
+
+# ============================================================
+# RECOMMENDED VDS SYNTHETIC DRIVERS
+# ============================================================
+
+[VDS-DRIVER] virtio-bluetooth — Bluetooth Radio
+[VDS-DRIVER] virtio-gpu — Graphics (GPU/Framebuffer)
+[VDS-DRIVER] virtio-input-mouse — Input (Mouse)
+[VDS-DRIVER] virtio-hid — HID (Keyboard/Mouse)
+[VDS-DRIVER] virtio-sound — Audio (HD Audio/Sound Card)
+[VDS-DRIVER] virtio-input-keyboard — Input (Keyboard)
+[VDS-DRIVER] virtio-camera — Camera (Webcam/Imaging)
+[VDS-DRIVER] virtio-usb-xhci — USB Host Controller
+[VDS-DRIVER] virtio-rng — Entropy (PSP/RNG)
+[VDS-DRIVER] virtio-input-touchpad — Input (Touchpad)
+[VDS-DRIVER] virtio-blk — Block storage (NVMe/SSD)
+[VDS-DRIVER] virtio-net — Network (WiFi/Ethernet)
+
+# ============================================================
+# END OF COMPLETE HARDWARE MANIFEST
+# ============================================================
+
+```
+---
+
 ### The Gnu Sources Blue Student Heart Chain Projects
 
 ---
