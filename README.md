@@ -504,7 +504,3 @@ The SCPU represents a significant step towards creating cognitive computing syst
 [5] J. Von Neumann, "First draft of a report on the EDVAC," *IEEE Annals of the History of Computing*, vol. 15, no. 4, pp. 27-75, 1993.
 
 ---
-
-**Disclaimer:** The terms "Spatial Cognitive Processing Unit (SCPU)™" and its associated description are presented here as a conceptual framework for academic discussion. This paper is a speculative and theoretical work and does not represent a product or a patented technology. The trademark symbol is used for illustrative purposes only.
-
----
