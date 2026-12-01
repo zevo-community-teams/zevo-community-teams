@@ -1,6 +1,6 @@
 # Zevo Sport Spiking 
 
-<img width="832" height="448" alt="aSCqhIM1" src="https://github.com/user-attachments/assets/a13dbf24-6630-4819-b054-5c7c91fbe509" />
+<img width="832" height="448" alt="czdAUwgB" src="https://github.com/user-attachments/assets/d28574d6-0760-49e0-a6a7-4d2f6f63b65d" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
