@@ -1,4 +1,4 @@
-## Se a questao fosse comigo eu ja teria removido o bandido da cadeira do bicho, pois quem favorece macaco pode ser derrubado do galho, cortado a raiz do diabo, com a forca do povo do bairro. Ate o fim desta rodada muita gente vai se aposentar sem ter direito a nada, vai sentar na cabada. AHAHAHA
+## Se a questao fosse comigo eu ja teria removido o bandido da cadeira do bicho, pois quem favorece macaco pode ser derrubado do galho, cortado a raiz do diabo, com a forca do povo do bairro. Ate o fim desta rodada muita gente vai se aposentada sem ter direito a nada, vai sentar na cabada. AHAHAHA
 
 ---
 
