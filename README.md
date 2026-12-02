@@ -220,7 +220,6 @@ Byte dump of Entry 0:
 ```text
 0000: 01 00 00 00 49 42 4D 20 50 43 20 42 49 4F 53 20  |....IBM PC BIOS |
 0010: 20 20 20 20 20 20 20 20 20 20 20 20 7B 98 55 AA  |            {.U.|
-
 ```
 
 *(Here `7B 98` in memory is little-endian `987B` hex; summing all sixteen 16-bit words yields `0000` mod `10000` hex.)*
