@@ -1,4 +1,4 @@
-## Vergonha Nacional - Para favorecer macaco no calor do bafo termine mais cedo o intervalo, para piada a solucao da macacada federal.
+## Vergonha Nacional - Para favorecer macaco no calor do bafo termine mais cedo o intervalo, para ser piada para a macacada federaliza.
 
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
