@@ -1,4 +1,4 @@
-## Vergonha Nacional - Para favorecer macaco no calor do bafo termine mais cedo o intervalo, para ser piada para a macacada federalizada. Ventilador em sala de aula, merenda escolar ??? vixe de ser para luxar a politica da picaretagem do bafo ainda bem que nao do coronelado queimado, amanha mesmo a vergonha economica da saude e educacao acabava com a morte do negao na questao.
+## Vergonha Nacional - Para favorecer macaco no calor do bafo termine mais cedo o intervalo, para ser piada para a macacada federalizada. Ventilador em sala de aula, merenda escolar ??? vixe de ser para luxar a politica da picaretagem do bafo ainda bem que nao do coronelado queimado, amanha mesmo a vergonha economica da saude e educacao acabava com a morte do negao na questao. Tirado foi sacrementado por que ponto de vista diference por ser do lado do nato.
 
 ## Se eu fosse o cmt do exercito a amanha ele era um homem morto na historia da questao do nato.
 
