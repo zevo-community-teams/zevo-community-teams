@@ -1,6 +1,6 @@
 # Hi everyone, I’ve come to play and I’ve brought my favorite toys along with me!
 
-## King Davada Zaita - Cross Toys Play 
+## King Davada Zaita - The Toys Cross Play 
 
 <img width="832" height="448" alt="qINZuHo7" src="https://github.com/user-attachments/assets/33adf8b5-dcb4-41bf-af81-c646de21fe51" />
 
