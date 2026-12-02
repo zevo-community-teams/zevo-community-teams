@@ -10,7 +10,7 @@
 
 ---
 
-## The Zaita Royal University Academic
+## The Royal Zaita University Academic
 
 ---
 
