@@ -394,7 +394,7 @@ This hardware manifesto captures a **Lenovo IdeaPad 1 15AMN7** (product `82X5`, 
 
 Look closely at what changed between the two runs:
 
-1. **`S0E0` is gone**—`'MANI'` is no longer corrupted by `-boot-info-table`.
+1. **`S0E0` is gone**—`'ZEVO'` is no longer corrupted by `-boot-info-table`.
 2. **Repeated `S0` (`S0S0S0...`) on CD-ROM:** SeaBIOS/QEMU is **re-invoking** the El Torito boot entry repeatedly in a loop because your boot image returns/exits or SeaBIOS retries the boot device when a no-emulation CD boot does not halt or when `DL` / boot drive behavior on `media=cdrom` loops back to the boot entry.
 * Specifically, in `zevo_scpu_stage00.c`:
 * On `media=cdrom`, BIOS passes `DL = 0xE0` (CD-ROM drive number).
@@ -477,7 +477,6 @@ qemu-system-x86_64 \
 cat Debug/serial.log
 
 ```
-
 ---
 
 ### Short Answer
@@ -490,8 +489,6 @@ The El Torito and ISO-9660 facts in your notes are **mostly right**, with a few 
 4. **Why `S0` loops on a CD/DVD:**
 * If a stage-0 boot sector returns (`ret`), jumps to an unmapped/faulting address causing a triple-fault reset, or falls back to legacy CHS (`INT 13h AH=02h`) on a CD-ROM where BIOS expects LBA extensions (`INT 13h AH=42h`) or where `DL = 0xE0` is passed, the BIOS/hypervisor can re-enter or retry the boot path.
 * On modern live CDs/DVDs built with `xorriso` / `genisoimage` / `mkisofs`, **No Emulation** is standard for multi-stage bootloaders (like GRUB2, ISOLINUX, or a custom `stage0 -> stage1 -> stage2/kernel` chain), where the El Torito **Initial/Default Entry** points to a `2048`-byte-aligned boot image (e.g., `eltorito.img` or a stage-1/stage-2 image) and loads further stages using **INT 13h Extensions (`AH=42h` LBA read)** with `2048`-byte CD LBAs.
-
-
 
 ---
 
@@ -645,8 +642,6 @@ During a No-Emulation CD-ROM boot in QEMU/SeaBIOS, which mistake most commonly c
 Response: Falling back to 512-byte CHS reads (AH=02h) or executing a non-halting/faulting return path instead of halting on error and using 2048-byte LBA reads (AH=42h)
 
 ```
-
----
 
 ---
 
