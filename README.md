@@ -1,6 +1,6 @@
 # Hi everyone, I’ve come to play and I’ve brought my favorite toys along with me!
 
-<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap" src="https://github.com/user-attachments/assets/fd410c9b-6014-485e-9622-a30933d015d8" />
+<img width="640" height="640" alt="xMs9M7Op" src="https://github.com/user-attachments/assets/5a31b046-b377-4669-835f-573f74e762d4" />
 
 # Spiking Commands
 
