@@ -1,5 +1,7 @@
 ## Vergonha Nacional - Para favorecer macaco no calor do bafo termine mais cedo o intervalo, para ser piada para a macacada federalizada.
 
+## Se eu fosse o cmt do exercito a amanha ele era um homem morto na historia da questao do nato.
+
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
 ---
