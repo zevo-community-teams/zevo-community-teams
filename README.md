@@ -457,7 +457,7 @@ xorriso -as mkisofs \
     -eltorito-boot boot/kernel.bin \
     -eltorito-catalog boot/boot.catalog \
     -no-emul-boot \
-    -boot-load-size 1 \
+    -boot-load-size 4 \
     -output csrtos.iso \
     iso_root/
 
