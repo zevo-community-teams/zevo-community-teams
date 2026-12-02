@@ -18,6 +18,7 @@ Here are some ideas to get you started:
 <img width="1366" height="735" alt="csrtosv1" src="https://github.com/user-attachments/assets/4577677c-3b35-42db-88de-e70569594734" />
 
 ```text
+
 ---
 
 The **El Torito Bootable CD-ROM Format Specification** (Version 1.0, January 25, 1995, by Phoenix Technologies and IBM) defines how a PC BIOS boots an operating system or loader from a CD-ROM while keeping ISO-9660 compatibility and using standard BIOS **INT 13** disk interfaces.
@@ -419,10 +420,10 @@ Your raw floppy (`if=floppy`) and IDE (`if=ide`) boots succeeded completely thro
 
 ### 1. Why the CD-ROM Run Logged `S0E0`
 
-In `zevo_scpu_stage00.c`, `E0` comes from `.L_s00_fail` with `CH = '0'`, which is set right after the `'MANI'` check at `0x0502`:
+In `zevo_scpu_stage00.c`, `E0` comes from `.L_s00_fail` with `CH = '0'`, which is set right after the `'ZEVO'` check at `0x0502`:
 
 ```asm
-cmpl   $0x4D414E49, %%ds:0x0502
+cmpl   $0x5A45564F, %%ds:0x0502
 movb   $'M', %%cl
 movb   $'0', %%ch
 jne    .L_s00_fail
@@ -1349,7 +1350,7 @@ DMI_VERSION=IdeaPad 1 15AMN7
 DMI_BIOS=KSCN35WW
 
 # ============================================================
-# MANIFEST SUMMARY
+# ZEVOFEST SUMMARY
 # ============================================================
 
 TOTAL_PCI_DEVICES=31
@@ -1374,7 +1375,7 @@ TOTAL_VDS_DRIVERS=12
 [VDS-DRIVER] virtio-net — Network (WiFi/Ethernet)
 
 # ============================================================
-# END OF COMPLETE HARDWARE MANIFEST
+# END OF COMPLETE HARDWARE ZEVOFEST
 # ============================================================
 
 ```
