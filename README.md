@@ -217,10 +217,10 @@ Suppose the Boot Record Volume Descriptor (sector `11` hex) points to Boot Catal
 
 Byte dump of Entry 0:
 
-```text
 0000: 01 00 00 00 49 42 4D 20 50 43 20 42 49 4F 53 20  |....IBM PC BIOS |
 0010: 20 20 20 20 20 20 20 20 20 20 20 20 7B 98 55 AA  |            {.U.|
-```
+
+---
 
 *(Here `7B 98` in memory is little-endian `987B` hex; summing all sixteen 16-bit words yields `0000` mod `10000` hex.)*
 
@@ -237,11 +237,8 @@ Byte dump of Entry 0:
 
 Byte dump of Entry 1:
 
-```text
 0020: 88 02 00 00 00 00 40 0B 19 00 00 00 00 00 00 00  |......@.........|
 0030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|
-
-```
 
 The remaining `1920` bytes (`60` entries × `32` bytes) in the `2048`-byte (`800` hex) Boot Catalog sector are typically zero-filled (`00`).
 
