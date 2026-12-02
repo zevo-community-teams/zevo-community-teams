@@ -1,5 +1,7 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(5)" src="https://github.com/user-attachments/assets/cb8de578-23a1-4189-b8d1-50c578c8ee29" />
+
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(4)" src="https://github.com/user-attachments/assets/7da1ba17-1005-43eb-82b1-05c130b1350d" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(2)" src="https://github.com/user-attachments/assets/566d09d9-2f7f-4b86-8680-2acf2802a2b3" />
