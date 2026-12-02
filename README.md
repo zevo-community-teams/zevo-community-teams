@@ -10,6 +10,8 @@
 
 ---
 
+# O novo jeito de pilotar com um cabo no meio
+
 <img width="832" height="448" alt="render-a-photorealistssic-3d-8k-bgra-style-image-of-the" src="https://github.com/user-attachments/assets/68e16e3f-3d37-43c3-962c-4c9d7229c3ed" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(43)" src="https://github.com/user-attachments/assets/8e765feb-a75b-4829-a4f3-febfeb99ba38" />
