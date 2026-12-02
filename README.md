@@ -2,7 +2,7 @@
 
 ---
 
-## Rainha da Cocada Achocolada - Eduarda Zaitaba
+## Eduarda Zaitaba - Rainha da Cocada Achocolada
 
 ---
 
