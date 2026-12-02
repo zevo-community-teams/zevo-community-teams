@@ -2,6 +2,12 @@
 
 ---
 
+## Lucimara Zaitaba - Rainha da Coca Doce - Monaco Grande de Novo
+
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(32)" src="https://github.com/user-attachments/assets/0221b43b-cb95-49da-a80c-ade365371870" />
+
+---
+
 ## Eduarda Zaitaba - A Rainha da Cocada Achocolada
 
 ---
