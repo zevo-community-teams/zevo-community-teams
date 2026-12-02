@@ -1,4 +1,4 @@
-## The 14 Royal Marines Commands
+## The 14 Royal Marines Commandos
 
 ---
 
@@ -10,7 +10,7 @@
 
 ---
 
-## The Royal Zaita University Academic
+## The Royal Zaita University Academic Commandos
 
 ---
 
