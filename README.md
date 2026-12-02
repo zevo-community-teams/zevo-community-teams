@@ -6,9 +6,11 @@
 
 ---
 
-<h3>A papita do pao de acucar</h3>
+<h3>A gata do pao de acucar ad musica popular</h3>
 
 ---
+
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(43)" src="https://github.com/user-attachments/assets/8e765feb-a75b-4829-a4f3-febfeb99ba38" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(42)" src="https://github.com/user-attachments/assets/d690649d-7986-4466-a5b7-8d539fc32be1" />
 
