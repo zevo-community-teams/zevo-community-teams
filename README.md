@@ -10,6 +10,10 @@
 
 ---
 
+<img width="832" height="448" alt="MbQkUo4N" src="https://github.com/user-attachments/assets/5761654b-e88f-4093-beb0-551adb9aee05" />
+
+---
+
 ## The King Marines Commandos
 
 <img width="832" height="448" alt="S9p7qcjP" src="https://github.com/user-attachments/assets/7d07fac8-c312-4eed-a379-9d4ece8d33c1" />
