@@ -4,7 +4,7 @@
 
 # Spiking Commands
 
-<img width="697" height="440" alt="images" src="https://github.com/user-attachments/assets/f9acdee1-7bcc-43b5-b809-448fb36a0eb0" />
+<img width="426" height="720" alt="imasges" src="https://github.com/user-attachments/assets/c4532e5d-1f4e-4d2e-b979-5af509e7eb6f" />
 
 ---
 
