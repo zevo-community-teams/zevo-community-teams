@@ -1,4 +1,4 @@
-## The Royal Zaita University Commandos
+## The Royal Zaita University Army Navy Air Commandos
 
 <img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
 
