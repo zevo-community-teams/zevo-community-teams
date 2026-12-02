@@ -14,7 +14,7 @@
 
 ---
 
-<img width="832" height="448" alt="MbQkUo4N" src="https://github.com/user-attachments/assets/5761654b-e88f-4093-beb0-551adb9aee05" />
+<img width="832" height="448" alt="kR6Vs_9N" src="https://github.com/user-attachments/assets/3dcf8dbd-94c3-43f9-9501-4090a6a1eb2e" />
 
 ---
 
