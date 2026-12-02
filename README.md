@@ -1,3 +1,12 @@
+## The Royal Zaita University Commandos
+
+---
+
+<img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
+
+
+---
+
 ## The 14 Royal Marines Commandos
 
 ---
@@ -7,14 +16,6 @@
 ---
 
 <img width="832" height="448" alt="mkdk7YY3" src="https://github.com/user-attachments/assets/7a7135a1-447b-4bbb-b4fa-89d80eeef64a" />
-
----
-
-## The Royal Zaita University Commandos
-
----
-
-<img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
 
 ---
 
