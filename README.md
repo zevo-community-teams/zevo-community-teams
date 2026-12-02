@@ -1,3 +1,7 @@
+# Hi everyone, I’ve come to play and I’ve brought my favorite toys along with me!
+
+<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap" src="https://github.com/user-attachments/assets/fd410c9b-6014-485e-9622-a30933d015d8" />
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
