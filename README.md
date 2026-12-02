@@ -4,6 +4,10 @@
 
 <h3>The Zevo Spiking Supercar </h3>
 
+---
+
+<img width="832" height="448" alt="ooM0jIgb" src="https://github.com/user-attachments/assets/29cf15e4-e888-442b-a00e-d3892ebb84ca" />
+
 <img width="832" height="448" alt="wD2apciF" src="https://github.com/user-attachments/assets/9869fa06-ffa9-4080-840b-b94167050037" />
 
 <img width="832" height="448" alt="7DO1w-LN" src="https://github.com/user-attachments/assets/67015dec-1b65-4d89-b326-10d917f8404a" />
