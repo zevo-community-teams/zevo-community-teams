@@ -1,4 +1,4 @@
-## Se a questao fosse comigo, ainda bem que, eu ja teria removido o bandido da cadeira do bicho, pois quem favorece macaco pode ser derrubado do galho, cortado a raiz do diabo, com a forca do povo do bairro. Ate o fim desta rodada muita gente vai se aposentada sem ter direito a nada, vai sentar na cabada de acordo com a papelada armada. AINDA BEM QUE A questao de CABO E COM O NATO BANACH QUE NAO É ZAITA. ELE QUE VAI SACREAMENTAR. AHAHAHA
+## Se a questao fosse comigo, ainda bem que, eu ja teria removido o bandido da cadeira do bicho, pois quem favorece macaco pode ser derrubado do galho, cortado a raiz do diabo, com a forca do povo do bairro. Ate o fim desta rodada muita gente vai se aposentada sem ter direito a nada, vai sentar na cabada de acordo com a papelada armada. AINDA BEM QUE A questao de CABO E COM O NATO BANACH QUE NAO É ZAITA. E O NATO QUE VAI SACREAMENTAR. AHAHAHA
 
 ---
 
