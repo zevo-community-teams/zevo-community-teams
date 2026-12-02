@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# *El Torito Bootable CD-ROM Format Specification
+# El Torito Bootable CD-ROM Format Specification
 
 ```text
 ---
