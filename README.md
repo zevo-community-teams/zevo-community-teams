@@ -1,9 +1,3 @@
-## The Democratic Force Question: Army or Vote or Peaceful possession
-
-## Se a questao fosse comigo, ainda bem que, eu ja teria removido o bandido da cadeira do bicho, pois quem favorece macaco pode ser derrubado do galho, cortado a raiz do diabo, com a forca do povo do bairro. Ate o fim desta rodada muita gente vai se aposentada sem ter direito a nada, vai sentar na cabada de acordo com a papelada armada. AINDA BEM QUE A questao de CABO E COM O BANACH NATO QUE NAO É ZAITABA. E O NATO QUE VAI SACREAMENTAR. AHAHAHA
-
----
-
 ## The King University General Commandos
 
 <img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
