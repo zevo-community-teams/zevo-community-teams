@@ -6,6 +6,14 @@
 
 <img width="697" height="440" alt="images" src="https://github.com/user-attachments/assets/f9acdee1-7bcc-43b5-b809-448fb36a0eb0" />
 
+---
+
+# Spiking Commands Vehicle 
+
+<img width="832" height="448" alt="RpW57v3U" src="https://github.com/user-attachments/assets/d81385a3-3383-4170-ada7-84910b6ce378" />
+
+---
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
