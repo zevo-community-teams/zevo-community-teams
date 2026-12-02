@@ -10,7 +10,7 @@
 
 ---
 
-## The Royal Zaita University Academic Commandos
+## The Royal Zaita University Commandos
 
 ---
 
