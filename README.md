@@ -2,9 +2,11 @@
 
 ---
 
-<h3>The Zevo Spiking Supercar </h3>
+<h3>The Zevo Spiking Supercar - Supercar para meter no KUKUKU dos BAUS</h3>
 
 ---
+
+<img width="832" height="448" alt="-fVwzz0Z" src="https://github.com/user-attachments/assets/cf1d44e5-9134-4d1e-a06c-62195e487ef6" />
 
 <img width="832" height="448" alt="ooM0jIgb" src="https://github.com/user-attachments/assets/29cf15e4-e888-442b-a00e-d3892ebb84ca" />
 
