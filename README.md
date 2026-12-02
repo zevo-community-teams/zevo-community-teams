@@ -1,20 +1,6 @@
-## King Davada Zaita - The Episode: Toys Cross Play 
+## The Episode Zero: The King Master Davada Zaita Beni Elohim
 
-<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(6)" src="https://github.com/user-attachments/assets/58d3dccb-ef00-4865-be7e-cc949217a4b8" />
-
----
-
-<img width="832" height="448" alt="qINZuHo7" src="https://github.com/user-attachments/assets/33adf8b5-dcb4-41bf-af81-c646de21fe51" />
-
-# Spiking Commands
-
-<img width="426" height="720" alt="imasges" src="https://github.com/user-attachments/assets/c4532e5d-1f4e-4d2e-b979-5af509e7eb6f" />
-
----
-
-# Spiking Commands Vehicle 
-
-<img width="832" height="448" alt="RpW57v3U" src="https://github.com/user-attachments/assets/d81385a3-3383-4170-ada7-84910b6ce378" />
+<img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
 
 ---
 
