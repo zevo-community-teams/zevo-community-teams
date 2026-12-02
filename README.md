@@ -2,7 +2,7 @@
 
 ## King Davada Zaita - The Toys Cross Play 
 
-<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap" src="https://github.com/user-attachments/assets/df233d69-b42f-4ca4-962a-89e56133cd23" />
+<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(6)" src="https://github.com/user-attachments/assets/58d3dccb-ef00-4865-be7e-cc949217a4b8" />
 
 ---
 
