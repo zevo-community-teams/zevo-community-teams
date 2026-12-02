@@ -1,5 +1,13 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
+---
+
+<h3>The Zevo Spiking Supercar </h3>
+
+
+<img width="832" height="448" alt="7DO1w-LN" src="https://github.com/user-attachments/assets/67015dec-1b65-4d89-b326-10d917f8404a" />
+
+---
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
