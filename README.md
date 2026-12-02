@@ -6,9 +6,9 @@
 
 ---
 
-<img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
+<h3>Para o vovó português que coleciona do pipoco.</h3>
 
-<h3>To Futebool Soccer Vovo Portuga</h3>
+<img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
 
 <img width="832" height="448" alt="VDK1cy-3" src="https://github.com/user-attachments/assets/17573fca-d11a-416f-ac49-5fab7b7a0e2b" />
 
