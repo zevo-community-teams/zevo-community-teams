@@ -1,11 +1,11 @@
-## The Captain General Zaita University Generics Commandos
+## The Royal University Generics Commandos
 
 <img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
 
 
 ---
 
-## The Royal Zaita Marines Commandos
+## The Royal Marines Commandos
 
 <img width="832" height="448" alt="S9p7qcjP" src="https://github.com/user-attachments/assets/7d07fac8-c312-4eed-a379-9d4ece8d33c1" />
 
