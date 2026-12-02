@@ -2,6 +2,8 @@
 
 ---
 
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(11)" src="https://github.com/user-attachments/assets/22bf7eb3-ea59-4939-8e6f-2192c5b050e5" />
+
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(8)" src="https://github.com/user-attachments/assets/5d2923fb-7707-49a4-a899-9e7626208e95" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(6)" src="https://github.com/user-attachments/assets/ce0bfa27-f5c9-406b-968b-074e1aac38ce" />
