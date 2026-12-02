@@ -1,36 +1,6 @@
-## The King University General Commandos
+## Evolutia Techion - High-performance electrified vehicle (HPEV)  
 
-<img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
-
----
-
-<img width="832" height="448" alt="kR6Vs_9N" src="https://github.com/user-attachments/assets/3dcf8dbd-94c3-43f9-9501-4090a6a1eb2e" />
-
----
-
-<img width="832" height="448" alt="ZZ2GSmHt" src="https://github.com/user-attachments/assets/b4a8b691-2177-487b-b798-8156dabc752d" />
-
----
-
-<img width="832" height="448" alt="nwA9z1zv" src="https://github.com/user-attachments/assets/c569564c-6662-47d7-bddc-8b76d15f5366" />
-
----
-
-<img width="832" height="448" alt="1w6kgcSU" src="https://github.com/user-attachments/assets/e09d8c4a-be65-4cc9-8632-095ba65bd273" />
-
----
-
-<img width="832" height="448" alt="p0ySNdpa" src="https://github.com/user-attachments/assets/50d1b784-c6dc-40a0-8052-fe8b2b316f71" />
-
----
-
-## The King Marines Commandos
-
-<img width="832" height="448" alt="S9p7qcjP" src="https://github.com/user-attachments/assets/7d07fac8-c312-4eed-a379-9d4ece8d33c1" />
-
----
-
-<img width="832" height="448" alt="mkdk7YY3" src="https://github.com/user-attachments/assets/7a7135a1-447b-4bbb-b4fa-89d80eeef64a" />
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the" src="https://github.com/user-attachments/assets/fa42052c-1fd3-4bb7-981d-f8868ce2e365" />
 
 ---
 
