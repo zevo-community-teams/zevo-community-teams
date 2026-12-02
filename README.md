@@ -6,7 +6,7 @@
 
 ---
 
-<h3>Para o vovó português que coleciona do pipoco.</h3>
+<h3>Para o vovó português que coleciona carros modernos do pipoco.</h3>
 
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
 
