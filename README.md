@@ -7,7 +7,7 @@
 
 ---
 
-## The 14 Royal Marines Commandos
+## The Royal Marines Commandos
 
 ---
 
