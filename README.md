@@ -1,4 +1,4 @@
-## Se a questao fosse comigo eu ja teria removido o bandido da cadeira de bicho, pois quem favorece macaco pode ser derrubado do galho, pela forca ou pelo povo do bairro.
+## Se a questao fosse comigo eu ja teria removido o bandido da cadeira do bicho, pois quem favorece macaco pode ser derrubado do galho, pela forca ou pelo povo do bairro.
 
 ---
 
