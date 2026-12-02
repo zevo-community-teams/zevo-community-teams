@@ -8,15 +8,11 @@
 
 ---
 
-<img width="832" height="448" alt="ZZ2GSmHt" src="https://github.com/user-attachments/assets/b4a8b691-2177-487b-b798-8156dabc752d" />
-
----
-
 <img width="832" height="448" alt="1w6kgcSU" src="https://github.com/user-attachments/assets/e09d8c4a-be65-4cc9-8632-095ba65bd273" />
 
 ---
 
-<img width="832" height="448" alt="nwA9z1zv" src="https://github.com/user-attachments/assets/c569564c-6662-47d7-bddc-8b76d15f5366" />
+<img width="832" height="448" alt="ZZ2GSmHt" src="https://github.com/user-attachments/assets/b4a8b691-2177-487b-b798-8156dabc752d" />
 
 ---
 
