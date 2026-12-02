@@ -17,6 +17,641 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+# *El Torito Bootable CD-ROM Format Specification
+
+```text
+---
+
+The **El Torito Bootable CD-ROM Format Specification** (Version 1.0, January 25, 1995, by Phoenix Technologies and IBM) defines how a PC BIOS boots an operating system or loader from a CD-ROM while keeping ISO-9660 compatibility and using standard BIOS **INT 13** disk interfaces.
+
+---
+
+### Core Architecture
+
+* **ISO-9660 Integration:** Preserves standard ISO-9660 volume structures. The Primary Volume Descriptor sits at sector `10` hex (`16` decimal), and a **Boot Record Volume Descriptor** sits at sector `11` hex (`17` decimal) in the last session. It contains a 32-bit (Dword) pointer to the first sector of the **Boot Catalog**.
+* **Boot Catalog:** A sequence of `20`-byte (32-byte in standard layout, packed 40 entries per `800`-byte CD sector) entries starting with a **Validation Entry** (header ID `01`, key bytes `55` and `AA`, and a 16-bit word checksum summing to `0`), followed by an **Initial/Default Entry** and optional **Section Headers**, **Section Entries**, and **Section Entry Extensions**.
+* **Sectors vs. Virtual Sectors:** A CD sector is `800` bytes (`2048` decimal), whereas an emulated disk virtual sector is `200` bytes (`512` decimal), giving **4 virtual sectors per CD sector**.
+* **Little-Endian & Hex Convention:** Multi-byte numeric values in the specification are little-endian, and numbers are hexadecimal unless noted otherwise.
+
+---
+
+### Boot Emulation Modes
+
+| Media Type (Bits 0–3) | Emulated Device | INT 13 Drive Assignment | Behavior & Use Case |
+| --- | --- | --- | --- |
+| **0** | No Emulation | Unchanged (`81`–`FF` if chosen by BIOS) | Loads specified virtual sectors to Load Segment (default `7C0` hex, up to `FFFF` sectors) and jumps to `segment:0`; loader/OS uses INT 13 extensions (`41`–`48`) or its own CD driver. |
+| **1** | 1.2 MB Floppy | Drive `00` (A:); former `00` shifts to `01` | Emulates a 1.2 MB diskette to boot an OS and load a CD-ROM driver before restoring normal drive layout. |
+| **2** | 1.44 MB Floppy | Drive `00` (A:); former `00` shifts to `01` | Standard floppy emulation mode for booting installers or recovery environments. |
+| **3** | 2.88 MB Floppy | Drive `00` (A:); former `00` shifts to `01` | Higher-capacity floppy image emulation on the CD. |
+| **4** | Hard Disk | Drive `80` (C:); existing `80+` increment by `1` | Presents a single-partition hard disk image (first partition table entry) for standalone INT 13 / MS-DOS applications. |
+
+---
+
+### INT 13 Extensions & Control Functions
+
+* **Standard & Extended Queries:** Function `08` returns emulated CHS geometry (or hard disk partition geometry), while Function `48` (with Phoenix EDD extensions) lets software detect CD-ROM attachment via byte `10`, bit `6`.
+* **Function `4A` (Initiate Disk Emulation):** Uses a Specification Packet to activate emulation for a specified image LBA.
+* **Function `4B` (Terminate Disk Emulation):** Returns or terminates emulation (`AL = 00` terminates and restores drive numbering; `AL = 01` returns status without terminating).
+* **Function `4C` (Initiate Disk Emulation & Boot):** Reboots from scratch using a Specification Packet pointing to a bootable image.
+* **Function `4D` (Return Boot Catalog):** Reads sectors from the Boot Catalog into a caller-supplied buffer using a Command Packet.
+
+---
+
+The El Torito **Boot Catalog** is a sequential list of `20`-byte (hex) entries pointed to by the **Boot Record Volume Descriptor** (at sector `11` hex / `17` decimal in the last session). Each `800`-byte (`2048`-decimal) CD sector holds `40` hex (`64`-decimal) entries, and the catalog can span as many sectors as needed.
+
+A BIOS with **Single-Image INT 19** support only reads the validation and default entries. A BIOS with **Multiple-Image INT 19** support can also scan optional sections and selection criteria to pick a tailored boot image.
+
+---
+
+### 1. Catalog Entry Types & Layout
+
+Every entry in the catalog has a fixed structure and role during BIOS boot selection:
+
+* **Validation Entry (Must be first):** Proves the catalog exists and identifies the CD manufacturer/developer. Header ID is `01`, key bytes at offsets `1E` and `1F` are `55` and `AA`, and the sum of all 16-bit words in the entry equals `0` (modulo `10000` hex). If validation fails, the BIOS treats the catalog as invalid.
+* **Initial/Default Entry (Must follow Validation Entry):** Provides the fallback or primary boot image for systems that do not match or use section headers. Byte `0` (Boot Indicator) must be `88` hex for bootable (`00` for non-bootable). Bits `0–3` of byte `1` set the boot media type (`0` = No Emulation, `1` = 1.2 MB floppy, `2` = 1.44 MB floppy, `3` = 2.88 MB floppy, `4` = Hard Disk). Bytes `2–3` set the Load Segment (defaulting to `7C0` hex if `0`), bytes `6–7` give the virtual sector count (`200`-byte sectors), and bytes `8–0B` give the starting Logical Block Address (LBA / RBA) of the image.
+* **Section Header Entry:** Groups related alternative boot images after the Initial/Default Entry. Byte `0` is `90` hex if more section headers follow later, or `91` hex if this is the final section header. Byte `1` sets Platform ID (`0` = 80x86, `1` = PowerPC, `2` = Mac), bytes `2–3` state how many section entries belong to this header, and bytes `4–1F` hold an identification string (`CharacterID`) checked by the BIOS or boot software (for example, multi-language or vendor-specific sections).
+* **Section Entry:** Follows a Section Header and defines a candidate boot image along with BIOS/vendor selection criteria. It shares the core boot fields with the Initial/Default Entry (Boot Indicator `88` vs `00`, media type in bits `0–3`, Load Segment, virtual sector count, and start LBA), while adding driver flags in byte `1` (bit `5` = continuation/extension entry follows, bit `6` = ATAPI driver present, bit `7` = SCSI drivers present), byte `0C` for selection criteria type (`0` = none, `1` = IBM language/version info, `2–FF` reserved), and bytes `0D–1F` for vendor-unique selection criteria.
+* **Section Entry Extension:** Immediately follows a Section Entry when its `13`-byte (`0D–1F`) selection field is not enough. Byte `0` is `44` hex (Extension Indicator), byte `1` uses bit `5` (`1` means another extension follows; `0` means this is the final extension in the chain), and bytes `2–1F` carry additional vendor-specific selection criteria.
+
+---
+
+### 2. How the BIOS Parses and Selects an Entry
+
+1. **Locate and Validate:** The BIOS reads the Boot Record Volume Descriptor at sector `11` hex, jumps to the Boot Catalog LBA, and checks the **Validation Entry** (header ID `01`, keys `55` and `AA`, zero-sum 16-bit word checksum).
+2. **Evaluate Sections (Multiple-Image BIOS):** If the BIOS supports multiple images and recognizes a **Section Header** string (`CharacterID`) matching its own capabilities or OEM rules, it inspects the following **Section Entries** (and any chained **Section Entry Extensions** where bit `5` is set).
+3. **Fall Back to Default:** If no section matches—or if the BIOS only supports Single-Image INT 19—it uses the **Initial/Default Entry**.
+4. **Boot or Pass Control:** If the chosen entry's Boot Indicator is `88` hex, the BIOS sets up emulation (or loads sectors directly in No Emulation mode) and transfers control to the image. If the Boot Indicator is not `88` hex, the BIOS moves to the next boot device in the setup sequence and leaves the CD at the end of the drive list.
+
+---
+
+### 3. Practical Design Pattern: Selection via Default Image
+
+Because not every BIOS implements custom section-header matching or complex vendor selection bytes, the specification notes a common multi-boot design: place a small **floppy image** in the **Initial/Default Entry** that inspects the hardware or prompts the user, picks the matching **Section Entry**, and reboots using **INT 13 Function `4C**` (Initiate Disk Emulation & Boot)—optionally saving user choices to the hard disk for later boots.
+
+---
+
+When a BIOS boots an El Torito CD-ROM, it intercepts **INT 13** disk calls and maps virtual disk requests (`200`-byte / `512`-decimal virtual sectors) onto the CD's physical or logical blocks (`800`-byte / `2048`-decimal CD sectors, with **4 virtual sectors per CD sector**).
+
+---
+
+### 1. Recreating Disk Geometry & CHS-to-LBA Translation
+
+A boot image on the CD is created as a sequential stream of logical blocks (`LBA 0` onward) from a floppy or hard disk image. When the BIOS emulates that image, it must present a valid disk geometry and translate incoming **Cylinder-Head-Sector (CHS)** requests back into CD addresses:
+
+* **Geometry Reporting (INT 13 Function `08`):** The BIOS supplies geometry based on the selected catalog entry. For floppy emulation, the specification lists standard geometries (`50 x 2 x 12` for 1.44 MB, `50 x 2 x 24` for 2.88 MB, and `50 x 2 x 0F` for 1.2 MB). For hard disk emulation, the BIOS uses a geometry matching the partition table in the Load LBA sector (hard disk images are restricted to a single partition in the first partition table entry).
+* **Reverse CHS-to-LBA Calculation:** Using the ATA LBA translation formula (`LBA = ((Cylinder * Maximum Heads + Head) * Sectors per Track) + Sector - 1`), the BIOS converts the caller's CHS tuple into a virtual sector offset within the image.
+* **Applying the Load Offset:** The BIOS adds the image's starting **Load LBA** (from the catalog entry) to that virtual sector offset so reads and writes land on the right sectors of the CD image.
+* **No Emulation Mode Differences:** When media type is `0` (No Emulation), the BIOS does not create a virtual floppy or hard disk. It loads the requested number of virtual sectors to the Load Segment (defaulting to `7C0` hex) and jumps to `segment:0`. INT 13 extensions (`41`–`48`) then address the CD using `800`-byte (`2048`-decimal) sectors where the LBA is an absolute sector number on the CD.
+
+---
+
+### 2. Drive Renumbering During Boot
+
+To let booted code access both the emulated CD image and existing physical drives without conflicts, the BIOS renumbers INT 13 drive IDs when the Boot Indicator is `88` hex:
+
+| Boot Mode | Emulated CD Drive ID | Impact on Existing Drives | Post-Boot / Restoration Behavior |
+| --- | --- | --- | --- |
+| **Floppy Emulation** (Media `1`–`3`) | Drive `00` (A:) | Former drive `00` shifts to `01`; other drive IDs stay intact | Keeps a floppy accessible as `01` (for supplemental updates/installs); **INT 13 Function `4B` (`AL = 00`)** restores normal A: and driver-addressed CD access. |
+| **Hard Disk Emulation** (Media `4`) | Drive `80` (C:) | Existing drives numbered `80` and above increment by `1` (`81`+) | Keeps existing hard disks reachable as `81`+ for temporary storage; **Function `4B` (`AL = 00`)** decrements hard disk IDs back by `1`. |
+| **No Emulation** (Media `0`) | Unchanged (`81`–`FF` if chosen by BIOS) | Existing drive numbers are not shifted | Code can query boot info via **INT 13 Function `4B`, `AL = 01**` and use INT 13 extensions (`41`–`48`) directly. |
+
+If the selected entry's Boot Indicator is **not** `88` hex, the system is treated as non-bootable: the BIOS moves to the next boot device in setup and places the CD at the end of the drive sequence (useful for driverless MS-DOS data access). Also, the **INT 41** pointer is not valid during CD emulation, and **INT 13 Function `48**` (with Phoenix Enhanced Disk Drive extensions) reports CD-ROM attachment via byte `10`, bit `6`.
+
+---
+
+### 3. Re-Entering or Leaving Emulation at Runtime
+
+Once booted, operating systems and installers often need to switch out of emulation to load native CD-ROM drivers or switch between boot images:
+
+* **INT 13 Function `4A` (Initiate Disk Emulation):** Activates emulation for a specified image LBA using a Specification Packet.
+* **INT 13 Function `4B` (Terminate Disk Emulation):** Either returns status without changing state (`AL = 01`) or tears down emulation and restores standard drive numbering (`AL = 00`).
+* **INT 13 Function `4C` (Initiate Disk Emulation & Boot):** Reboots from scratch using a Specification Packet pointing to a bootable disk image (returning only if the packet does not point to a bootable image).
+* **INT 13 Function `4D` (Return Boot Catalog):** Reads sectors from the Boot Catalog starting at a caller-specified relative sector (beginning at `0`) into a buffer.
+
+---
+
+El Torito defines four BIOS **INT 13** functions (`4A` through `4D`) to control disk emulation and read the Boot Catalog after boot setup. Callers pass data structures in `DS:SI` and check the Carry Flag (`CF`) and `AX` on return.
+
+---
+
+### 1. Packet Structures Used by Functions `4A`–`4D`
+
+* **Command Packet (Function `4D` — Figure 8):** An `8`-byte structure passed in `DS:SI` to fetch Boot Catalog sectors:
+* **Offset `0` (`1` byte):** Packet size (`8`).
+* **Offset `1` (`1` byte):** Sector count—number of Boot Catalog sectors to transfer.
+* **Offsets `2–5` (`4` bytes / Dword):** Pointer to the destination buffer receiving the catalog data.
+* **Offsets `6–7` (`2` bytes / Word):** Starting sector offset relative to the start of the Boot Catalog (set to `0` on the initial call).
+
+
+* **Specification Packet (Functions `4A`, `4B`, and `4C` — Figure 9):** A `13`-byte structure passed in `DS:SI` describing the emulated image or receiving current emulation state:
+* **Offset `0` (`1` byte):** Packet size (`13`).
+* **Offset `1` (`1` byte):** Boot media type in bits `0–3` (`0` = No Emulation, `1` = 1.2 MB diskette, `2` = 1.44 MB diskette, `3` = 2.88 MB diskette, `4` = Hard Disk / drive C, `5–F` = reserved). Bits `4–5` are reserved (`0`); bits `6–7` are system-specific (bit `6` indicates an ATAPI driver, with bytes `8–9` referencing it).
+
+---
+
+### 2. Walkthrough of INT 13 Functions `4A`–`4D`
+
+#### Function `4A` — Initiate Disk Emulation
+
+Activates emulation for a drive using an image LBA supplied in a Specification Packet.
+
+1. Set `AH = 4A` and `AL = 00`.
+2. Point `DS:SI` to a populated Specification Packet (Figure 9) containing the target media type and image LBA.
+3. Invoke `INT 13`.
+4. Check the result: `AX` holds return codes; `CF` is cleared if the selected drive is emulating, or set if the system is not in emulation mode.
+
+#### Function `4B` — Terminate Disk Emulation
+
+Queries emulation status or tears down emulation and restores standard drive numbering.
+
+1. Set `AH = 4B`.
+2. Set `AL = 00` to return status and terminate emulation, or `AL = 01` to return status only without terminating emulation (useful for code booted in No Emulation mode to locate its boot information).
+3. Set `DL` to the target drive number, or `7F` to terminate all emulated drives.
+4. Point `DS:SI` to an empty Specification Packet buffer (Figure 9) to receive the completed packet data.
+5. Invoke `INT 13`.
+6. Check the result: `DS:SI` returns the completed Specification Packet, `AX` returns status/error codes, and `CF` is cleared if released (`0` = floppy restored to A: with CD driver-addressed; `4` = hard disk drive numbers decremented by `1`), or set if not in emulation mode.
+
+#### Function `4C` — Initiate Disk Emulation & Boot
+
+Reboots the system from scratch using a Specification Packet pointing to a bootable disk image.
+
+1. Set `AH = 4C` and `AL = 00`.
+2. Point `DS:SI` to a Specification Packet (Figure 9) referencing a bootable image.
+3. Invoke `INT 13`.
+4. Check the result: On success, the function reboots and does not return (`CF` clear does not occur). It returns only on failure with `CF` set and a return code in `AX` (such as when the packet does not point to a bootable disk image).
+
+#### Function `4D` — Return Boot Catalog
+
+Reads sectors from the Boot Catalog into a memory buffer.
+
+1. Set `AH = 4D` and `AL = 00`.
+2. Set `DL` to the drive number.
+3. Point `DS:SI` to a filled `8`-byte Command Packet (Figure 8), setting offset `6–7` (beginning sector) to `0` on the first call.
+4. Invoke `INT 13`.
+5. Check the result: `CF` is cleared on success and the requested Boot Catalog sectors are written to the buffer pointer in packet offsets `2–5`; `CF` is set with a code in `AX` if the device is not an emulated CD or the command packet is out of bounds.
+
+---
+
+This specification ties together **ISO-9660 volume structures**, **BIOS INT 13 disk interception**, and **runtime emulation control** so x86/PC systems can boot from optical media (`800` hex / `2048`-byte CD sectors) while presenting standard `200` hex / `512`-byte virtual sectors when emulating disks.
+
+### How the Pieces Fit Together
+
+* **Discovery & Catalog:** The Boot Record Volume Descriptor at sector `11` hex points to the Boot Catalog. Every catalog begins with a **Validation Entry** (header `01`, keys `55`/`AA`, zero-sum 16-bit word checksum) and an **Initial/Default Entry**, followed by optional **Section Headers**, **Section Entries**, and **Section Entry Extensions** for multi-image selection.
+* **Emulation vs. No Emulation:** Floppy (`1`–`3`) and Hard Disk (`4`) emulation modes map `512`-byte virtual CHS/LBA accesses onto the CD image starting at its Load LBA and shift drive numbers (`00` / `80`+) so both the boot image and existing drives remain reachable. **No Emulation** (`0`) loads raw virtual sectors (defaulting to `7C0` hex) and leaves drive numbering unchanged, relying on INT 13 extensions or native drivers.
+* **Runtime Control (`INT 13`, `AH = 4A`–`4D`):** Once running, bootloaders or OS installers can start emulation (`4A`), query or tear down emulation and restore drive numbers (`4B`), reboot into another image (`4C`), or read Boot Catalog sectors directly into memory (`4D`).
+
+---
+
+### 1. Boot Catalog Byte-Level Walkthrough (`32`-Byte / `20` Hex Entries)
+
+Each Boot Catalog entry is `20` hex (`32` decimal) bytes. All multi-byte numbers are **little-endian**, and values below are **hexadecimal** unless marked decimal.
+
+Suppose the Boot Record Volume Descriptor (sector `11` hex) points to Boot Catalog start sector `00000018` hex (`24` decimal), and a `1.44` MB floppy boot image (`2880` virtual `512`-byte sectors = `0B40` hex) starts at CD sector `00000019` hex (`25` decimal).
+
+#### Entry 0: Validation Entry (`32` bytes)
+
+* **Offset `00`:** `01` — Header ID for Validation Entry.
+* **Offset `01`:** `00` — Platform ID (`00` = `80x86`).
+* **Offsets `02–03`:** `0000` — Reserved (`0`).
+* **Offsets `04–1B` (`24` bytes):** `49424D2050432042494F5320202020202020202020202020` (`"IBM PC BIOS             "`).
+* **Offsets `1C–1D`:** Little-endian 16-bit word chosen so the sum of all sixteen `16`-bit words in the `32`-byte entry is `0000` (modulo `10000` hex).
+* **Offsets `1E–1F`:** `55 AA` — Required key bytes.
+
+Byte dump of Entry 0:
+
+```text
+0000: 01 00 00 00 49 42 4D 20 50 43 20 42 49 4F 53 20  |....IBM PC BIOS |
+0010: 20 20 20 20 20 20 20 20 20 20 20 20 7B 98 55 AA  |            {.U.|
+
+```
+
+*(Here `7B 98` in memory is little-endian `987B` hex; summing all sixteen 16-bit words yields `0000` mod `10000` hex.)*
+
+#### Entry 1: Initial / Default Entry (`32` bytes)
+
+* **Offset `00`:** `88` — Bootable (`88` hex).
+* **Offset `01`:** `02` — Media type `2` (`1.44` MB floppy) in bits `0–3`.
+* **Offsets `02–03`:** `0000` — Load Segment (`0000` causes BIOS to use default `07C0` hex).
+* **Offset `04`:** `00` — System type (copied from partition table byte `5` if hard disk; `0` otherwise).
+* **Offset `05`:** `00` — Unused.
+* **Offsets `06–07`:** `40 0B` — Little-endian `0B40` hex (`2880` decimal) virtual `512`-byte sectors.
+* **Offsets `08–0B`:** `19 00 00 00` — Little-endian `00000019` hex (`25` decimal) starting CD LBA.
+* **Offsets `0C–1F` (`20` bytes):** `00` — Unused.
+
+Byte dump of Entry 1:
+
+```text
+0020: 88 02 00 00 00 00 40 0B 19 00 00 00 00 00 00 00  |......@.........|
+0030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|
+
+```
+
+The remaining `1920` bytes (`60` entries × `32` bytes) in the `2048`-byte (`800` hex) Boot Catalog sector are typically zero-filled (`00`).
+
+---
+
+### 2. CHS-to-LBA Sector Translation Walkthrough
+
+For a `1.44` MB floppy emulated via El Torito, the specification uses standard geometry `80` (`50` hex) cylinders, `2` heads, and `18` (`12` hex) sectors per track (`512` bytes per virtual sector).
+
+Suppose guest code requests a read at:
+
+* **Cylinder (`C`):** `10` (`0A` hex)
+* **Head (`H`):** `1`
+* **Sector (`S`):** `5` *(CHS sector numbers are `1`-based)*
+* **Image Load LBA:** `25` (`19` hex, `2048`-byte CD sector)
+
+#### Step 1: Compute Virtual Sector Offset Inside the Image
+
+Using the formula:
+
+$$\text{Virtual Sector Offset} = ((C \times H_{\max} + H) \times S_{\text{per\_track}}) + S - 1$$
+
+With $C = 10$, $H_{\max} = 2$, $H = 1$, $S_{\text{per\_track}} = 18$, and $S = 5$:
+
+1. Cylinder-head track index: $10 \times 2 + 1 = 21$ tracks.
+2. Virtual sectors before sector `5` on track `21`: $21 \times 18 = 378$.
+3. Add `1`-based sector offset: $378 + 5 - 1 = 382$ virtual `512`-byte sectors (`017E` hex) from the start of the floppy image.
+
+#### Step 2: Map Virtual Sector Offset to CD Sectors (`2048` Bytes Each)
+
+Because each `2048`-byte CD sector holds **4** virtual `512`-byte sectors:
+
+* **Relative CD sector inside image:** $\lfloor 382 / 4 \rfloor = 95$ (`5F` hex) CD sectors.
+* **Byte / virtual-sector offset within that CD sector:** $382 \bmod 4 = 2$ virtual sectors (`1024` bytes / `0400` hex into the `2048`-byte CD sector).
+
+#### Step 3: Add the Image's Starting CD LBA (`25`)
+
+* **Absolute CD LBA:** $25 + 95 = 120$ (`78` hex), holding virtual sectors `380`–`383` of the image.
+* **Target byte range on CD:** CD sector `120` (`78` hex) starts at byte offset $120 \times 2048 = 245{,}760$ (`0003C000` hex); virtual sector `382` sits at byte offset $245{,}760 + 2 \times 512 = 246{,}784$ (`0003C400` hex) through `247,295`.
+
+---
+
+### 1. Hard Disk Emulation & Partition Table Geometry
+
+Under El Torito, hard disk emulation uses **Media Type `4**` and maps `512`-byte virtual sectors onto `2048`-byte (`800` hex) CD sectors (`4` virtual sectors per CD sector). Unlike floppy modes—which use fixed default CHS tables—a hard disk image starts with a standard **Master Boot Record (MBR)** at virtual sector `0` (the first `512` bytes of the image) and is restricted to a **single active/primary partition** in the **first partition table entry** (offsets `01BE`–`01CD` hex inside the MBR).
+
+#### Example MBR Partition Entry (Offsets `01BE`–`01CD` Hex)
+
+Suppose a hard disk boot image starts at CD sector `00000020` hex (`32` decimal), spans `16,384` virtual `512`-byte sectors (`4000` hex = `8` MB), and contains one partition starting after track `0` (say virtual sector `63` = `3F` hex) with `16,321` virtual sectors (`3FC1` hex):
+
+* **Offset `01BE` (`1` byte):** `80` — Bootable flag.
+* **Offsets `01BF–01C1` (`3` bytes):** `01 01 00` — Starting CHS (`Head = 1`, `Sector = 1`, `Cylinder = 0`).
+* **Offset `01C2` (`1` byte):** `06` — Partition type (`06` = FAT16, `> 32` MB / big DOS; also copied to byte `04` of the catalog boot entry if used).
+* **Offsets `01C3–01C5` (`3` bytes):** `0F 3F 0F` — Ending CHS (`Head = 15` / `0F` hex, `Sector = 63` / `3F` hex, `Cylinder = 15` / `0F` hex).
+* **Offsets `01C6–01C9` (`4` bytes, little-endian):** `3F 00 00 00` — Partition start LBA (`0000003F` hex = `63` virtual sectors from image start).
+* **Offsets `01CA–01CD` (`4` bytes, little-endian):** `C1 3F 00 00` — Partition length (`00003FC1` hex = `16,321` virtual sectors).
+
+From this first partition entry, the BIOS derives emulated disk geometry for **INT 13 Function `08**`:
+
+* **Maximum Heads (`H_max`):** `15 + 1 = 16` heads (`0`–`15`).
+* **Sectors per Track (`S_per_track`):** `63` sectors (`1`–`63`).
+* **Cylinders:** Derived from the image/partition layout (in this example, `16,384 / (16 × 63) ≈ 16` cylinders, `0`–`15`).
+* **Drive Assignment:** The BIOS assigns the emulated hard disk to **drive `80` hex** (C:). Any existing physical hard disks shift up by `1`: former `80` becomes `81`, former `81` becomes `82`, and so on.
+
+#### Translating a Partition Read to a CD Sector
+
+Suppose code reads virtual sector `63` (`0000003F` hex, the start of the partition) from drive `80` hex:
+
+1. **Virtual sector offset inside the image:** `63` (`3F` hex) `512`-byte sectors.
+2. **Relative CD sector inside the image:** $\lfloor 63 / 4 \rfloor = 15$ (`0F` hex) `2048`-byte CD sectors, with a remainder of $63 \bmod 4 = 3$ virtual sectors (`1536` / `0600` hex bytes into that CD sector).
+3. **Absolute CD LBA:** Image Load LBA (`32` = `20` hex) `+ 15 = 47` (`2F` hex), landing at byte offset $47 \times 2048 + 3 \times 512 = 97{,}792$ (`00017E00` hex) on the CD.
+
+---
+
+### 2. INT 13 Function `4D` — Reading the Boot Catalog
+
+An OS installer or boot helper can inspect the El Torito Boot Catalog at runtime using **INT 13 Function `4D**` (`AH = 4D`, `AL = 00`) to locate additional boot images or configuration entries on the CD.
+
+#### Command Packet Setup (`8` Bytes at `DS:SI`)
+
+To read the first `1` Boot Catalog sector (`2048` bytes, holding up to `64` entries) into buffer `2000:0000`:
+
+| Offset | Size | Value (Hex) | Meaning |
+| --- | --- | --- | --- |
+| `00` | `1` byte | `08` | Packet size = `8` bytes |
+| `01` | `1` byte | `01` | Sector count = `1` catalog sector (`2048` bytes) |
+| `02–05` | `4` bytes (Dword) | `00 00 00 20` | Buffer pointer (`2000:0000` in little-endian segment:offset order) |
+| `06–07` | `2` bytes (Word) | `00 00` | Starting catalog sector relative to catalog start (`0` = first sector) |
+
+#### Register Setup & Return Behavior
+
+* **Inputs:** `AH = 4D`, `AL = 00`, `DL = 80` (the emulated CD drive), `DS:SI` pointing to the `8`-byte Command Packet.
+* **Success (`CF = 0`):** The BIOS copies `1` Boot Catalog sector (`2048` bytes) into `2000:0000`. The caller can then parse the `32`-byte entries (`00` Validation Entry, `20` Initial/Default Entry, plus any `90`/`91` Section Headers and `88`/`00` Section Entries) to find another image's starting CD LBA and media type.
+* **Failure (`CF = 1`):** `AX` carries the BIOS error code (for example, if `DL` does not refer to an emulated CD or the requested sector range exceeds the catalog).
+
+---
+
+### 3. INT 13 Function `4B` — Querying or Terminating Emulation
+
+Once an OS installer loads its own disk/CD drivers—or wants to check current emulation metadata—it calls **INT 13 Function `4B**`.
+
+#### Specification Packet Buffer (`13` Bytes at `DS:SI`)
+
+Before calling Function `4B`, the caller reserves a `13`-byte (`0D` hex) Specification Packet buffer at `DS:SI` with `offset 00` set to `0D` (`13` decimal) so the BIOS can populate the current emulation state:
+
+* **Offset `00` (`1` byte):** `0D` (Packet size = `13` bytes).
+* **Offset `01` (`1` byte):** Media type in bits `0–3` (`04` = Hard Disk), bit `6` = ATAPI flag.
+* **Offset `02` (`1` byte):** Emulated drive number (`80` hex).
+* **Offset `03` (`1` byte):** Controller number.
+* **Offsets `04–07` (`4` bytes, Dword):** Starting LBA of the emulated image on the CD.
+* **Offsets `08–09` (`2` bytes, Word):** Device specification / ATAPI info.
+* **Offsets `0A–0B` (`2` bytes, Word):** User-supplied segment (or `0`).
+* **Offset `0C` (`1` byte):** Load segment / start cylinder info.
+
+#### Two Common Call Patterns
+
+1. **Status-Only Query (`AL = 01`):**
+* Set `AH = 4B`, `AL = 01`, `DL = 80`, `DS:SI` → `13`-byte buffer.
+* Emulation stays **active** and drive numbering is unchanged; the buffer at `DS:SI` receives the active emulation fields (such as the image's starting CD LBA at offsets `04–07`).
+
+
+2. **Terminate Emulation & Restore Drives (`AL = 00`):**
+* Set `AH = 4B`, `AL = 00`, `DL = 80` (or `7F` to terminate all emulated drives), `DS:SI` → `13`-byte buffer.
+* On success (`CF = 0`), the BIOS terminates hard disk emulation and **decrements hard disk drive numbers by `1**`, returning existing physical hard disks back to `80` hex, `81` hex, and so on, while filling the Specification Packet at `DS:SI`.
+
+---
+
+This hardware manifesto captures a **Lenovo IdeaPad 1 15AMN7** (product `82X5`, BIOS `KSCN35WW`) running **Fedora on Linux 7.3.4-100.fc43.x86_64** (`x86_64`) with an **AMD Ryzen 5 7520U with Radeon Graphics** (8 cores, Mendocino / Radeon 610M GPU), along with a suggested mapping of **12 `virtio` / VDS synthetic drivers** for virtualization.
+
+### System & Virtualization Profile
+
+* **CPU & Security Flags:** 8-core Ryzen 5 7520U with **AVX2** and **FMA** enabled, while **SME** (Secure Memory Encryption) and **SEV** (Secure Encrypted Virtualization) report `NO`—meaning hardware memory encryption isn't available or active here for confidential VMs, though standard KVM/virtio virtualization works well.
+* **Core Storage & Networking:**
+* **NVMe SSD:** SK hynix BC901 (`1c5c:1d59`, `0000:01:00.0`) using `nvme` (`virtio-blk` mapped).
+* **Wi-Fi:** Realtek RTL8822CE (`10ec:c822`, `0000:02:00.0`) using `rtw88_8822ce` (`virtio-net` mapped).
+* **Card Reader:** Realtek RTS522A (`10ec:522a`, `0000:03:00.0`) using `rtsx_pci`.
+* **Graphics, Audio, & Security Coprocessor (`Bus 04`):**
+* **GPU:** AMD/ATI Mendocino / Radeon 610M (`1002:1506`, `0000:04:00.0`) bound to `amdgpu` (`virtio-gpu` mapped), with display I2C/AUX buses (`i2c-2` through `i2c-8`).
+* **Audio:** Both Radeon HD Audio (`1002:1640`, `snd_hda_intel`), Ryzen HD Audio (`1022:15e3`, `snd_hda_intel`), and AMD Audio Coprocessor (`1022:15e2`, `snd_pci_acp6x`) appear (`virtio-sound` mapped).
+* **PSP/CCP:** AMD Family 19h PSP/CCP (`1022:1649`, `0000:04:00.2`) bound to `ccp` (`virtio-rng` mapped).
+* **USB, I2C, & Input:**
+* Three xHCI controllers (`0000:04:00.3`, `0000:04:00.4`, `0000:05:00.0`) drive USB 2.0 (`480` Mbps) and USB 3.x (`10000` Mbps) root hubs, Realtek Bluetooth (`0bda:c123`, `btusb`), Lenovo Unified Pairing Receiver (`17ef:6118`, `usbhid`), and an integrated camera (`174f:2465`, `uvcvideo`).
+* Synopsys DesignWare and PIIX4 SMBus adapters handle I2C, including the **ELAN06FA:00** (`04F3:31BE`) mouse and touchpad alongside the internal AT keyboard (`isa0060/serio0/input0`), power button, and Ideapad extra buttons.
+
+### Notable Details & Quirks in the Dump
+
+* **Bridge BARs & IRQ `0`:** Root complexes, dummy host bridges, and fabric/SMU devices (`0000:00:18.x`) show zeroed `BAR0`–`BAR2` and `IRQ=0`, which is normal for configuration-space/fabric bridges that do not expose standard MMIO BARs in this summary or share interrupt routing via MSI/APIC.
+* **Duplicate Pairing Receiver Input Entries:** Multiple `[INPUT_DEVICE]` blocks list `Lenovo Lenovo USB-A Unified Pairing Receiver` across `input0`–`input2` (including `mouse`/`touchpad` and `keyboard` types), reflecting composite HID collections exposed by a single wireless receiver.
+
+---
+
+Look closely at what changed between the two runs:
+
+1. **`S0E0` is gone**—`'MANI'` is no longer corrupted by `-boot-info-table`.
+2. **Repeated `S0` (`S0S0S0...`) on CD-ROM:** SeaBIOS/QEMU is **re-invoking** the El Torito boot entry repeatedly in a loop because your boot image returns/exits or SeaBIOS retries the boot device when a no-emulation CD boot does not halt or when `DL` / boot drive behavior on `media=cdrom` loops back to the boot entry.
+* Specifically, in `zevo_scpu_stage00.c`:
+* On `media=cdrom`, BIOS passes `DL = 0xE0` (CD-ROM drive number).
+* When `.L_s00_scan_vd` scans ISO 9660 volume descriptors starting at `ECX = 16`, if it hits `.L_s00_load_disk` (CHS fallback reading `0/0/2` on a 2048-byte sector CD-ROM without a valid 512-byte CHS geometry or returning error), or if SeaBIOS/QEMU restarts the boot attempt, `S0` prints again at the start of `stage00_entry`.
+* Also, in `.L_s00_scan_vd`, `cmpl $0x30304443, 1(%bx)` checks `"CD00"` in little-endian (`'C'=0x43, 'D'=0x44, '0'=0x30, '0'=0x30` -> `0x30304443`), which matches ISO 9660 Volume Descriptor Standard Identifier `"CD001"`. However, in ISO 9660:1988, a Boot Record Volume Descriptor has **type code `0` (`0x00`)**, Primary Volume Descriptor has type code `1` (`0x01`), and Volume Descriptor Set Terminator has type code `255` (`0xFF`). Notice your `.L_s00_scan_vd` checks `cmpb $0x00, (%bx)` -> `.L_s00_found_brvd` *before* checking if `0x47(%bx)` is actually a Boot Record vs. what `xorriso` writes.
+
+### Quick Checks to Pin Down Where `S0` Loops on CD-ROM
+
+1. **Check `Debug/qemude.log` from your earlier `-d int,cpu_reset` run:** It records every interrupt, fault, or BIOS boot retry (`cpu_reset`) so you can see whether `S0` repeats due to a fault/reset or SeaBIOS retrying the CD boot entry.
+2. **Verify `xorriso` boot catalog & LBA layout:**
+```bash
+xorriso -indev csrtos.iso -toc
+
+```
+
+Confirm `boot/kernel.bin` is placed at a 2048-byte LBA and that its total size in `Debug/zevo_scpu.bin` covers up to `0x0001E000` (Stage 03 end = `0x16000 + 32*512 = 0x1A000`, which is `0x12400` = `74,752` bytes = `37` 2048-byte CD sectors from `0x7C00`).
+3. **Ensure no return path reaches BIOS:** Every halt/error path in Stage 00–03 and `kmain` already executes `cli; hlt; jmp ...`, so repeated `S0` means BIOS itself is re-entering the boot vector (typically due to an `INT 13h` read error or boot-entry retry on `media=cdrom`).
+
+Would you like to share the tail of `Debug/qemude.log` (around `int` or `cpu_reset`) so we can pinpoint the exact instruction or `INT 13h` status code triggering the repeat?
+
+---
+
+Your raw floppy (`if=floppy`) and IDE (`if=ide`) boots succeeded completely through `kmain` with all 8 E820 memory map entries printed. Two separate issues showed up in the ISO/CD-ROM and `/dev/sda` runs:
+
+### 1. Why the CD-ROM Run Logged `S0E0`
+
+In `zevo_scpu_stage00.c`, `E0` comes from `.L_s00_fail` with `CH = '0'`, which is set right after the `'MANI'` check at `0x0502`:
+
+```asm
+cmpl   $0x4D414E49, %%ds:0x0502
+movb   $'M', %%cl
+movb   $'0', %%ch
+jne    .L_s00_fail
+
+```
+
+* **Why it triggers with `-boot-info-table`:** `xorriso -boot-info-table` overwrites bytes `8..63` of the boot image (`0x7C08..0x7C3F`) with a 56-byte boot info table, and when combined with `-isohybrid-mbr` on an image that already has a custom stage stub, offsets around the header/stack can be disturbed if the image isn't laid out for boot-info table patching. Also, passing `-boot-load-size 4` (`2048` bytes = 1 CD sector) only loads the first 2 KiB of the El Torito boot image at `0x7C00`—not the full boot image—so any code/data past byte `2048` isn't present at `0x7C00` unless Stage 00/Stage 01 loads the rest from the El Torito image LBA (`0x05F8`).
+* **Fix for El Torito CD-ROM booting:**
+1. Remove `-boot-info-table` (or reserve bytes `8..63` explicitly) when building `csrtos.iso` with `xorriso`, and set `-boot-load-size` to match the sectors needed at `0x7C00` (for example, `1` or `2` 512-byte sectors for Stage 00, since Stage 00 itself reads Stage 01 from the El Torito boot image LBA at `0x05F8`).
+2. In `.L_s00_eltorito_boot`, `0x05F8` already saves the El Torito default boot image 2048-byte LBA and `0x05FC` saves its block count—make sure the El Torito image in `iso_root/boot/kernel.bin` is a contiguous raw image whose entry at `0x9000` is Stage 01 linked for `0x9000` (or using the runtime delta in `0x0510`).
+
+### 2. Why `Debug/serial.log` Was Empty on the `/dev/sda` Run & QEMU `-serial` Flag Behavior
+
+* **Duplicate `-serial` flags:** Passing `-serial file:Debug/serial.log` followed by `-serial stdio` in the same `qemu-system-x86_64` command causes the second `-serial` to **override** the first one (QEMU only binds `serial0` to the last `-serial` argument unless you use distinct `-chardev` / `-serial chardev:...` devices). That is why `Debug/serial.log` stayed empty when output went to `stdio`.
+* **Running `qemu-system-x86_64` with `sudo`:** When you launch `qemu-system-x86_64` interactively with `-display gtk` and `-no-shutdown`, `cat Debug/serial.log` in the same shell only runs *after* the QEMU window exits—and if `stdio` was selected instead of the file backend, nothing is written to `Debug/serial.log` at all.
+
+### Clean `xorriso` & QEMU Commands to Verify Both Paths
+
+Build a non-patched El Torito ISO (without `-boot-info-table` clobbering bytes `8..63`):
+
+```bash
+mkdir -p iso_root/boot && \
+cp Debug/zevo_scpu.bin iso_root/boot/kernel.bin && \
+xorriso -as mkisofs \
+    -iso-level 3 \
+    -full-iso9660-filenames \
+    -volid "CSRTOS" \
+    -eltorito-boot boot/kernel.bin \
+    -eltorito-catalog boot/boot.catalog \
+    -no-emul-boot \
+    -boot-load-size 1 \
+    -output csrtos.iso \
+    iso_root/
+
+```
+
+Run QEMU with a single `-serial file:Debug/serial.log` (or `-chardev` tee) and inspect `Debug/serial.log` after closing the window:
+
+```bash
+qemu-system-x86_64 \
+    -drive file=csrtos.iso,format=raw,media=cdrom \
+    -m 512 \
+    -cpu host \
+    -enable-kvm \
+    -no-reboot \
+    -no-shutdown \
+    -vga std \
+    -serial file:Debug/serial.log \
+    -display gtk,zoom-to-fit=on && \
+cat Debug/serial.log
+
+```
+
+---
+
+### Short Answer
+
+The El Torito and ISO-9660 facts in your notes are **mostly right**, with a few **important corrections** to sector sizes, `xorriso` / multi-stage live CD/DVD layouts, and why `S0` loops on a CD/DVD:
+
+1. **ISO-9660 volume descriptors are always `2048` (`0x800`) bytes**, even when a boot image uses **floppy (`1.2` / `1.44` / `2.88` MB) or hard disk emulation** (`512`-byte virtual sectors) or **No Emulation** (`2048`-byte LBA reads via INT 13h `42h`–`48h`).
+2. **CD/DVD LBA sectors are `2048` bytes** (and DVD media also uses `2048`-byte logical blocks on ISO-9660/UDF, even though physical ECC blocks differ under the hood).
+3. **In ISO-9660 / El Torito, a Boot Record Volume Descriptor (BRVD) has type code `0x00**` (Primary VD is `0x01`, Set Terminator is `0xFF`), and **check `"CD001"` (`0x30304443` + `'1'`) *before* branching on the type byte**, not after—otherwise a non-ISO-9660 block with `0x00` at byte `0` could trick a scanner.
+4. **Why `S0` loops on a CD/DVD:**
+* If a stage-0 boot sector returns (`ret`), jumps to an unmapped/faulting address causing a triple-fault reset, or falls back to legacy CHS (`INT 13h AH=02h`) on a CD-ROM where BIOS expects LBA extensions (`INT 13h AH=42h`) or where `DL = 0xE0` is passed, the BIOS/hypervisor can re-enter or retry the boot path.
+* On modern live CDs/DVDs built with `xorriso` / `genisoimage` / `mkisofs`, **No Emulation** is standard for multi-stage bootloaders (like GRUB2, ISOLINUX, or a custom `stage0 -> stage1 -> stage2/kernel` chain), where the El Torito **Initial/Default Entry** points to a `2048`-byte-aligned boot image (e.g., `eltorito.img` or a stage-1/stage-2 image) and loads further stages using **INT 13h Extensions (`AH=42h` LBA read)** with `2048`-byte CD LBAs.
+
+
+
+---
+
+### 1. Correctness Audit of Your El Torito & Sector Notes
+
+| Topic in Your Notes | Verdict | Clarification |
+| --- | --- | --- |
+| **PVD at LBA `0x10` (`16`), BRVD at `0x11` (`17`)** | **Mostly true** | Standard ISO-9660 places the PVD at LBA `16` (`0x10`), and El Torito typically places the BRVD at LBA `17` (`0x11`), though technically volume descriptors run sequentially starting at LBA `16` until a Set Terminator (`0xFF`). |
+| **BRVD type `0x00`, `"CD001"` signature** | **True, check order matters** | Verify `"CD001"` at offset `+1` (`0x30304443` for `"CD00"` and `'1'`/`0x31` at `+5`) first, then check volume descriptor type `0x00` (Boot Record). |
+| **Boot Catalog entry size (`32` bytes / `0x20`)** | **True** | Each catalog entry is `32` (`0x20`) bytes (`64` / `0x40` entries per `2048`-byte / `0x800` CD sector). Note: in your earlier bullet it casually wrote `20`-byte (32-byte in standard layout)—stick to **`32` bytes (`0x20` hex)** so there is no ambiguity with `20` decimal. |
+| **CD sector = `2048` (`0x800`) bytes; virtual sector = `512` (`0x200`) bytes** | **True** | `2048 / 512 = 4` virtual sectors per `2048`-byte CD LBA. **No Emulation (`0`)** loads virtual sectors (`512`-byte units in the El Torito entry's sector count field) to `Load Segment:0000` (default `07C0:0000`), while **INT 13h `41h`–`48h**` uses `2048`-byte CD LBAs. |
+| **CHS geometry on emulated media** | **Mostly true** | Floppy emulation (`1`–`3`) uses standard CHS (`80` cyl / `2` heads / `18` spt for `1.44` MB, etc.). Hard disk emulation (`4`) derives geometry from the MBR partition table / BIOS translation, and `DL` is `0x80` (shifting prior `0x80+` drives up). |
+| **INT 13h `4Ah`–`4Dh` packet sizes** | **True** | Function `4Dh` uses an `8`-byte Command Packet; Functions `4Ah`–`4Ch` use a `13`-byte (`0x0D`) Specification Packet. |
+
+---
+
+### 2. Typical LBA Sector Map by Stages on a Live CD/DVD (No-Emulation Multi-Stage Boot)
+
+When building a live CD/DVD with a multi-stage bootloader (such as `stage0` -> `stage1` / `stage2` -> kernel/initramfs) using **El Torito No Emulation (`media = 0`)**:
+
+* **LBA `0x00` – `0x0F` (`0`–`15`):** System area (`16` × `2048` bytes = `32` KiB). Often left zeroed on optical media (unlike a raw HDD/USB MBR, though hybrid images can place MBR/GPT structures here).
+* **LBA `0x10` (`16`):** ISO-9660 **Primary Volume Descriptor (PVD)** (type `0x01`, `"CD001"`).
+* **LBA `0x11` (`17`):** ISO-9660 **Boot Record Volume Descriptor (BRVD)** (type `0x00`, `"CD001"`, El Torito signature, and 32-bit little-endian **Boot Catalog LBA**).
+* **LBA `0x12` (`18`) (or Volume Descriptor Set Terminator at `0x12` and Catalog at `0x13`+):** **Boot Catalog** (`2048`-byte sector):
+* Entry `0` (`+0x00`): **Validation Entry** (`0x01`, platform `0x00` for x86, `0x55AA` at `+0x1E..+0x1F`, zero-sum 16-bit checksum).
+* Entry `1` (`+0x20`): **Initial/Default Entry** (`0x88` bootable, media `0x00` No Emulation, load segment `0x0000` -> `0x07C0`, sector count in `512`-byte units, and **Stage 0 / Boot Image Start LBA**).
+
+
+* **Stage 0 (`Boot Image LBA`, e.g., `0x14` / `20`):** Loaded by the BIOS (`DL = 0xE0` on CD/DVD) to `07C0:0000` (or configured segment). Keep Stage 0 small, self-contained, and strictly using **INT 13h Extensions (`AH=42h`)** for `2048`-byte CD sectors.
+* **Stage 1 / Stage 2 / Core & Payload (`LBA_stage1`, `LBA_stage2`, ...):** Placed at known `2048`-byte LBAs (or resolved via ISO-9660 directory/extent LBA from the PVD) and read with `INT 13h AH=42h` using the `2048`-byte LBA from the CD/DVD.
+
+---
+
+### 3. Why `S0` Loops in Your Boot Flow & How to Fix It
+
+1. **Validate `"CD001"` first, then check type `0x00`:**
+Read `2048` bytes at LBA `ECX` using `INT 13h AH=42h` (`DL` = drive passed by BIOS, typically `0xE0` on CD-ROM). Confirm `"CD001"` before checking whether byte `0` is `0x00` (BRVD) or `0xFF` (Terminator).
+2. **Do not fall back to legacy `512`-byte CHS (`AH=02h`) on an optical drive:**
+On CD/DVD media, BIOS LBA extensions (`AH=42h`, checked via `AH=41h`) address `2048`-byte sectors directly. Calling CHS `AH=02h` with a floppy/HDD geometry or failing to halt/loop on error often triggers a retry or fault.
+3. **Never let `stage0` return or fall off the end:**
+End every failure/dead-end path with `cli; hlt` (in a loop), and verify `DL` is preserved from entry (`0xE0` on CD/DVD) rather than assuming `0x00` or `0x80`.
+
+---
+
+### 1. Why `S0` Loops in QEMU / SeaBIOS on a CD-ROM
+
+When `S0` prints repeatedly (`S0S0S0...`) in QEMU with `-cdrom` / `media=cdrom`:
+
+1. **BIOS / Hypervisor Retry or Reset Loop:**
+* If `stage0` executes `ret` with an uninitialized or wrong stack, jumps into garbage/unmapped memory and triggers a **triple fault** (CPU reset), or hits an unhandled exception, QEMU/SeaBIOS can re-enter the boot vector or retry the boot sequence.
+* Also check your real-mode segment setup at `stage0_entry`: ensure `CS` matches the load segment (`0x07C0` or `0x0000` depending on how `org` and the El Torito Load Segment are set), set `DS = ES = SS = CS` (or `0x0000` if `org 0x7C00`), and set a safe stack pointer `SP` below the load area before calling BIOS interrupts.
+
+
+2. **Legacy CHS (`INT 13h AH=02h`) vs. LBA Extensions (`INT 13h AH=42h`):**
+* On a CD/DVD (`DL` typically `0xE0` in No Emulation mode), SeaBIOS expects **EDD / INT 13h Extensions** (`AH=41h` check, `AH=42h` Extended Read) using **`2048`-byte LBAs**.
+* Falling back to CHS `AH=02h` (`0/0/2` or diskette/HDD CHS math) on a CD-ROM either fails (`CF=1`) or reads `2048`-byte sectors with mismatched sector assumptions. If an error path falls through instead of halting (`cli; .hlt: hlt; jmp .hlt`), execution can wander or re-trigger boot.
+
+
+3. **Volume Descriptor Scan Order & Sector Size:**
+* Scan starting at LBA `0x10` (`16` decimal), reading **`2048` bytes** per LBA.
+* Check `"CD001"` at offset `+1` first; only then check descriptor type `0x00` (Boot Record) vs. `0xFF` (Set Terminator). Never scan past a Set Terminator (`0xFF`).
+
+
+
+#### Quick QEMU / SeaBIOS Debug Checklist
+
+* Run QEMU with debug logging enabled (`-d int,cpu_reset -D Debug/qemude.log`) and optionally SeaBIOS debug output (`-chardev stdio,id=seabios -device isa-debugcon,iobase=0x402,chardev=seabios`).
+* Inspect `Debug/qemude.log` right before the repeated `S0` output for general protection (`#GP`, vector `0x0D`), invalid opcode (`#UD`, vector `0x06`), page/segment faults, or `CPU reset (triple fault)`.
+
+---
+
+### 2. Exact `2048`-Byte LBA Map for a Multi-Stage Live ISO (No Emulation)
+
+All LBAs below are **`2048`-byte (`0x800`) logical blocks** on the ISO-9660 + El Torito image:
+
+| Stage / Structure | Typical LBA (Hex / Dec) | Byte Offset (Dec / Hex) | Notes |
+| --- | --- | --- | --- |
+| **System Area** | `0x00` – `0x0F` (`0`–`15`) | `0` – `32,767` (`0x000000`–`0x007FFF`) | `16` × `2048` bytes (`32` KiB) reserved by ISO-9660. |
+| **Primary Volume Descriptor (PVD)** | `0x10` (`16`) | `32,768` (`0x008000`) | Type `0x01`, identifier `"CD001"`. |
+| **Boot Record Volume Descriptor (BRVD)** | `0x11` (`17`) | `34,816` (`0x008800`) | Type `0x00`, identifier `"CD001"`, El Torito spec, and 32-bit little-endian **Boot Catalog LBA**. |
+| **Volume Descriptor Set Terminator** | `0x12` (`18`) | `36,864` (`0x009000`) | Type `0xFF`, identifier `"CD001"`. |
+| **El Torito Boot Catalog** | `0x13` (`19`) | `38,912` (`0x009800`) | `2048`-byte sector: Entry `0` (`+0x00`) = Validation Entry (`0x01`, `0x55AA`); Entry `1` (`+0x20`) = Initial/Default Entry (`0x88`, media `0x00`, Start LBA = `LBA_S0`). |
+| **Stage 0 (`stage0` / El Torito Boot Image)** | `LBA_S0` (e.g., `0x14` / `20`) | `LBA_S0 * 2048` | Loaded by BIOS (`DL = 0xE0`) to load segment (`0x07C0` default); sector count in El Torito entry is in `512`-byte units (round up to `2048`-byte alignment). |
+| **Stage 1** | `LBA_S1` (e.g., `0x15` / `21` or right after `stage0` sectors) | `LBA_S1 * 2048` | Loaded by Stage 0 via `INT 13h AH=42h` (`2048`-byte LBAs). |
+| **Stage 2 / Kernel / Initrd** | `LBA_S2` (`LBA_S1 + S1_blocks`, etc.) | `LBA_S2 * 2048` | Loaded sequentially in `2048`-byte blocks (`1` block = `2048` bytes). |
+
+#### How to Compute and Verify Exact LBAs After Building the ISO
+
+1. **Compute sector count in `2048`-byte blocks:**
+
+$$\text{Blocks} = \left\lceil \frac{\text{FileSizeBytes}}{2048} \right\rceil = \frac{\text{FileSizeBytes} + 2047}{2048}$$
+
+
+*(Remember: El Torito's catalog entry expects the virtual sector count in **`512`-byte units**, so `Blocks * 4`.)*
+2. **Verify from the built `.iso` file:**
+* Read LBA `0x11` (`offset = 0x11 * 2048 = 0x8800`) to confirm the **Boot Catalog LBA** (little-endian `uint32` at offset `+0x47` inside the BRVD).
+* Read the Boot Catalog at `CatalogLBA * 2048`; at `+0x20 + 0x08` (`4` bytes little-endian) is **`LBA_S0`**.
+* Confirm `Stage 1` and `Stage 2` offsets directly inside the generated `.iso` (or via ISO-9660 directory extent LBA if loading files by name) rather than hardcoding blind guesses.
+
+---
+
+### 3. Stage 0 `INT 13h AH=42h` LBA Read Review & Checklist
+
+When reviewing or writing a 16-bit real-mode (`code16`) `INT 13h AH=42h` reader for a CD/DVD (`2048`-byte sectors):
+
+* **Verify Extensions First (`INT 13h AH=41h`):**
+Pass `AH = 0x41`, `BX = 0x55AA`, `DL = boot_drive`. Check `CF = 0`, `BX = 0xAA55`, and bit `0` of `CX` (`CX & 1` = device access extensions supported).
+* **Disk Address Packet (DAP) Layout (`16` bytes at `DS:SI`):**
+* `+0x00` (`1` byte): `0x10` (packet size = `16` bytes)
+* `+0x01` (`1` byte): `0x00` (reserved)
+* `+0x02` (`2` bytes): number of blocks (`2048`-byte sectors on CD-ROM) to transfer (keep small per call, e.g., `1`–`16` blocks, to avoid BIOS bounce-buffer limits)
+* `+0x04` (`4` bytes): destination buffer (`offset` `uint16`, then `segment` `uint16` in little-endian)
+* `+0x08` (`8` bytes): `64`-bit starting LBA (`2048`-byte sector number on CD/DVD)
+
+
+* **Register & Memory Safety:**
+* Preserve `DL` from BIOS entry (`0xE0` for CD/DVD) in a variable right at `stage0_entry`.
+* Set `DS` explicitly before referencing DAP/data labels, and ensure the destination buffer does not wrap across a `64` KiB segment boundary if your BIOS/path expects segment-normalized addresses.
+* Check `JC .read_error` after `INT 13h`, retry a few times (`AH=0x00` disk reset) if desired, and end on a deterministic halt loop (`cli; .halt: hlt; jmp .halt`) if it still fails.
+
+---
+
+Question 1
+
+When scanning ISO-9660 volume descriptors starting at LBA 0x10 on a CD/DVD, why should code verify the "CD001" standard identifier before checking whether byte 0 is 0x00 (Boot Record Volume Descriptor)?
+
+Response: Confirming "CD001" first ensures the block is a valid ISO-9660 descriptor rather than coincidental data with 0x00 at byte 0.
+  
+---
+
+Question 2
+
+A 6144-byte Stage 1 binary is placed on a CD/DVD at 2048-byte LBA 0x15 (21 decimal). How many 2048-byte CD sectors does Stage 1 occupy, and what is the first 2048-byte LBA immediately after it?
+
+Response: 3 sectors; next LBA is 0x18 (24 decimal)
+
+---
+
+Question 3
+
+In a 16-byte Disk Address Packet (DAP) passed in DS:SI to INT 13h AH=42h on a CD/DVD, which fields specify the 2048-byte block count, destination address, and starting LBA?
+
+Response: Block count (uint16) at +0x02, destination offset:segment (uint32) at +0x04, and starting LBA (uint64) at +0x08
+
+---
+
+Question 4
+
+During a No-Emulation CD-ROM boot in QEMU/SeaBIOS, which mistake most commonly causes stage0 to repeat its startup marker (S0) in a loop?
+
+Response: Falling back to 512-byte CHS reads (AH=02h) or executing a non-halting/faulting return path instead of halting on error and using 2048-byte LBA reads (AH=42h)
+
+```
+
+---
+
 ---
 
 # CSRTOS Autonomous Driver Synthesis 
