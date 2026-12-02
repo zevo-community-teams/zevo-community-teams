@@ -1,3 +1,7 @@
+## Se a questao fosse comigo eu ja teria removido o bandido da cadeira de bicho
+
+---
+
 ## The King University General Commandos
 
 <img width="832" height="448" alt="TjC-_JqY" src="https://github.com/user-attachments/assets/13a913c7-6afa-4a5c-ad2b-f02fc0d43d49" />
