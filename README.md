@@ -2,6 +2,12 @@
 
 ---
 
+## Apelido de Panela de Pressao antes dela sair da questao
+
+<img width="790" height="1000" alt="dua_lipa_naked_praying2" src="https://github.com/user-attachments/assets/f75938b8-abe1-4fa6-a6af-a57be803ef32" />
+
+---
+
 ## MINHAS 03 RAPARIGAS COMO DIZEM PEGANDO UM SOL - MIKAL - EDUARDA - MERABE
 
 <img width="1329" height="1200" alt="dua_lipa19" src="https://github.com/user-attachments/assets/d21e052f-2c5b-4768-bb43-929946b8075f" />
