@@ -1,6 +1,6 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
-## MUKUMBA JAPONESA DA UREIA DE KUSECO
+## MUKUMBA JAPONESA DA UREIA DO KUSECO
 
 <img width="720" height="531" alt="1fe0357ab5dc2266e9724d4523c0a9b4" src="https://github.com/user-attachments/assets/e9788537-6f06-4fcb-ab0c-893b15e9cd34" />
 
