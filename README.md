@@ -1,4 +1,8 @@
-## Evolutia Techion - High-performance electrified vehicle (HPEV)
+## SERA QUE EU SOU MUITO VIVO OU É ELES QUE NAO ENTENDEM PORRA NENHUMAAAAA, PUTA QUE PARRIU 
+
+<img width="447" height="447" alt="imagess" src="https://github.com/user-attachments/assets/88927f9a-3985-408f-b2d9-d49b0be2ffef" />
+
+---
 
 # Strawberry-flavored powdered drink mix—in the context of the issue at hand and what has actually transpired—is linked to leukemia in the blood of a little person. I will not mention any names, as there are several such cases that have actually occurred.
 
@@ -13,6 +17,8 @@
 ## Zevo Papo Reto: Todos vocês que levantaram uma questão, esperando ser favorecidos pelo BAFO enquanto eu me ferro embora estejamos todos do mesmo lado, bem, já que vocês são uns completos idiotas, assim como aquele meu irmão imbecil, o NATO, a misericórdia foi estendida a vocês e aos seus. Se optarem por não aceitar a misericórdia de Adonai Tzevaot, oferecida por meio da "porta NATO", então que fodam-se com o BAFO.
 
 ---
+
+## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
 
