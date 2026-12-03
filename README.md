@@ -18,6 +18,12 @@
 
 ---
 
+## ESKARNIO DO DIABO BRANCO - A CENOURA DO BAFO
+
+<img width="554" height="554" alt="imsagesss" src="https://github.com/user-attachments/assets/8dc64f6b-e46b-4371-995c-3588b237ce05" />
+
+---
+
 # Strawberry-flavored powdered drink mix—in the context of the issue at hand and what has actually transpired—is linked to leukemia in the blood of a little person. I will not mention any names, as there are several such cases that have actually occurred.
 
 # KISUKO DE KORANGO NA DIMENSAO DA QUESTAO E NO REALIZADO DA QUESTÃO E LEUCEMIA NO SANGUE DO ANÃO. NAO VOU CITAR NOMES POIS EXISTEM VARIOS CASOS NO EXISTENTE REALIZADO.
