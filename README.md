@@ -2,6 +2,10 @@
 
 ---
 
+## Ela comecou como modelo desfilando na passarela 
+
+---
+
 ## Morta Fome da Libia - Eduarda Kratevagem
 
 https://github.com/user-attachments/assets/b8c897ce-6ea4-44db-b696-19f39a5fb40f
