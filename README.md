@@ -2,7 +2,7 @@
 
 ---
 
-## Quem e esse cabo gato, cheio de melasma no rosto quem come a Kraterva
+## Quem e esse cabo gato, cheio de melasma no rosto quem come a Kraterva, trabalhei com Gen. Laranjeira no Cmd da 10RM, 52 CT Cel Marcos Exercito Brasileiro, Cade O Cardoso e Borzino E Goncalves e Marreiros
 
 ---
 
