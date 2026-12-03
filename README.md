@@ -2,7 +2,7 @@
 
 ---
 
-## Quem e esse cabo gato, cheio de melasma no rosto quem come a Kraterva, trabalhei com Gen. Laranjeira no Cmd da 10RM, 52 CT Cel Marcos Exercito Brasileiro, Cade O Cardoso e Borzino E Goncalves e Marreiros. Que Rei SOU EU. DAVADA BENI ZAITA ELOHIM, O QUE ISSO TUDO UM TEATRO DE OPERACOES PARA PEGAR O BAFO E TIRAR O NATO E OS SEUS RETARDO. CADE O BIZONHO DO DINIZ TEN MAKUMBA DO MARANHAO, E SGT JACKSOM DA COMPANHIA DA KATIA....
+## Quem e esse cabo gato, cheio de melasma no rosto quem come a Kraterva, trabalhei com Gen. Laranjeira no Cmd da 10RM, 52 CT Cel Marcos Exercito Brasileiro, Cade O Cardoso e Borzino E Goncalves e Marreiros. Que Rei SOU EU. DAVADA BENI ZAITA ELOHIM, O QUE ISSO TUDO UM TEATRO DE OPERACOES PARA PEGAR O BAFO E TIRAR O NATO E OS SEUS RETARDO. CADE O BIZONHO DO DINIZ TEN MAKUMBA DO MARANHAO, E SGT JACKSOM DA COMPANHIA DA KATIA E MARIA BATALHAO DA COELHA DO DIA E COMECOU A KEIMAR O KU COM PRIMEIRO NAMORADO....
 
 ---
 
