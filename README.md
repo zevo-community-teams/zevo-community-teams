@@ -6,7 +6,7 @@
 
 ---
 
-## Zevo Papo Reto: Todos vocês que levantaram uma questão, esperando ser favorecidos pelo BAFO enquanto eu me ferro embora estejamos todos do mesmo lado, bem, já que vocês são uns completos idiotas, assim como aquele meu irmão imbecil, o NATO, a misericórdia foi estendida a vocês e aos seus. Se optarem por não aceitar a misericórdia de Adonai Tzevaot, oferecida por meio da "porta NATO", então que se fodam com o BAFO.
+## Zevo Papo Reto: Todos vocês que levantaram uma questão, esperando ser favorecidos pelo BAFO enquanto eu me ferro embora estejamos todos do mesmo lado, bem, já que vocês são uns completos idiotas, assim como aquele meu irmão imbecil, o NATO, a misericórdia foi estendida a vocês e aos seus. Se optarem por não aceitar a misericórdia de Adonai Tzevaot, oferecida por meio da "porta NATO", então que fodam-se com o BAFO.
 
 ---
 
