@@ -8,6 +8,14 @@
 
 ## KAPIT ??? CONTRADITADA DO KU DO BAFO DO NATO PRETO OTARIO
 
+---
+
+## QUEM ESSE BICHO NA QUESTAO ??? RAZINHO BAFO DE BOSTA, FILHO DE RA COM A BATACH
+
+<img width="595" height="336" alt="imassges" src="https://github.com/user-attachments/assets/b1da5a3c-8a7e-481a-aca6-a47d7bba0ee5" />
+
+---
+
 <img width="447" height="447" alt="imagess" src="https://github.com/user-attachments/assets/88927f9a-3985-408f-b2d9-d49b0be2ffef" />
 
 ---
