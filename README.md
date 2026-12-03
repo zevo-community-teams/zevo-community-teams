@@ -4,6 +4,14 @@
 
 ## E QUEM E ESSA PORRA NA QUESTAO ??? E UM TAL DE EX-CABO SOUSA ENTRE MUITAS BOSTAS NA FOTA
 
+---
+
+## TA AQUI O BARBUDAO DA QUESTAO DA TENENTE KUSAO 
+
+<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
+
+---
+
 <img width="515" height="388" alt="imagedds" src="https://github.com/user-attachments/assets/4c557c61-34fd-40af-af91-47a64c1a1012" />
 
 <img width="463" height="663" alt="imazges" src="https://github.com/user-attachments/assets/d96e0817-d959-4d88-a6a9-6661ba754f1e" />
