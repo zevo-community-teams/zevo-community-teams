@@ -2,6 +2,8 @@
 
 ## e a makumba brazileia ???
 
+<img width="522" height="622" alt="1_captura_de_tela_2024_06_27_091508-38720823" src="https://github.com/user-attachments/assets/25f7847a-dcd5-4a73-ab7f-7f5627acaf14" />
+
 <img width="420" height="280" alt="ixmassssges" src="https://github.com/user-attachments/assets/e753eca0-8f6b-4eda-8782-c2c7dd9f1492" />
 
 ### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (Gairā Shōgun - MAKUMBA JAPONES SHOGUN)
