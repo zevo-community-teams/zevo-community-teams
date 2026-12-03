@@ -2,13 +2,11 @@
 
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
 
----
-
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(19)" src="https://github.com/user-attachments/assets/fc7053c6-18ee-46aa-92e9-d4fdc190fe73" />
 
----
-
 <img width="832" height="448" alt="ooM0jIgb" src="https://github.com/user-attachments/assets/29cf15e4-e888-442b-a00e-d3892ebb84ca" />
+
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(44)" src="https://github.com/user-attachments/assets/81f19515-094b-4bf5-a625-5ab828f8977a" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -24,6 +22,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+---
 
 # El Torito Bootable CD-ROM Format Specification
 
