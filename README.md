@@ -1,5 +1,9 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
+## MUKUMBA JAPONESA DA UREIA
+
+<img width="720" height="531" alt="1fe0357ab5dc2266e9724d4523c0a9b4" src="https://github.com/user-attachments/assets/e9788537-6f06-4fcb-ab0c-893b15e9cd34" />
+
 ## e a makumba brazileia ???
 
 <img width="522" height="622" alt="1_captura_de_tela_2024_06_27_091508-38720823" src="https://github.com/user-attachments/assets/25f7847a-dcd5-4a73-ab7f-7f5627acaf14" />
