@@ -2,11 +2,11 @@
 
 ---
 
-## Zevo Papo Reto: All of you who raised an issue, hoping to be favored by the "BAFO" while I get screwedv even though we are all one and the same you are truly idiots, just like my own brother, Nato. Mercy was extended to them and their kin, but since they refuse the mercy of Adonai Tzevaot offered through the "Nato" gateway well, to hell with the "BAFO."
+## Zevo Papo Reto: To all of you who raised an issue, hoping to be favored by BAFO while I get screwed—even though we’re all on the same side well, since you’re complete idiots, just like that moron brother of mine, NATO, mercy has been extended to you and yours. If you choose not to accept the mercy of Adonai Tzevaot, offered through the "NATO door," then go fuck yourselves with BAFO.
 
 ---
 
-## Zevo Papo Reto: Todos vocês que abriram questão para serem favorecidos pelo BAFO e eu ser fudido sendo todos nos do mesmo, mas como realmente são idiotas igual o retardo do meu irmão nato foi feito misercordia a  eles e dos deles, que não aceitar a misericordia de Adonai Tzevaot pela porta NATO, foda-se com o BAFO.
+## Zevo Papo Reto: Todos vocês que levantaram uma questão, esperando ser favorecidos pelo BAFO enquanto eu me ferro embora estejamos todos do mesmo lado, bem, já que vocês são uns completos idiotas, assim como aquele meu irmão imbecil, o NATO, a misericórdia foi estendida a vocês e aos seus. Se optarem por não aceitar a misericórdia de Adonai Tzevaot, oferecida por meio da "porta NATO", então que se fodam com o BAFO.
 
 ---
 
