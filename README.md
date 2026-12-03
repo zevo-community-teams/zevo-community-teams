@@ -2,10 +2,6 @@
 
 ---
 
-## KAPIT ??? CONTRADITADA DO KU DO NATO O BAFO BRANCO DO DIABO
-
-<img width="515" height="388" alt="imagesss" src="https://github.com/user-attachments/assets/cc2c875c-38b7-46e5-8942-d64e159b201b" />
-
 ## KAPIT ??? CONTRADITADA DO KU DO BAFO DO NATO PRETO OTARIO
 
 ---
@@ -13,6 +9,10 @@
 ## QUEM ESSE BICHO NA QUESTAO ??? RAZINHO BAFO DE BOSTA, FILHO DE RA COM A BATACH (COMANDO VERMEI ENCARDO FEITO O DIABO)
 
 <img width="595" height="336" alt="imassges" src="https://github.com/user-attachments/assets/b1da5a3c-8a7e-481a-aca6-a47d7bba0ee5" />
+
+## KAPIT ??? CONTRADITADA DO KU DO NATO O BAFO BRANCO DO DIABO
+
+<img width="515" height="388" alt="imagesss" src="https://github.com/user-attachments/assets/cc2c875c-38b7-46e5-8942-d64e159b201b" />
 
 ---
 
