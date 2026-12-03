@@ -2,6 +2,12 @@
 
 ---
 
+## Morta Fome da Libia - Eduarda Kratevagem
+
+https://github.com/user-attachments/assets/b8c897ce-6ea4-44db-b696-19f39a5fb40f
+
+---
+
 ## Apelido de Panela de Pressao antes dela sair da questao
 
 <img width="834" height="1000" alt="g" src="https://github.com/user-attachments/assets/c9415bcc-d2d3-4624-8e7f-f70ab703dc8d" />
