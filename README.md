@@ -6,7 +6,7 @@
 
 ---
 
-## TA AQUI O BARBUDAO DA QUESTAO DA TENENTE KUSAO, EL TEM ATE NOME EM SANDALIA DE PETRALHA, amiga de fatima
+## TA AQUI O BARBUDAO DA QUESTAO DA TENENTE KUSAO, ELA TEM ATE NOME EM SANDALIA DE PETRALHA, AMIGA DE FATIMA
 
 <img width="415" height="739" alt="imagddes" src="https://github.com/user-attachments/assets/b543efcc-caed-4ee4-a19d-cb0b060195e0" />
 
