@@ -18,7 +18,7 @@
 
 ---
 
-## ESKARNIO DO DIABO BRANCO - A CENOURA DO BAFO
+## ESKARNIO DO DIABO DO NATO - A CENOURA DO BAFO
 
 <img width="554" height="554" alt="imsagesss" src="https://github.com/user-attachments/assets/8dc64f6b-e46b-4371-995c-3588b237ce05" />
 
