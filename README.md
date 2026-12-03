@@ -1,5 +1,9 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
+## E QUEM ESSE DIABO DOS OLHOS ESTRAGADOS COM CARA DE ASIATICO
+
+<img width="220" height="428" alt="imsssages" src="https://github.com/user-attachments/assets/5cb65dd0-1592-4b15-b029-7cf293734fdd" />
+
 ## MUKUMBA JAPONESA DA UREIA DO KUSECO
 
 <img width="524" height="271" alt="imagsses" src="https://github.com/user-attachments/assets/ac0a4e7c-c30b-4bee-8677-d1764465c9a3" />
