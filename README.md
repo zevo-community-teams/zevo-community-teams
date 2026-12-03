@@ -2,7 +2,7 @@
 
 ---
 
-## Zevo Papo Reto: To all of you who raised an issue, hoping to be favored by BAFO while I get screwed—even though we’re all on the same side well, since you’re complete idiots, just like that moron brother of mine, NATO, mercy has been extended to you and yours. If you choose not to accept the mercy of Adonai Tzevaot, offered through the "NATO door," then go fuck yourselves with BAFO.
+## Zevo Papo Reto: To all of you who raised an issue, hoping to be favored by BAFO while I get screwed even though we’re all on the same side well, since you’re complete idiots, just like that moron brother of mine, NATO, mercy has been extended to you and yours. If you choose not to accept the mercy of Adonai Tzevaot, offered through the "NATO door," then go fuck yourselves with BAFO.
 
 ---
 
