@@ -2,6 +2,8 @@
 
 ## MUKUMBA JAPONESA DA UREIA DO KUSECO
 
+<img width="524" height="271" alt="imagsses" src="https://github.com/user-attachments/assets/ac0a4e7c-c30b-4bee-8677-d1764465c9a3" />
+
 <img width="720" height="531" alt="1fe0357ab5dc2266e9724d4523c0a9b4" src="https://github.com/user-attachments/assets/e9788537-6f06-4fcb-ab0c-893b15e9cd34" />
 
 ## e a makumba brazileia ???
