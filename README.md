@@ -2,7 +2,7 @@
 
 ---
 
-## Ela comecou como modelo desfilando na passarela 
+## Ela comecou como modelo desfilando na passarela na piscina
 
 ---
 
