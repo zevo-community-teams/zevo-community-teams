@@ -1,6 +1,6 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
-## RAPAZ O RIO GRANDE DA VARZE DO KU TA SO OS RESTOS, HAHAHHA, O BICHO ARROMBADO E FLAVIO DO BAFO, E POIS QUE E GAUCHO TSHE ????
+## RAPAZ O RIO GRANDE DA VARZE DO KU TA SO OS RESTOS, HAHAHHA, O BICHO ARROMBADO E FLAVIO DO BAFO, E POIS QUE E GAUCHO TSHE, QUATRO SENTADO NO MESMO BANCO ARROMBADO ????
 
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
 
