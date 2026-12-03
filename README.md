@@ -1,20 +1,12 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
-## ESTA VAI PARA O CB SALARIO E A SUA PUTA DO DIABO E PIXULECO OTARIO SEM VENTILADOR PARA MATAR O CALOR DO rabo - SE  A QUESTAO FOSSE COMIGO A TERCEIRA GUERRA MUNDIAL COMECA NOW, MAS COMO E COM NATO, ESTA SENDO RETARDADOA PARA TIRAR OS DO NATO QUE TEM SEREM SALVOS, OS ESCOLHIDOS...
-
----
-
-# PQ A ARROMBADA DA KRATERA VAI PARA O PATO O PATO SE ELA JA SAIU DA QUESTAO, CB SALARIO ????
-
-<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(19)" src="https://github.com/user-attachments/assets/fc7053c6-18ee-46aa-92e9-d4fdc190fe73" />
-
----
-
-## QUEM E QUE VAI PAGAR PATO ADVOGADO DO DIABO PINCEL ABRANTES EX- SGT TAMPAO MIOJO DE DIVERSAO ABRANTES KAKAKAK ???? QUEM FICA NA QUESTAO CONTRADITANDO PARA SER FAVORECIDO PELO SEU DIABO BAFO... E QUEM SAIU FOI LIBERADO, ENTAO QUEM VAI PAGAR O PATO E OS CONTRADITORES E AS CONTRADITORAS DO BAFO... 
-
 ---
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
+
+---
+
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(19)" src="https://github.com/user-attachments/assets/fc7053c6-18ee-46aa-92e9-d4fdc190fe73" />
 
 ---
 
