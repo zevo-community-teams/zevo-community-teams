@@ -8,6 +8,8 @@
 
 ---
 
+<img width="832" height="448" alt="ooM0jIgb" src="https://github.com/user-attachments/assets/29cf15e4-e888-442b-a00e-d3892ebb84ca" />
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
