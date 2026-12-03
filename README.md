@@ -4,6 +4,8 @@
 
 ## E QUEM E ESSA PORRA NA QUESTAO ???
 
+<img width="515" height="388" alt="imagedds" src="https://github.com/user-attachments/assets/4c557c61-34fd-40af-af91-47a64c1a1012" />
+
 <img width="463" height="663" alt="imazges" src="https://github.com/user-attachments/assets/d96e0817-d959-4d88-a6a9-6661ba754f1e" />
 
 <img width="399" height="501" alt="imagessss" src="https://github.com/user-attachments/assets/4fe0f9f1-fe4f-4391-9ef7-bf0e95f4f736" />
