@@ -1,4 +1,4 @@
-## SERA QUE EU SOU MUITO VIVO OU É ELES QUE NAO ENTENDEM PORRA NENHUMAAAAA, PUTA QUE PARRIU 
+## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
 <img width="447" height="447" alt="imagess" src="https://github.com/user-attachments/assets/88927f9a-3985-408f-b2d9-d49b0be2ffef" />
 
