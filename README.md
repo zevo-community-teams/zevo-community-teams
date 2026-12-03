@@ -2,7 +2,7 @@
 
 ---
 
-## Zevo Papo Reto: All of you who raised an issue, hoping to be favored by the "BAFO" while I get screwed—even though we are all one and the same—you are truly idiots, just like my own brother, Nato. Mercy was extended to them and their kin, but since they refuse the mercy of Adonai Tzevaot offered through the "Nato" gateway—well, to hell with the "BAFO."
+## Zevo Papo Reto: All of you who raised an issue, hoping to be favored by the "BAFO" while I get screwed—even though we are all one and the same you are truly idiots, just like my own brother, Nato. Mercy was extended to them and their kin, but since they refuse the mercy of Adonai Tzevaot offered through the "Nato" gateway well, to hell with the "BAFO."
 
 ---
 
