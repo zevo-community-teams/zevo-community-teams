@@ -2,7 +2,14 @@
 
 ---
 
+## E QUEM E ESSA PORRA NA QUESTAO ???
+
+<img width="399" height="501" alt="imagessss" src="https://github.com/user-attachments/assets/4fe0f9f1-fe4f-4391-9ef7-bf0e95f4f736" />
+
+---
+
 ## QUEM ESSE BICHO NA QUESTAO ??? RAZINHO BAFO DE BOSTA, FILHO DE RA COM A BATACH (COMANDO VERMEI ENCARDO FEITO O DIABO)
+
 
 <img width="595" height="336" alt="imassges" src="https://github.com/user-attachments/assets/b1da5a3c-8a7e-481a-aca6-a47d7bba0ee5" />
 
