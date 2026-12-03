@@ -1,5 +1,9 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
+### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (hwang jang lee)
+
+<img width="738" height="414" alt="imssages" src="https://github.com/user-attachments/assets/796977cc-308c-4d5f-8fb8-5a03da581c79" />
+
 ---
 
 ## E QUEM E ESSA PORRA NA QUESTAO ??? E UM TAL DE EX-CABO SOUSA ENTRE MUITAS BOSTAS NA FOTA
