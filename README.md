@@ -1,6 +1,6 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
-<img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
+<img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(19)" src="https://github.com/user-attachments/assets/fc7053c6-18ee-46aa-92e9-d4fdc190fe73" />
 
