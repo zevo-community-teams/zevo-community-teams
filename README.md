@@ -1,20 +1,6 @@
-## ESTAO GOSTANDO DO BAFO DE MACACO SAFADO ENTAO NAO RECLAMA PRA MIM ABRINDO QUESTAO CONTRA MIM, PORQUE CUMIM E ASSIM.
-
-## Vergonha Nacional - Para favorecer macaco no calor do bafo termine mais cedo o intervalo, para ser piada para a macacada federalizada. Ventilador em sala de aula, merenda escolar ??? vixe de ser para luxar a politica da picaretagem do bafo ainda bem que nao do coronelado queimado, amanha mesmo a vergonha economica da saude e educacao acabava com a morte do negao na questao. Tirano foi sacrementado por que ponto de vista diference por ser do lado do nato. Se eu fosse do coronelado ativado general macaco era cruxifixado e capitao politizado esquartejado.
-
-## Dinheiro nacionalizado como minha divida extremista ??? Pelotao de fuzilamento para os apoiadores do diabo da questao do nato.
-
-## Se eu fosse o cmt do exercito a amanha ele era um homem morto na historia da questao do nato.
-
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
 ---
-
-<h3>The Zevo Spiking Supercar</h3>
-
----
-
-<h3>Para o vovó português que coleciona carros modernos do pipoco.</h3>
 
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
 
