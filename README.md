@@ -1,16 +1,10 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
-## SERA GONZALES EX-CABEX, QUE ESTOU FALANDO EN JAVANES ??? PRIMEIRO O NATO TEM QUE TIRAR ELES E DELES PINCEL ABRAVANTES DA RAPIDINHA INTINERANTE DA SEXTA SUKER, E CLARO QUE LEVAR JULITA PARA O ALTO MAR, PARA ELA GOZAR.. LEMBRA DE RACHEL, LEIA, ZIPA E BILA ... COMO NAO PODE MININO DINIZ DA INFANTARIA DO LENCOL KAGADO PELA FACCAO DO FERREIRA DA KESTAO DE KEIMAR AS BEIRAS NA SEXTA FEIRA ????
-
----
-
-## EU QUERO E QUE PEGUE FOGO QUE PARA EU COMER PEIXE FRITO COM ARROZ E PRIQUITO, QUE E PARA O PRESIDENTE SER KUZIDO NO PINIKU
+## A PERGUNTA QUE NAO SOKAR E ???? SERA QUE ELES JA CONSEGUIRAM BUTAR O BUTIMAN NO 1 DELES ????
 
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
 
 ---
-
-## SAMARIA BATI JOAQUIM
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(19)" src="https://github.com/user-attachments/assets/fc7053c6-18ee-46aa-92e9-d4fdc190fe73" />
 
