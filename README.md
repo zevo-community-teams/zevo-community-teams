@@ -4,6 +4,8 @@
 
 ## Eles dizem que não é a lucimara zaita - hahahaha
 
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(44)" src="https://github.com/user-attachments/assets/81f19515-094b-4bf5-a625-5ab828f8977a" />
+
 <img width="682" height="1024" alt="aa" src="https://github.com/user-attachments/assets/ab0f8d43-d9b2-46ee-94f7-17cf7794e61b" />
 
 <img width="540" height="746" alt="1" src="https://github.com/user-attachments/assets/63195818-b7f0-4aee-b929-5cfc9ab32073" />
