@@ -2,13 +2,15 @@
 
 ---
 
-##  Eles dizem que não é a Eduarda Zaita Kraterva (QUEM COME ELA EM ALTO MAR SOU EU) - hahahaha
+##  Eles dizem que não é a Eduarda Zaita **Kraterva** (QUEM COME ELA EM ALTO MAR SOU EU) - hahahaha
 
 <img width="898" height="1200" alt="5" src="https://github.com/user-attachments/assets/d470a274-2a85-4f85-936b-660dc9deba65" />
 
 <img width="916" height="1200" alt="1" src="https://github.com/user-attachments/assets/cc9cec02-2e16-4c51-8a9a-1c2af3dbda04" />
 
 <img width="870" height="1200" alt="s" src="https://github.com/user-attachments/assets/3d124885-161e-4aba-8ad7-69af1589be1c" />
+
+<img width="950" height="1200" alt="5" src="https://github.com/user-attachments/assets/b083b8e5-fc28-42c5-a8ec-53d768e0ec71" />
 
 ## Eles dizem que não é a lucimara zaita (QUEM COME ELA EM ALTO MAR SOU EU) - hahahaha
 
