@@ -1,5 +1,9 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
+## O CABO SALARIO CONCERTEZA JA RESOLVEU O SEU PROBLEMA COM O BUTTMAN - HAHAHAHAH
+
+<img width="387" height="516" alt="images" src="https://github.com/user-attachments/assets/3d3c1d07-71b7-4306-9782-e4cc31773270" />
+
 ## RAPAZ O RIO GRANDE DA VARZE DO KU TA SO OS RESTOS, HAHAHHA, O BICHO ARROMBADO E FLAVIO DO BAFO, E POIS QUE E GAUCHO TSHE, QUATRO SENTADO NO MESMO BANCO ARROMBADO, SO DA FLAVIO NA QUESTAO DO BAFO, DO KU ARROBADO, FORAM CONTRADITAR O BAFO E KU TA TODO ARROMBADO, IGUAL O DO CABO SALAFLAVIO JMB, O SHE BEBEU VENENO NO CALCULO, E SERPENTE VENENOZA DA ARTILHARIA DIABO, QUE A COBRA VAI FUMAR ENTRANDO E NO SEU RABO.
 
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
