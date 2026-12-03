@@ -2,6 +2,10 @@
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
+<img width="832" height="448" alt="iytC5-DD" src="https://github.com/user-attachments/assets/a00c554a-2996-46d7-a4cc-86a70827bdc2" />
+
+---
+
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
