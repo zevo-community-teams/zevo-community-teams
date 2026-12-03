@@ -1,5 +1,15 @@
 ## Evolutia Techion - High-performance electrified vehicle (HPEV)
 
+---
+
+## Zevo Papo Reto: All of you who raised an issue, hoping to be favored by the "BAFO" while I get screwed—even though we are all one and the same—you are truly idiots, just like my own brother, Nato. Mercy was extended to them and their kin, but since they refuse the mercy of Adonai Tzevaot offered through the "Nato" gateway—well, to hell with the "BAFO."
+
+---
+
+## Zevo Papo Reto: Todos vocês que abriram questão para serem favorecidos pelo BAFO e eu ser fudido sendo todos nos do mesmo, mas como realmente são idiotas igual o retardo do meu irmão nato foi feito misercordia a  eles e dos deles, que não aceitar a misericordia de Adonai Tzevaot pela porta NATO, foda-se com o BAFO.
+
+---
+
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
 
 ---
