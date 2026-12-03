@@ -1,5 +1,9 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
+### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (Gairā Shōgun - MAKUMBA JAPONES SHOGUN)
+
+<img width="516" height="387" alt="isssmages" src="https://github.com/user-attachments/assets/ca5585f1-080a-4ea0-bc24-43358b706575" />
+
 ### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (hwang jang lee - died)
 
 <img width="738" height="414" alt="imssages" src="https://github.com/user-attachments/assets/796977cc-308c-4d5f-8fb8-5a03da581c79" />
