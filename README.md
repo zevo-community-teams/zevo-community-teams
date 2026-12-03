@@ -8,6 +8,8 @@
 
 ##  Eles dizem que não é a Eduarda Zaita **Kraterva** (QUEM COME ELA EM ALTO MAR SOU EU) - hahahaha
 
+<img width="1000" height="968" alt="ss" src="https://github.com/user-attachments/assets/1a077a77-ccaa-4e6b-b4ef-be3b81366510" />
+
 <img width="999" height="838" alt="ss" src="https://github.com/user-attachments/assets/229847c9-9791-4265-981a-2a871b61bba1" />
 
 <img width="587" height="1072" alt="S" src="https://github.com/user-attachments/assets/efd6d693-160d-44c7-8fec-6cc47838e585" />
