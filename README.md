@@ -1,6 +1,6 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU
 
-## E QUEM É ESSE BICHO PRETO CRUXIFICADO ???
+## E QUEM É ESSE BICHO PRETO CRUXIFICADO ??? AFILHADO DO NATO E QUEM E O EQUIVALENTE DELE NOS DIAS HOJE ???
 
 <img width="335" height="311" alt="imsssssages" src="https://github.com/user-attachments/assets/cf29dc88-1deb-422b-bd26-724d9520269a" />
 
