@@ -6,7 +6,7 @@
 
 ---
 
-## ELA NAO E BATI SEBA - STUPID GIRLS - SAMARA SAMPAIO !!!
+## ELA NAO E BATI SEBA - STUPID GIRLS - O EX-SAMARA SAMPAIO !!!
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(19)" src="https://github.com/user-attachments/assets/fc7053c6-18ee-46aa-92e9-d4fdc190fe73" />
 
