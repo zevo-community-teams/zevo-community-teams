@@ -4,6 +4,8 @@
 
 ## General Guyler - INVERTEU O ANUS DA PROVA - E EU SOU JAPAO NA QUESTAO ???
 
+<img width="387" height="516" alt="imsassges" src="https://github.com/user-attachments/assets/74cb0551-2277-436c-a75d-7404e278b11d" />
+
 <img width="516" height="387" alt="isssmages" src="https://github.com/user-attachments/assets/ca5585f1-080a-4ea0-bc24-43358b706575" />
 
 ### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (hwang jang lee - died)
