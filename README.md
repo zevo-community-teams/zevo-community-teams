@@ -8,6 +8,8 @@
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(44)" src="https://github.com/user-attachments/assets/81f19515-094b-4bf5-a625-5ab828f8977a" />
 
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(33)" src="https://github.com/user-attachments/assets/6822fe4c-5189-4b38-ba69-789bb20eb5ff" />
+
 <img width="832" height="448" alt="ooM0jIgb" src="https://github.com/user-attachments/assets/29cf15e4-e888-442b-a00e-d3892ebb84ca" />
 
 <!--
