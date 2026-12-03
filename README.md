@@ -2,7 +2,7 @@
 
 ---
 
-## E QUEM E ESSA PORRA NA QUESTAO ???
+## E QUEM E ESSA PORRA NA QUESTAO ??? E UM TAL DE EX-CABO SOUSA ENTRE MUITAS BOSTAS NA FOTA
 
 <img width="515" height="388" alt="imagedds" src="https://github.com/user-attachments/assets/4c557c61-34fd-40af-af91-47a64c1a1012" />
 
