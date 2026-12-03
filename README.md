@@ -6,6 +6,8 @@
 
 <img width="898" height="1200" alt="5" src="https://github.com/user-attachments/assets/d470a274-2a85-4f85-936b-660dc9deba65" />
 
+<img width="916" height="1200" alt="1" src="https://github.com/user-attachments/assets/cc9cec02-2e16-4c51-8a9a-1c2af3dbda04" />
+
 ## Eles dizem que não é a lucimara zaita (QUEM COME ELA EM ALTO MAR SOU EU) - hahahaha
 
 <img width="1000" height="760" alt="taylor_swift_hijab" src="https://github.com/user-attachments/assets/b5f96018-12e9-46bf-b204-1590d47a5586" />
