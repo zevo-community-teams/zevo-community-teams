@@ -1,5 +1,9 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
+## e a makumba brazileia ???
+
+<img width="420" height="280" alt="ixmassssges" src="https://github.com/user-attachments/assets/e753eca0-8f6b-4eda-8782-c2c7dd9f1492" />
+
 ### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (Gairā Shōgun - MAKUMBA JAPONES SHOGUN)
 
 ## General Guyler - INVERTEU O ANUS DA PROVA - E EU SOU JAPAO NA QUESTAO ???
