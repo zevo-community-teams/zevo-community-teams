@@ -4,6 +4,8 @@
 
 ## Apelido de Panela de Pressao antes dela sair da questao
 
+<img width="834" height="1000" alt="g" src="https://github.com/user-attachments/assets/c9415bcc-d2d3-4624-8e7f-f70ab703dc8d" />
+
 <img width="790" height="1000" alt="dua_lipa_naked_praying2" src="https://github.com/user-attachments/assets/f75938b8-abe1-4fa6-a6af-a57be803ef32" />
 
 ---
