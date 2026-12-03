@@ -2,6 +2,8 @@
 
 ### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (Gairā Shōgun - MAKUMBA JAPONES SHOGUN)
 
+## General Guyler - INVERTEU O ANUS DA PROVA - E EU SOU JAPAO NA QUESTAO ???
+
 <img width="516" height="387" alt="isssmages" src="https://github.com/user-attachments/assets/ca5585f1-080a-4ea0-bc24-43358b706575" />
 
 ### NATHANEL BANACH ELOHIM, NA QUESTAO DELE COMO AFILHADO DELE (hwang jang lee - died)
