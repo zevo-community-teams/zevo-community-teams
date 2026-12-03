@@ -4,6 +4,10 @@
 
 <img width="335" height="311" alt="imsssssages" src="https://github.com/user-attachments/assets/cf29dc88-1deb-422b-bd26-724d9520269a" />
 
+## COM O DEVIDO RESPEITO AO SENHOR MILTON NASCIMENTO, AFILHADO DO NATO GENETICAMENTE E A LINHAGEM NO CRUFIXADO COMO ALUNO DO BAFO DO DIABO..
+
+<img width="1920" height="1080" alt="milton-nascimento-202ss5-foto-reproducao-instagram" src="https://github.com/user-attachments/assets/52269865-0e2d-4364-b2a7-478a9a849005" />
+
 ## CARA DE RAPARIGA CRUFIXADA PELA SUA DIABA NO DAVA ??? QUEM ESSE DIABO CRUXIFIADO PELO SEU DIABO NA SUA QUESTAO ??? NATHANEL BANA KEIMA KARITEL - HAHAHHAH
 
 <img width="620" height="310" alt="imassssssges" src="https://github.com/user-attachments/assets/e188efc8-1762-4277-a679-b2502be577ca" />
