@@ -2,7 +2,9 @@
 
 ---
 
-## Eles dizem que não é a lucimara zaita - hahahaha
+## Eles dizem que não é a lucimara zaita (QUEM COME ELA EM ALTO MAR SOU EU) - hahahaha
+
+<img width="1000" height="760" alt="taylor_swift_hijab" src="https://github.com/user-attachments/assets/b5f96018-12e9-46bf-b204-1590d47a5586" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(44)" src="https://github.com/user-attachments/assets/81f19515-094b-4bf5-a625-5ab828f8977a" />
 
