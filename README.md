@@ -1,5 +1,9 @@
 ## SERA QUE EU SOU MUITO VIVO OU É ELES SÃO MUITO BURRO, PUTA QUE PARRIU 
 
+## CARA DE RAPARIGA CRUFIXADA PELA SUA DIABA NO DAVA
+
+<img width="620" height="310" alt="imassssssges" src="https://github.com/user-attachments/assets/e188efc8-1762-4277-a679-b2502be577ca" />
+
 ## E QUEM ESSE DIABO DOS OLHOS ESTRAGADOS COM CARA DE ASIATICO
 
 <img width="220" height="428" alt="imsssages" src="https://github.com/user-attachments/assets/5cb65dd0-1592-4b15-b029-7cf293734fdd" />
