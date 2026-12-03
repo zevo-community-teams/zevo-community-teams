@@ -2,7 +2,7 @@
 
 ---
 
-## EU QUERO E QUE PEGUE FOGO QUE PARA EU COMER PEIXE FRITO COM ARROZ E PRIQUITO
+## EU QUERO E QUE PEGUE FOGO QUE PARA EU COMER PEIXE FRITO COM ARROZ E PRIQUITO, QUE E PARA O PRESIDENTE SER KUZIDO
 
 <img width="832" height="448" alt="the-davada-beni-zaita-elohim-is-supreme-commander-cap(7)" src="https://github.com/user-attachments/assets/61744df6-5086-4eb7-b5bd-cbf47babb4cc" />
 
