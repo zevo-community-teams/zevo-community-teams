@@ -1,3 +1,5 @@
+## My name is Eminem, is an American rapper, songwriter, music producer, and actor.
+
 <img width="832" height="448" alt="9hzlJlxj" src="https://github.com/user-attachments/assets/1fb8e483-db0a-4df8-a280-6431c90c0caf" />
 
 <img width="832" height="448" alt="6fYKm1YC" src="https://github.com/user-attachments/assets/736fd5d4-cc29-45ca-887e-e95f329d022d" />
