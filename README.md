@@ -2,6 +2,10 @@
 
 ---
 
+## A TUA HORA ATOLADA E PEDRA DO BAFO TA CHEGANDO AO PONTO FINAL, NAO SAIR PELA PORTA NATO, VOU EMPURAR UMA BOMBA ATOMICA NO RABO DOS MULSUMACNOS OTRARIO EM NOME DE ALLA ADONAI O TEMIDO E MISERCORDISO EM NOME DE MOHAMED O RETORVERTIDO
+
+---
+
 ## Lieutenant General Benny Gantz, blow up all the Muslim mosques, churches, and other buildings—it’s not in accordance with the Torah; I want to see what the Muslims will do.
 
 ---
