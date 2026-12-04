@@ -8,7 +8,7 @@
 
 ## VIDE O EXEMPLO ABAIXO DA 3 LISTRAS DE CAPIROTAO
 
-<img width="1600" height="2133" alt="633211-45" src="https://github.com/user-attachments/assets/ddce3c92-316f-4a04-9871-a885d0186e15" />
+<img width="1600" height="952" alt="633211-45" src="https://github.com/user-attachments/assets/382bfdb6-4e9d-4474-b6a2-a1584b8ac964" />
 
 ---
 
