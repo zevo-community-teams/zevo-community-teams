@@ -1,3 +1,5 @@
+## A GALERA FEZ QUAL CURSO PARA COMANDAR QUEIMADOS???
+
 ## ESSE E MELHOR DISTINTO DE BOLSO PARA COLOLEL KEIMADO
 
 <img width="447" height="447" alt="imagSSes" src="https://github.com/user-attachments/assets/33bf57f8-6761-4255-9cf1-34e791b2aeb8" />
