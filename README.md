@@ -1,5 +1,7 @@
 ## My Brother Richard Eminen 
 
+<img width="832" height="448" alt="VGVlkRzC" src="https://github.com/user-attachments/assets/67d081fe-54d4-4374-b890-f594a750f3ba" />
+
 <img width="832" height="448" alt="d3FSgyXf" src="https://github.com/user-attachments/assets/4c3188e0-70b2-40ae-a94d-a648a71dbdb5" />
 
 # MY AMERICAN FAMILY Eminem
