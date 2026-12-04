@@ -1,5 +1,3 @@
----
-
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(26)" src="https://github.com/user-attachments/assets/7d62b8a5-f82b-4f36-bc29-909f3479df4e" />
