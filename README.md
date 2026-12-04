@@ -1,6 +1,6 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
-## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost.
+## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within XAXAXA DANCE FIRING.
 
 ## EU VIE DO DAVA PLANET ARMADO ATE OS DENTES PARA ACABAR COM BAFO E SEUS MACACOS SAFADOS, CUSTE O QUE CUSTAR, VAMOS VER SE VOCES NAO VAO DANCAR O XAXAXA.
 
