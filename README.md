@@ -20,7 +20,7 @@
 
 <img width="832" height="448" alt="donald-john-trump-was-born-on-june-1ss4-1946-at-jamaica" src="https://github.com/user-attachments/assets/bc175b5e-a2fc-4897-9290-20b968ac19c7" />
 
-## My name is Eminem (Davada Zaita Beni Elohim), is an American rapper, songwriter, music producer, and actor.
+## My name is Matthes Eminem, is an American rapper, songwriter, music producer, and actor.
 
 <img width="832" height="448" alt="9hzlJlxj" src="https://github.com/user-attachments/assets/1fb8e483-db0a-4df8-a280-6431c90c0caf" />
 
