@@ -2,6 +2,10 @@
 
 ## EI NANALDO DA CERCA ELETRICA RETARDADO PEGA O TEU CARRO ASSINADO - NAO ESQUECE DE UMA LIBRA PATROCINADO PELO DIABO DA QUESTAO NO NATO - HAHAHHAH
 
+<img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
+
+---
+
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
@@ -13,8 +17,6 @@
 ---
 
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
-
-<img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(19)" src="https://github.com/user-attachments/assets/fc7053c6-18ee-46aa-92e9-d4fdc190fe73" />
 
