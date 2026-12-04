@@ -1,6 +1,8 @@
 ## Captain General Davada Beni Zaita
 
-<img width="452" height="678" alt="imasges" src="https://github.com/user-attachments/assets/908fa865-009d-48c8-b731-149f34d9dae7" />
+---
+
+<img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
 ---
 
@@ -16,11 +18,8 @@
 
 <img width="480" height="640" alt="imassges" src="https://github.com/user-attachments/assets/594eec65-7de2-4cf5-96e3-454a5f72196c" />
 
----
 
-<img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
-
-## SERA QUE ELES SABEM LER INSIGNIA DE COMBATE DO KING KONG COMO DIZEM ??? AHAHAHA - ESTA ESCRITO NA FLAG DAVADA ZAITA ??? AHAHAHA - TENTA ME CAPTURAR PARA VER NO QUE VAI DAR.
+<img width="452" height="678" alt="imasges" src="https://github.com/user-attachments/assets/908fa865-009d-48c8-b731-149f34d9dae7" />
 
 <img width="2000" height="2000" alt="il_fullxfull 2798825387_8knh" src="https://github.com/user-attachments/assets/a8e9ecc2-c0f0-459a-bcd7-c07ec8c2954c" />
 
