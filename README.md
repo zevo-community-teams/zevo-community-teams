@@ -8,7 +8,7 @@
 
 ## Hello, Baby and Elvis Johnson, "Grandpa Carrot" has already given the word to clear out everyone in Israel who isn't in line with the Torah, since I brought it to his attention within the crew...
 
-## VIXE VOVO POLITICS - BIXOU O RABO DO BURRO BLACK - AHAHAHAH 
+## VIXE VOVO POLITICS - BIXOU O RABO DO BURRO BLACK - AHAHAHAH - HANNA ZAITA --- HANNA ZAITA ---
 
 ## VOVO POLITICS - 1 - PRIMEIRO PASSO E MUITO FACIL... TUDO QUE NAO FAVORECE EM ISRAEL BOOM 2 - GAZA 3 - IRAN --- JA COMECARAM - POIS FORAM ALFINETADOS AO EXTREMO DA QUESTAO DO CALCULO NO CONTRA BAFO - AHAHAHA ???
 
