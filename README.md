@@ -10,7 +10,7 @@
 
 ---
 
-## Let’s keep hitting Hamas Hard - HAMAS MADE SISSI
+## Let’s keep hitting Hamas Hard - HAMAS MADE SHISHI
 
 ---
 
