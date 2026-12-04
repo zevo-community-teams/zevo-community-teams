@@ -1,61 +1,6 @@
-## General Captain Davada Beni Zaita (River Kay Play) 
-
----
-
-## Your time is running out, you piece of trash—it’s reaching the end of the line. If you don’t walk out the door, I’m going to shove an atomic bomb up your ass, you fool—in the name of Allah Adonai, the feared and merciful, and in the name of Prophet Muhammad by Alcorao, the converted.
-
----
-
-## Lieutenant General Benny Gantz, blow up all the Muslim mosques, churches, and other buildings—it’s not in accordance with the Torah; I want to see what the Muslims will do.
-
----
-
-## YOU LIKE SPEAKING FOR OTHERS, ELON BUTT-CHEEK—SPEAK FOR YOURSELF TO MY FACE, YOU LITTLE FAGGOT.
-
----
-
-## SEND THAT BULLSHIT STORY ABOUT THE HOLY SEPULCHER STRAIGHT TO HELL, 
-
----
-
-## AN OPPONENT OF ADONAI’S TORAH IN ISRAEL, AND AN ENEMY WHO MUST BE EXECUTED WHILE STILL ALIVE
-
----
-
-## Iran is no ally of mine; if they don’t head for the NATO exit, they’re going to get an atomic bomb up their ass.
-
-## In China, Russia, and North Korea and coming soon to Israel, an American associated with the "American BAFO scheme" is an enemy to be eliminated for promoting said "American BAFO scheme."
-
-## EI OTARIO PAZ, PAZ, PAZ QUE NAO POIS ESTAMOS ENTRANDO EM CONFLITO ARMADO, TERITORRIO DE PALESTINO E NO EGITO, VAO SAIR POR BEM OU POR MAL, COMECEI APERTAR ATE PEIDAR NO ESQUEMA DA BAFARA. PONTO FINAL
-
-## "Quando te aproximares de alguma cidade para combatê-la, apregoar-lhe-ás a paz (Shalom)." (Deuteronômio 20:10)
-
-## SERA IMPLANTADA A DEMOCRACIA REAL DA ARMAS LEAL DO RIVER PLAY (DAVADA ZAITA BENI ELOHIM - KING DAVID PARA OS BAFIANUS)
-
-## THE RIVER FLOWING FROM THE TEMPLE (Ezekiel’s 47:1-12): 
-
-<img width="782" height="704" alt="Ezekiel_47_The_Temple_River_782" src="https://github.com/user-attachments/assets/c7a3538c-2373-4041-ba07-803e98b5601c" />
-
-## So far, I have not found the area of ​​Palestine in the Bible. 
-
-<img width="431" height="606" alt="images" src="https://github.com/user-attachments/assets/8be1fb8d-cd20-4668-af3b-747a848b54cc" />
-
-## Don't worry the TAMPER lid has a score to settle with you personally about David Hotel in Israel. Adonai says the Israel Land belongs to the Hebrews, on Torah Paper.
-
-## In the 1917 JPS Tanakh, Leviticus 25:23 reads:
-
-<h3>"And the land shall not be sold in perpetuity; for the land is Mine; for ye are strangers and settlers with Me."</h3>
-
----
-
-## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within FIRE DANCE XAXAXA.
-
+## General Captain Davada Beni Zaita
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
-
----
-
-# An Davada Corporation Patented as Zvidia is original Chinese Brand of AI Chips Spiking is making waves watch out, you loudmouthed American Pirates of Silicon Valley Nvidia and Tesla Pirates and BYD and others american brothers Taiwan Pirates of Silicon Valley.
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
 
