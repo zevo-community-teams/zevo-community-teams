@@ -1,5 +1,9 @@
 ## Captain General Davada Beni Zaita
 
+## ELAS TEM ATE O KUZAO MAIS SO SERVE PARA FAZER MERDA COM QUESTAO
+
+<img width="236" height="331" alt="df9cbb90c3a0b8360ee05c897201870e" src="https://github.com/user-attachments/assets/76d41a66-521b-41ea-bd4b-8f70a9cc5dbc" />
+
 ## TEM MUITA GATINHA EM ISRAEL MAS NAO SERVE PRA NADA NO CREW - E O QUE DIZ O VOVO GARGARMEL
 
 <img width="480" height="640" alt="imassges" src="https://github.com/user-attachments/assets/594eec65-7de2-4cf5-96e3-454a5f72196c" />
