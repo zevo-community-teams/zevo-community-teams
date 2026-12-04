@@ -1,3 +1,5 @@
+<img width="832" height="448" alt="marshall-bruce-mathers-iii-born-octobssser-17-1972-in-st" src="https://github.com/user-attachments/assets/e6b578b9-2173-4948-9dc0-fe34ae0cc230" />
+
 <img width="832" height="448" alt="4-jCTR6L" src="https://github.com/user-attachments/assets/af7db1ea-86b9-4ede-bbd7-f90286d787ff" />
 
 <img width="832" height="448" alt="GEoAxU2p" src="https://github.com/user-attachments/assets/a74cbee4-3f76-4203-8406-4ec8435d58c1" />
