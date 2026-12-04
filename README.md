@@ -4,7 +4,7 @@
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
-<img width="384" height="520" alt="imafges" src="https://github.com/user-attachments/assets/3ab69d13-8230-44d3-8873-36724c6ee26b" />
+<img width="640" height="360" alt="45594910100081640360no" src="https://github.com/user-attachments/assets/dd2a7503-c59a-4fbe-b03f-45f792760a42" />
 
 ---
 
