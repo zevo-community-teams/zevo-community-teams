@@ -12,6 +12,10 @@
 
 <img width="547" height="365" alt="imasssges" src="https://github.com/user-attachments/assets/5841607f-ae86-40d1-880d-3d9afa8fb416" />
 
+## NA FORMATURA NO KOSSA KU ERA ASSIM COM CAPIROTO FODELIS
+
+<img width="679" height="358" alt="imagsses" src="https://github.com/user-attachments/assets/ac2f9e88-e1d6-4dc6-89b5-5f91f1045fc8" />
+
 ## NO TEMPO QUE FUI DO EB DE CABO BOLSONALDO ERA ASSIM
 
 <img width="415" height="738" alt="imssages" src="https://github.com/user-attachments/assets/9e521b81-9d1a-4652-beb4-2437e79258b1" />
