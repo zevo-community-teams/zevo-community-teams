@@ -1,5 +1,9 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
+## TIRA-SE O IRAN NAO E MEU ALIADO, SE NAO SAIR PELA A PORTA DO NATO VAO LEVAR BOMBA NO RABO E UMA ATOMICA
+
+## In China, Russia, and North Korea and coming soon to Israel, an American associated with the "American BAFO scheme" is an enemy to be eliminated for promoting said "American BAFO scheme."
+
 ## EI OTARIO PAZ, PAZ, PAZ QUE NAO POIS ESTAMOS ENTRANDO EM CONFLITO ARMADO, TERITORRIO DE PALESTINO E NO EGITO, VAO SAIR POR BEM OU POR MAL, COMECEI APERTAR ATE PEIDAR NO ESQUEMA DA BAFARA. PONTO FINAL
 
 ## "Quando te aproximares de alguma cidade para combatê-la, apregoar-lhe-ás a paz (Shalom)." (Deuteronômio 20:10)
@@ -24,7 +28,6 @@
 
 ## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within FIRE DANCE XAXAXA.
 
-## In China, Russia, and North Korea and IRAN and coming soon to Israel, an American associated with the "American BAFO scheme" is an enemy to be eliminated for promoting said "American BAFO scheme."
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
