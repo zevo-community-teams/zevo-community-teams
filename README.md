@@ -1,8 +1,8 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
-## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within FIRE DANCE XAXAXA.
+## Don't worry the TAMPER lid has a score to settle with you personally about hotel david in israel.
 
-## Don't worry the TAMPER lid has a score to settle with you personally.
+## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within FIRE DANCE XAXAXA.
 
 ## In China, Russia, and North Korea and IRAN and coming soon to Israel, an American associated with the "American BAFO scheme" is an enemy to be eliminated for promoting said "American BAFO scheme."
 
