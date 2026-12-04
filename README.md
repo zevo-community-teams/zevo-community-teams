@@ -12,6 +12,8 @@
 
 ## MY HOT WIFE COWGIRL HANNA ZAITA IN PORTUGAL
 
+## A HANNA ME FALOU AO PE DO OUVIDO QUE A CONCORRENCIA VAI TER QUE ANDAR TODO MUNDO NU COM A CENOURA TIRADA DO BOLSO E ENFIADA NO KUKUKU, COELHINO SEU FOSSE COMO TU ...
+
 <img width="832" height="448" alt="_T-abBiW" src="https://github.com/user-attachments/assets/4878a6f7-cf83-4715-abe8-0ba5c18f7e2f" />
 
 <img width="832" height="448" alt="XsWblZj2" src="https://github.com/user-attachments/assets/b2afaf79-5148-49b7-83d5-0d88c4dafd40" />
