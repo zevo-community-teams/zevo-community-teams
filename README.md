@@ -2,6 +2,12 @@
 
 ## Don't worry the TAMPER lid has a score to settle with you personally about David Hotel in Israel. Adonai says the Israel Land belongs to the Hebrews, on Torah Paper.
 
+## In the 1917 JPS Tanakh, Leviticus 25:23 reads:
+
+<h3>"And the land shall not be sold in perpetuity; for the land is Mine; for ye are strangers and settlers with Me."</h3>
+
+---
+
 ## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within FIRE DANCE XAXAXA.
 
 ## In China, Russia, and North Korea and IRAN and coming soon to Israel, an American associated with the "American BAFO scheme" is an enemy to be eliminated for promoting said "American BAFO scheme."
