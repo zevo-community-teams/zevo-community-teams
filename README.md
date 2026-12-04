@@ -1,4 +1,4 @@
-## E A TARA NO KU
+## E A TARA NO KU 1-2-3-boom - 1-2-3-4 A MARIA É UM BARATO, 4-3-2-1 ELA DAR PARA QUALQUER UM.
 
 <img width="447" height="447" alt="imaccges" src="https://github.com/user-attachments/assets/81cd0191-5406-4302-ab31-a26dfaf1109a" />
 
