@@ -6,22 +6,6 @@
 
 ---
 
-## Hello, Baby and Elvis Johnson, "Grandpa Carrot" has already given the word to clear out everyone in Israel who isn't in line with the Torah, since I brought it to his attention within the crew...
-
-## VIXE VOVO POLITICS - BIXOU O RABO DO BURRO BLACK - AHAHAHAH - HANNA ZAITA --- HANNA ZAITA ---
-
-## VOVO POLITICS - 1 - PRIMEIRO PASSO E MUITO FACIL... TUDO QUE NAO FAVORECE EM ISRAEL BOOM 2 - GAZA 3 - IRAN --- JA COMECARAM - POIS FORAM ALFINETADOS AO EXTREMO DA QUESTAO DO CALCULO NO CONTRA BAFO - AHAHAHA ???
-
----
-
-## MY HOT WIFE SENSUAL COWGIRL HANNA ZAITA IN PORTUGAL - ELA É VIRGEM SEMPRE NO SIGNAL NA ALFINETADA NA RABA DELAS
-
-## A HANNA ME FALOU AO PE DO OUVIDO QUE A CONCORRENCIA VAI TER QUE ANDAR TODO MUNDO NU COM A CENOURA TIRADA DO BOLSO E ENFIADA NO KUKUKU, COELHINHO SEU FOSSE COMO TU ...
-
-### NOIS SOMOS DA TURMA DO XAPELIM COLOLAL - AHHAHA
-
-## THE CALL NAME IS HANNA BARBERA ZAITA - HAHHAHA
-
 <img width="832" height="448" alt="_T-abBiW" src="https://github.com/user-attachments/assets/4878a6f7-cf83-4715-abe8-0ba5c18f7e2f" />
 
 <img width="832" height="448" alt="XsWblZj2" src="https://github.com/user-attachments/assets/b2afaf79-5148-49b7-83d5-0d88c4dafd40" />
