@@ -8,7 +8,7 @@
 ---
 ---
 
-## NO TEMPO DA COMPANHIA DO LEITE VS A DA CAXAXA EM PENEDO ERA ASSIM EM 1998
+## NO TEMPO DA COMPANHIA DO LEITE VS A DA CAXAXA EM PENEDO ERA ASSIM NO EIBC/1998
 
 <img width="547" height="365" alt="imasssges" src="https://github.com/user-attachments/assets/5841607f-ae86-40d1-880d-3d9afa8fb416" />
 
