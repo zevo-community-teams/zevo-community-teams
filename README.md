@@ -1,5 +1,7 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
+## SERA IMPLANTADA A DEMOCRACIA REAL DA ARMAS LEAL
+
 ## THE RIVER FLOWING FROM THE TEMPLE (Ezekiel’s 47:1-12): 
 
 <img width="782" height="704" alt="Ezekiel_47_The_Temple_River_782" src="https://github.com/user-attachments/assets/c7a3538c-2373-4041-ba07-803e98b5601c" />
