@@ -2,7 +2,7 @@
 
 ## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within FIRE DANCE XAXAXA.
 
-## The American in China and Russia and North Korea is an enemy to be eliminated for fostering the "BAFO SCHEME".
+## The American in China and Russia and North Korea is an enemy to be eliminated for fostering the "AMERICAN BAFO SCHEME".
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
