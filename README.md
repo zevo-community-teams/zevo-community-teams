@@ -2,8 +2,6 @@
 
 ## ELE É DA CAVALARIA E SOU DA INFANTARIA, MAS ELA GOSTA DO COMBATE APROXIMADO AINDA BEM QUE SOU TARADO, POIS NÃO QUEIMEI O KU COM BAFO. HAHHAHA
 
-<img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
-
 ## EI NANALDO DA CERCA ELETRICA RETARDADO PEGA O TEU CARRO ASSINADO - NAO ESQUECE DE UMA LIBRA PATROCINADO QUE TU ASSINOU O CONTRATO COM O DIABO DA QUESTAO NO NATO - HAHAHHAH
 
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
@@ -27,6 +25,8 @@
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(33)" src="https://github.com/user-attachments/assets/6822fe4c-5189-4b38-ba69-789bb20eb5ff" />
 
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(44)" src="https://github.com/user-attachments/assets/81f19515-094b-4bf5-a625-5ab828f8977a" />
+
+<img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
