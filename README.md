@@ -1,6 +1,6 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
-## I saw the Dava Planet crew armed to the teeth, ready to take down BAFO and his scoundrel monkeys—whatever it takes.
+## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost.
 
 ## EU VIE DO DAVA PLANET ARMADO ATE OS DENTES PARA ACABAR COM BAFO E SEUS MACACOS SAFADOS, CUSTE O QUE CUSTAR
 
