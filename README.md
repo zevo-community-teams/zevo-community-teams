@@ -1,3 +1,7 @@
+# MY AMERICAN FAMILY Eminem
+
+<img width="832" height="448" alt="donald-john-trump-was-born-ossn-june-14-1946-at-jamaica" src="https://github.com/user-attachments/assets/2c609ed2-b33a-45d6-8f05-e96869fe3283" />
+
 ## My name is Eminem (Davada Zaita Beni Elohim), is an American rapper, songwriter, music producer, and actor.
 
 <img width="832" height="448" alt="9hzlJlxj" src="https://github.com/user-attachments/assets/1fb8e483-db0a-4df8-a280-6431c90c0caf" />
