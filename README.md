@@ -2,11 +2,11 @@
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
-<img width="832" height="448" alt="iytC5-DD" src="https://github.com/user-attachments/assets/a00c554a-2996-46d7-a4cc-86a70827bdc2" />
+---
 
-<img width="832" height="448" alt="81dwM-vC" src="https://github.com/user-attachments/assets/6f001c37-8e70-40a6-a6d1-4dba6b2344aa" />
+# An original Chinese brand of AI chips is making waves—watch out, you loudmouthed American copycats.
 
-<img width="832" height="448" alt="OWZMOo4N" src="https://github.com/user-attachments/assets/de23bbd4-524d-494d-a3ec-4894cb65c907" />
+<img width="832" height="448" alt="ZEvCGt5-" src="https://github.com/user-attachments/assets/870be3df-2da1-4664-880e-a5fed9f35c5f" />
 
 ---
 
