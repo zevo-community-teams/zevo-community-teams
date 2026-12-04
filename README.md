@@ -1,5 +1,7 @@
 # MY AMERICAN FAMILY Eminem
 
+<img width="832" height="448" alt="PAIH-u6M" src="https://github.com/user-attachments/assets/ba9f68f5-2b32-4d69-9bff-7286133758d2" />
+
 <img width="832" height="448" alt="eHLHfzJZ" src="https://github.com/user-attachments/assets/0175a7a0-2246-46f6-bfa1-94b9feb97409" />
 
 <img width="832" height="448" alt="Y3xAbkQl" src="https://github.com/user-attachments/assets/9a6906d7-180a-4f8c-af6b-195fdc1770a3" />
