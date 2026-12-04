@@ -13,6 +13,8 @@
 
 <img width="447" height="447" alt="imaSSges" src="https://github.com/user-attachments/assets/406f5315-f2c3-483e-b54d-18a9a6fcae19" />
 
+<img width="381" height="524" alt="imagsssssses" src="https://github.com/user-attachments/assets/f54ac555-4eec-4b9c-817f-6bd02206bf64" />
+
 ## E A TARA NO KU 1-2-3-BOOM - O CMT EM CHEFE DA PUTARIA ARMADA PODE PASSAR DE OITO TEMPOS ??? ACORDADO NA TRANSA - VIXE PELO JEITO VAI DAR MERDA - 1-2-3-4 A MARIA É UM BARATO, 4-3-2-1 ELA DAR PARA QUALQUER UM.
 
 <img width="447" height="447" alt="imaccges" src="https://github.com/user-attachments/assets/81cd0191-5406-4302-ab31-a26dfaf1109a" />
