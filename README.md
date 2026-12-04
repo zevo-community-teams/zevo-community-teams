@@ -8,6 +8,10 @@
 ---
 ---
 
+## NO TEMPO DA COMPANHIA DO LEITE VS A DA CAXAXA EM PENEDO ERA ASSIM
+
+<img width="547" height="365" alt="imasssges" src="https://github.com/user-attachments/assets/5841607f-ae86-40d1-880d-3d9afa8fb416" />
+
 ## NO TEMPO QUE FUI DO EB DE CABO BOLSONALDO ERA ASSIM
 
 <img width="415" height="738" alt="imssages" src="https://github.com/user-attachments/assets/9e521b81-9d1a-4652-beb4-2437e79258b1" />
