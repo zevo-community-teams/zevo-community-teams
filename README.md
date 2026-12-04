@@ -1,5 +1,7 @@
 ## My name is Eminem (Davada Zaita Beni Elohim), is an American rapper, songwriter, music producer, and actor.
 
+<img width="832" height="448" alt="marshall-bruce-mathers-iii-bornss-october-17-1972-in-st" src="https://github.com/user-attachments/assets/6db5286c-8c5c-4b54-b565-f1b4b0da66ca" />
+
 <img width="832" height="448" alt="marshall-brucesss-mathers-iii-born-october-17-1972-in-st" src="https://github.com/user-attachments/assets/7bdc9929-3a58-42db-bf8a-9c3c4c5bb680" />
 
 <img width="832" height="448" alt="marshall-bruce-mathersss-iii-born-october-17-1972-in-st" src="https://github.com/user-attachments/assets/2f2290c3-fa4f-4130-8a25-499b2b59014b" />
