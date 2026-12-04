@@ -2,6 +2,8 @@
 
 ## THE RIVER FLOWING FROM THE TEMPLE (Ezekiel’s 47:1-12): 
 
+<img width="782" height="704" alt="Ezekiel_47_The_Temple_River_782" src="https://github.com/user-attachments/assets/c7a3538c-2373-4041-ba07-803e98b5601c" />
+
 ## So far, I have not found the area of ​​Palestine in the Bible. 
 
 <img width="431" height="606" alt="images" src="https://github.com/user-attachments/assets/8be1fb8d-cd20-4668-af3b-747a848b54cc" />
