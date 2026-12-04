@@ -10,6 +10,8 @@
 
 ## NUS TEMPOS DE HOJE DE CABO BOLSONALDO E ASSIM
 
+<img width="720" height="380" alt="4ab0de5a-0c10-4e6a-a5c2-227f4d9ab95a-caa3d6c5-8583-4058-b247-1a94cad3acd4" src="https://github.com/user-attachments/assets/4276aac3-9407-4ec5-af5e-6f2cfb728703" />
+
 <img width="678" height="452" alt="imasssssges" src="https://github.com/user-attachments/assets/27daa283-cbe3-4b66-ab4a-f0e9860aa77f" />
 
 ## NUS TEMPOS MODERNOS DE CABO BOSONALDO AGORA FICOU ASSIM
