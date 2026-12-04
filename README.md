@@ -2,7 +2,7 @@
 
 <img width="599" height="297" alt="imsssages" src="https://github.com/user-attachments/assets/ecd4ee14-a865-4696-9aa7-d9c5226ca87b" />
 
-## CADE O DISTINTIVO DE DOUTORADO PARA A GALERA ANIMAL - E A TEATRO ANIMADO O CURSO DO GAL
+## CADE O DISTINTIVO DE CURSO DE ANIMADOR DE TORCIDA KEIMADA
 
 <img width="487" height="204" alt="imagssssses" src="https://github.com/user-attachments/assets/aaa06a96-0ebc-4d0b-848e-f3721dff8b75" />
 
