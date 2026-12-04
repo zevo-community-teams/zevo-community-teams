@@ -10,7 +10,7 @@
 
 ## DISTINTIVO DE CURSO DE ANIMADOR DE TORCIDA KEIMADA
 
-<img width="894" height="886" alt="71tRS1ymA-L _AC_UF894,1000_QL80_" src="https://github.com/user-attachments/assets/1191f45b-4916-4845-b984-eb1c3afb9e16" />
+<img width="300" height="300" alt="imagedds" src="https://github.com/user-attachments/assets/bd892163-28bd-476d-ba2d-bcf991d36962" />
 
 
 ## ESSE E MELHOR DISTINTO DE BOLSO PARA COLOLEL KEIMADO
