@@ -4,7 +4,7 @@
 
 ---
 
-## GEN LIT BENNY GANTZ, BLOW UP EVERY MUSLIM MOSQUE IN ISRAEL—I WANT TO SEE WHAT THE MUSLIMS WILL DO.
+## Lieutenant General Benny Gantz, blow up all the Muslim mosques, churches, and other buildings—it’s not in accordance with the Torah; I want to see what the Muslims will do.
 
 ---
 
