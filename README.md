@@ -1,5 +1,7 @@
 ## VIXE ISSO AQUI E PODEROSO CHIP DE AI ???? UM CHIP COMUM DE GPGPU - HAHAHHA
 
+<img width="392" height="255" alt="images" src="https://github.com/user-attachments/assets/ba002877-18ea-43ab-9bdb-3b327ba3b1b1" />
+
 NVIDIA AI chips are specialized processors built around parallel computing to train and run deep learning, large language, and reasoning models. Unlike standard CPUs that process tasks sequentially with low latency, NVIDIA GPUs and superchips pack thousands of compute units to maximize throughput on matrix and tensor math.
 
 ---
