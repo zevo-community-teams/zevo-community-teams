@@ -1,5 +1,7 @@
 ## My name is Eminem (Davada Zaita Beni Elohim), is an American rapper, songwriter, music producer, and actor.
 
+<img width="832" height="448" alt="wOefrfZ0" src="https://github.com/user-attachments/assets/d3de3158-99f8-4116-9a29-461bb8eef45c" />
+
 <img width="832" height="448" alt="marshall-bruce-mathers-iii-bornss-october-17-1972-in-st" src="https://github.com/user-attachments/assets/6db5286c-8c5c-4b54-b565-f1b4b0da66ca" />
 
 <img width="832" height="448" alt="marshall-brucesss-mathers-iii-born-october-17-1972-in-st" src="https://github.com/user-attachments/assets/7bdc9929-3a58-42db-bf8a-9c3c4c5bb680" />
@@ -7,8 +9,6 @@
 <img width="832" height="448" alt="marshall-bruce-mathersss-iii-born-october-17-1972-in-st" src="https://github.com/user-attachments/assets/2f2290c3-fa4f-4130-8a25-499b2b59014b" />
 
 <img width="832" height="448" alt="marshall-bruce-mathers-iissi-born-october-17-1972-in-st" src="https://github.com/user-attachments/assets/c91c9e3a-0e1b-4fa2-a742-c917d961151d" />
-
-<img width="832" height="448" alt="wOefrfZ0" src="https://github.com/user-attachments/assets/d3de3158-99f8-4116-9a29-461bb8eef45c" />
 
 <img width="832" height="448" alt="9hzlJlxj" src="https://github.com/user-attachments/assets/1fb8e483-db0a-4df8-a280-6431c90c0caf" />
 
