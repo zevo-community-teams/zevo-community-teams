@@ -6,7 +6,7 @@
 
 ---
 
-## PORTUGUESE ISRAELI - MY HOT WIFE HANNA ZAITA - ELA VEIO PARA PORTUGAL E CREW ON FIVE LEVEL 
+## PORTUGUESE ISRAELI - MY HOT WIFE HANNA ZAITA - SHE CAME TO PORTUGAL AND REACHED LEVEL FIVE 
 
 <img width="832" height="448" alt="XsWblZj2" src="https://github.com/user-attachments/assets/b2afaf79-5148-49b7-83d5-0d88c4dafd40" />
 
