@@ -1,3 +1,7 @@
+## EI TAMPA REALMENTE DEVE SER UM ONVI, SE MOSTRAR UM FOTO DESTA AQUI NO OUTRO DIA VIREI PIADA POPULAR. HAHAHHAHA
+
+<img width="523" height="382" alt="imasssssges" src="https://github.com/user-attachments/assets/fc7a4797-fb65-4928-b1ec-c14a56484d85" />
+
 ## VIXE AGORA TEM LUNETA NA LUA ??? EU VOLTEI, VOLTEI PARA FICAR.. E TEM ATMOSFERA NA LUA AR PARA A BANDEIRA BALACAR...
 
 <img width="399" height="501" alt="imsssages" src="https://github.com/user-attachments/assets/07ec77cb-c867-402b-b079-60a62fe5dde8" />
