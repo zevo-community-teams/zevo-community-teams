@@ -1,3 +1,7 @@
+## Eu infiltrado no EUA para pegar o ranzizo
+
+<img width="832" height="448" alt="WdkoByVK" src="https://github.com/user-attachments/assets/4e53af98-b26e-4ec4-a671-fafe0fa5ea3a" />
+
 ## ACHO ESTRANHO ELES GANHAREM UNS TROCADOS SENDO EU. KAKAKA
 
 <img width="500" height="600" alt="imassssssges" src="https://github.com/user-attachments/assets/c440199a-3ecf-46ec-ac2b-9cf36832baf2" />
