@@ -2,7 +2,9 @@
 
 ---
 
-## TEM ANDAR TODO MUNDO NU COM KU
+## PROTETOR DE KU GAL ???? 
+
+---
 
 ## PROTETOR DE KU OFICIAL
 
