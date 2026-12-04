@@ -8,7 +8,7 @@
 
 <img width="599" height="297" alt="imsssages" src="https://github.com/user-attachments/assets/ecd4ee14-a865-4696-9aa7-d9c5226ca87b" />
 
-## DISTINTIVO DE CURSO DE ANIMADOR DE TORCIDA KEIMADA
+## DISTINTIVO DE CURSO DE ANIMADOR DE TORCIDA KEIMADA PARA GAL
 
 <img width="300" height="300" alt="imagedds" src="https://github.com/user-attachments/assets/bd892163-28bd-476d-ba2d-bcf991d36962" />
 
