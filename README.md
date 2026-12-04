@@ -8,6 +8,10 @@
 ---
 ---
 
+## NO TEMPO QUE FUI DO EB DE BOLSONALDO ERA ASSIM
+
+<img width="415" height="738" alt="imssages" src="https://github.com/user-attachments/assets/9e521b81-9d1a-4652-beb4-2437e79258b1" />
+
 ## TEM MUITO PERU EM ISRAEL MAIS SO SERVE PARA SOCAR NO KU DO AMIGO GIRL
 
 <img width="1265" height="760" alt="gaysisrael" src="https://github.com/user-attachments/assets/b788574e-8835-4061-a5f5-89554bf3b727" />
