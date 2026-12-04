@@ -1,3 +1,8 @@
+## EU DOU GOSTIO MUITCHO QUANDO ALGUM DEBIO, HAHHA DIZ QUE VAI DETORRAR A DIREITA OU EXTREMA DE DIREITA E A DIREITA VAI DERROTAR A EXTREMA ESQUERDA, E COISA DE JORNALISTA E DE KAXAXEIRO FALANDO DE BEBEIRA, JA RESOLVE BRABO E PROBLEMA DA VENTILACAO DO BAFO...
+
+## DIREITA OU ESQUERDA E TUDO QUESTAO DO BAFO, AIAIAIAIA, COITADO...
+
+
 ## My name is Eminem (Davada Zaita Beni Elohim), is an American rapper, songwriter, music producer, and actor.
 
 <img width="832" height="448" alt="9hzlJlxj" src="https://github.com/user-attachments/assets/1fb8e483-db0a-4df8-a280-6431c90c0caf" />
