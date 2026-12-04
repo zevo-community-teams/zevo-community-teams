@@ -1,5 +1,11 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
+---
+
+## Lieutenant General Benny Gantz, blow up all the Muslim mosques, churches, and other buildings—it’s not in accordance with the Torah; I want to see what the Muslims will do.
+
+---
+
 ## YOU LIKE SPEAKING FOR OTHERS, ELON BUTT-CHEEK—SPEAK FOR YOURSELF TO MY FACE, YOU LITTLE FAGGOT.
 
 ---
@@ -9,10 +15,6 @@
 ---
 
 ## AN OPPONENT OF ADONAI’S TORAH IN ISRAEL, AND AN ENEMY WHO MUST BE EXECUTED WHILE STILL ALIVE
-
----
-
-## Lieutenant General Benny Gantz, blow up all the Muslim mosques, churches, and other buildings—it’s not in accordance with the Torah; I want to see what the Muslims will do.
 
 ---
 
