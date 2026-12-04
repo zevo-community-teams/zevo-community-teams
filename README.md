@@ -10,7 +10,7 @@
 
 ---
 
-## Let’s keep hitting Hamas Hard HAMAS MADE SHISHI - CHUMBO NA TRANSILVANIA - MADE IN IRAN 
+## Let’s keep hitting Hamas Hard HAMAS MADE SHISHI - CHUMBO NA TRANSE COM JORDANIA - MADE IN IRAN 
 
 ---
 
