@@ -2,6 +2,8 @@
 
 ## ELE É DA CAVALARIA E SOU DA INFANTARIA, MAS ELA GOSTA DO COMBATE APROXIMADO AINDA BEM QUE SOU TARADO, POIS NÃO QUEIMEI O KU COM BAFO. HAHHAHA
 
+<img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
+
 ## EI NANALDO DA CERCA ELETRICA RETARDADO PEGA O TEU CARRO ASSINADO - NAO ESQUECE DE UMA LIBRA PATROCINADO QUE TU ASSINOU O CONTRATO COM O DIABO DA QUESTAO NO NATO - HAHAHHAH
 
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
@@ -9,8 +11,6 @@
 ---
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
-
-<img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
 
 <img width="832" height="448" alt="g6xETkOG" src="https://github.com/user-attachments/assets/f1aee291-b73b-465e-ac3b-001684d81910" />
 
