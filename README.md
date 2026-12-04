@@ -1,4 +1,6 @@
-## Captain General Davada Beni Zaita
+## AMIGOS AMIGOS AMIGOS NEGOCIOS ESCONDIDOS NA QUESTAO DO JOGO BICHO - HAHAHAH
+
+<img width="1200" height="720" alt="BolsonaroIsrael" src="https://github.com/user-attachments/assets/d058e18e-bb19-4f3c-a5b7-93b738f4596e" />
 
 ---
 
