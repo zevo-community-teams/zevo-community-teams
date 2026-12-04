@@ -1,3 +1,7 @@
+## ACHO ESTRANHO ELES GANHAREM UNS TROCADOS SENDO EU. KAKAKA
+
+<img width="500" height="600" alt="imassssssges" src="https://github.com/user-attachments/assets/c440199a-3ecf-46ec-ac2b-9cf36832baf2" />
+
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
 <img width="832" height="448" alt="LqrjEQ9y" src="https://github.com/user-attachments/assets/ca0112e1-6ba1-4aff-8ba1-5f9d83b9965a" />
