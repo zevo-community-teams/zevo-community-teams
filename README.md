@@ -1,6 +1,6 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
-## Don't worry the TAMPER lid has a score to settle with you personally about hotel david in israel.
+## Don't worry the TAMPER lid has a score to settle with you personally about David hotel in israel.
 
 ## I arrived from Dava Planet armed to the teeth, ready to take down BAFO and his scoundrel monkeys, no matter the cost within FIRE DANCE XAXAXA.
 
