@@ -2,6 +2,8 @@
 
 ## ELE É DA CAVALARIA E SOU DA INFANTARIA, MAS ELA GOSTA DO COMBATE APROXIMADO AINDA BEM QUE SOU TARADO, POIS NÃO QUEIMEI O KU COM BAFO. HAHHAHA
 
+<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(26)" src="https://github.com/user-attachments/assets/7d62b8a5-f82b-4f36-bc29-909f3479df4e" />
+
 ## EI NANALDO DA CERCA ELETRICA RETARDADO DAS PORTUGUESAS CALABRESAS PEGA O TEU CARRO ASSINADO - NAO ESQUECE DE UMA LIBRA PATROCINADO QUE TU ASSINOU O CONTRATO COM O DIABO DA QUESTAO NO NATO - HAHAHHAH
 
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
