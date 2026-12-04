@@ -1,12 +1,6 @@
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
-<img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(26)" src="https://github.com/user-attachments/assets/7d62b8a5-f82b-4f36-bc29-909f3479df4e" />
-
-<img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
-
-<img width="832" height="448" alt="g6xETkOG" src="https://github.com/user-attachments/assets/f1aee291-b73b-465e-ac3b-001684d81910" />
-
-<img width="832" height="448" alt="ZEvCGt5-" src="https://github.com/user-attachments/assets/870be3df-2da1-4664-880e-a5fed9f35c5f" />
+<img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
