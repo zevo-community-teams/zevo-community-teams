@@ -4,6 +4,10 @@
 
 ---
 
+## SEND THAT BULLSHIT STORY ABOUT THE HOLY SEPULCHER STRAIGHT TO HELL
+
+---
+
 ## Lieutenant General Benny Gantz, blow up all the Muslim mosques, churches, and other buildings—it’s not in accordance with the Torah; I want to see what the Muslims will do.
 
 ---
