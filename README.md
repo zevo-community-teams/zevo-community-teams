@@ -1,3 +1,5 @@
+## TEM EXAME ANTIDOPPING PARA DETECTAR BEBADO EM OPERACOES DE ANIMACOES DE TORCIDA ???
+
 ## VIXE ISSO AQUI E PODEROSO CHIP DE AI ???? UM CHIP COMUM DE GPGPU - HAHAHHA
 
 <img width="392" height="255" alt="images" src="https://github.com/user-attachments/assets/ba002877-18ea-43ab-9bdb-3b327ba3b1b1" />
