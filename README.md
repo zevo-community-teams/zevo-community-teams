@@ -1,5 +1,12 @@
 ## A GALERA FEZ QUAL CURSO PARA COMANDAR QUEIMADOS???
 
+<img width="599" height="297" alt="imsssages" src="https://github.com/user-attachments/assets/ecd4ee14-a865-4696-9aa7-d9c5226ca87b" />
+
+## CADE O DISTINTIVO DE DOUTORADO PARA A GALERA ANIMAL
+
+
+
+
 ## ESSE E MELHOR DISTINTO DE BOLSO PARA COLOLEL KEIMADO
 
 <img width="447" height="447" alt="imagSSes" src="https://github.com/user-attachments/assets/33bf57f8-6761-4255-9cf1-34e791b2aeb8" />
