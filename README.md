@@ -8,6 +8,10 @@
 ---
 ---
 
+## NUS TEMPOS MODERNOS DE CABO BOSONALDO AGORA FICOU ASSIM
+
+<img width="510" height="392" alt="imagsssses" src="https://github.com/user-attachments/assets/d3d0aad6-b46f-4189-8f14-4899b5a95527" />
+
 ## NO TEMPO DA COMPANHIA DO LEITE VS A DA CAXAXA EM PENEDO ERA ASSIM NO EIBC/1998
 
 <img width="547" height="365" alt="imasssges" src="https://github.com/user-attachments/assets/5841607f-ae86-40d1-880d-3d9afa8fb416" />
