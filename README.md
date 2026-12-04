@@ -2,7 +2,7 @@
 
 ---
 
-## Your time is running out, you piece of trash—it’s reaching the end of the line. If you don’t walk out the door, I’m going to shove an atomic bomb up your ass, you fool—in the name of Allah Adonai, the feared and merciful, and in the name of Muhammad, the converted.
+## Your time is running out, you piece of trash—it’s reaching the end of the line. If you don’t walk out the door, I’m going to shove an atomic bomb up your ass, you fool—in the name of Allah Adonai, the feared and merciful, and in the name of Prophet Muhammad by Alcorao, the converted.
 
 ---
 
