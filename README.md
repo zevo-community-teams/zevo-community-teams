@@ -1,4 +1,4 @@
-## General Captain Davada Beni Zaita
+## Captain General Davada Beni Zaita
 
 ---
 
