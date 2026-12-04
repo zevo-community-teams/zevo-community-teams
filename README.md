@@ -8,6 +8,8 @@
 
 ## TERRITORIO ADMINISTRADO POR ISRAEL - PATIO DAS NACOES
 
+<img width="1243" height="650" alt="Screenshot" src="https://github.com/user-attachments/assets/b433ee29-0cd3-4d0a-8420-94c3d5abe7a0" />
+
 <img width="1243" height="650" alt="Screensho" src="https://github.com/user-attachments/assets/6410253a-b9ca-438d-a0c0-39eae8b9a1ec" />
 
 ---
