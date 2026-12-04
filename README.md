@@ -8,6 +8,10 @@
 
 <img width="1080" height="1080" alt="shor_tfm_oficial_exercito_217_1_c55afb162a0617a043c108d937098279" src="https://github.com/user-attachments/assets/7f4ea2ff-26a6-44f2-950d-5593211e56d6" />
 
+## PROTETOR DE KU PRACAS
+
+<img width="1000" height="1000" alt="calcao_eb_tfm_sargento_verde_1287_1_757f87080a40161e92c932bcca5458e7" src="https://github.com/user-attachments/assets/23486ef3-740e-4903-8ddd-1513dcec0f20" />
+
 ---
 
 ## EI BRABO CMT GENERAL DA PUTARIA ARMADA, QUEM E QUE AUDITA ESTA PUTARIA ARMADA ??? POIS VAI KUMENDO ESSA TODO DIA...
