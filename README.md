@@ -2,7 +2,9 @@
 
 ---
 
-## PROTETOR DE KU GAL ???? 
+## PROTETOR DE KU GAL ???? TA FALTANDO 3 FITAS DE CAPIROTAO
+
+<img width="1000" height="1000" alt="calcao_eb_tfm_soldado_verde_1289_1_bd9f82829737a814185337b596fe2cc6" src="https://github.com/user-attachments/assets/3977a9e9-e28e-4c48-9c42-32026216de7f" />
 
 ---
 
