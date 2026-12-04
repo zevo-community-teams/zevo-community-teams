@@ -10,10 +10,6 @@
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
-<img width="832" height="448" alt="g6xETkOG" src="https://github.com/user-attachments/assets/f1aee291-b73b-465e-ac3b-001684d81910" />
-
-<img width="832" height="448" alt="ZEvCGt5-" src="https://github.com/user-attachments/assets/870be3df-2da1-4664-880e-a5fed9f35c5f" />
-
 ---
 
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
@@ -27,6 +23,10 @@
 <img width="832" height="448" alt="render-a-photorealistic-3d-8k-bgra-style-image-of-the(44)" src="https://github.com/user-attachments/assets/81f19515-094b-4bf5-a625-5ab828f8977a" />
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
+
+<img width="832" height="448" alt="g6xETkOG" src="https://github.com/user-attachments/assets/f1aee291-b73b-465e-ac3b-001684d81910" />
+
+<img width="832" height="448" alt="ZEvCGt5-" src="https://github.com/user-attachments/assets/870be3df-2da1-4664-880e-a5fed9f35c5f" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
