@@ -2,6 +2,10 @@
 
 ---
 
+## HEllo, Baby e Elvis Johnson O Vovo Cenoura ja mandou passar todo mundo, que não esta de acordo com a torah em israel, pois foi alfinado por mim no crew...
+
+---
+
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
 ---
@@ -9,8 +13,6 @@
 ## MY HOT WIFE COWGIRL HANNA ZAITA IN PORTUGAL
 
 <img width="832" height="448" alt="XsWblZj2" src="https://github.com/user-attachments/assets/b2afaf79-5148-49b7-83d5-0d88c4dafd40" />
-
-<img width="738" height="414" alt="imsssages" src="https://github.com/user-attachments/assets/6b95e943-4bf0-4fba-b7fb-fe9dd1ec498d" />
 
 <img width="832" height="448" alt="w4XvgwQR" src="https://github.com/user-attachments/assets/e10eeb94-3f12-45a8-8d37-ebe04ce54c26" />
 
