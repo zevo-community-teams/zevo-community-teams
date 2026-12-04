@@ -1,5 +1,7 @@
 ## My Brother Richard Eminen 
 
+<img width="832" height="448" alt="OYMs62Ua" src="https://github.com/user-attachments/assets/c08c4700-0de4-41f8-a743-dc2bbbe95e5a" />
+
 <img width="832" height="448" alt="7Ytsm9ai" src="https://github.com/user-attachments/assets/c51d44bf-b566-407f-b661-2cb1d3201e41" />
 
 <img width="832" height="448" alt="VGVlkRzC" src="https://github.com/user-attachments/assets/67d081fe-54d4-4374-b890-f594a750f3ba" />
