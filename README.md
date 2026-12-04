@@ -6,6 +6,10 @@
 
 <img width="1000" height="1000" alt="calcao_eb_tfm_soldado_verde_1289_1_bd9f82829737a814185337b596fe2cc6" src="https://github.com/user-attachments/assets/3977a9e9-e28e-4c48-9c42-32026216de7f" />
 
+## VIDE O EXEMPLO ABAIXO DA 3 LISTRAS DE CAPIROTAO
+
+<img width="1600" height="2133" alt="633211-45" src="https://github.com/user-attachments/assets/ddce3c92-316f-4a04-9871-a885d0186e15" />
+
 ---
 
 ## PROTETOR DE KU OFICIAL
