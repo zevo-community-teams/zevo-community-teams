@@ -1,9 +1,5 @@
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
-## AINDA BEM QUE O MEU CARRO NAO É CONSIDERADO MORTADELA DO BAIRRO - HAHHAHA
-
-## MASHO QUE ANDA DE CAVALO PARA EMPINAR O RABO É ENKUBADO COMO O CABO BOLSONALDO E OS SEUS AMIGADOS COM KARAS E BOKAS DO BAFO - UIUIUI - AHAHAHA
-
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
 
 <!--
