@@ -1,5 +1,7 @@
 ## E A TARA NO KU
 
+<img width="447" height="447" alt="imaccges" src="https://github.com/user-attachments/assets/81cd0191-5406-4302-ab31-a26dfaf1109a" />
+
 <img width="225" height="225" alt="imagxes" src="https://github.com/user-attachments/assets/0ae7b042-7c48-478d-a318-ccba9ef1216c" />
 
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
