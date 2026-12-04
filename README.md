@@ -8,7 +8,7 @@
 ---
 ---
 
-## NO TEMPO QUE FUI DO EB DE BOLSONALDO ERA ASSIM
+## NO TEMPO QUE FUI DO EB DE CABO BOLSONALDO ERA ASSIM
 
 <img width="415" height="738" alt="imssages" src="https://github.com/user-attachments/assets/9e521b81-9d1a-4652-beb4-2437e79258b1" />
 
