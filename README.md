@@ -2,9 +2,7 @@
 
 <img width="832" height="448" alt="WdkoByVK" src="https://github.com/user-attachments/assets/4e53af98-b26e-4ec4-a671-fafe0fa5ea3a" />
 
-## ACHO ESTRANHO ELES GANHAREM UNS TROCADOS SENDO EU. KAKAKA
-
-<img width="500" height="600" alt="imassssssges" src="https://github.com/user-attachments/assets/c440199a-3ecf-46ec-ac2b-9cf36832baf2" />
+<img width="832" height="448" alt="8OBt78Xo" src="https://github.com/user-attachments/assets/1d0892b5-3876-4716-812b-f336d77fcb81" />
 
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
