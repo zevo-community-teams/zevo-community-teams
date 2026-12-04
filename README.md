@@ -20,6 +20,8 @@
 
 ### NOIS SOMOS DA TURMA DO XAPELIM COLOLAL - AHHAHA
 
+## THE CALL NAME IS HANNA BARBERA ZAITA - HAHHAHA
+
 <img width="832" height="448" alt="_T-abBiW" src="https://github.com/user-attachments/assets/4878a6f7-cf83-4715-abe8-0ba5c18f7e2f" />
 
 <img width="832" height="448" alt="XsWblZj2" src="https://github.com/user-attachments/assets/b2afaf79-5148-49b7-83d5-0d88c4dafd40" />
