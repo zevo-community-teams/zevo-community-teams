@@ -12,6 +12,10 @@
 
 ## VIXE REZANDO O 1-2-3 DO DIABO ??? E MESMO A FIGURA ELIYAHU HANAVI, ELIYAHU HATISBI VENHA E NOS FALE DO MASCHIACH DAVID...
 
+---
+
+## VIU NO CHAPELAO VERDE OLIVA DAVADA ZAITA BENI ELOHIM
+
 <img width="480" height="639" alt="imdages" src="https://github.com/user-attachments/assets/2a6fca0e-acc1-49b5-a670-651eb0802596" />
 
 <img width="640" height="360" alt="45594910100081640360no" src="https://github.com/user-attachments/assets/dd2a7503-c59a-4fbe-b03f-45f792760a42" />
