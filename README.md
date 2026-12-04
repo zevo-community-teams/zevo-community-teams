@@ -4,7 +4,7 @@
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
-## VIXE REZANDO O 1-2-3 DO DIABO ??? E MESMO A FIGURA ELIYAHU HANAVI, ELIYAHU HATISBI
+## VIXE REZANDO O 1-2-3 DO DIABO ??? E MESMO A FIGURA ELIYAHU HANAVI, ELIYAHU HATISBI VENHA E NOS FALE DO MASCHIACH DAVID...
 
 <img width="640" height="360" alt="45594910100081640360no" src="https://github.com/user-attachments/assets/dd2a7503-c59a-4fbe-b03f-45f792760a42" />
 
