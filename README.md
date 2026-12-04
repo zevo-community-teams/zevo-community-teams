@@ -1,5 +1,9 @@
 ## Captain General Davada Beni Zaita
 
+## TEM MUITO PERU EM ISRAEL MAIS PARA SOCAR NO KU DO AMIGO GIRL
+
+<img width="1265" height="760" alt="gaysisrael" src="https://github.com/user-attachments/assets/b788574e-8835-4061-a5f5-89554bf3b727" />
+
 ## ELAS TEM ATE O KUZAO MAIS SO SERVE PARA FAZER MERDA COM QUESTAO
 
 <img width="236" height="331" alt="df9cbb90c3a0b8360ee05c897201870e" src="https://github.com/user-attachments/assets/76d41a66-521b-41ea-bd4b-8f70a9cc5dbc" />
