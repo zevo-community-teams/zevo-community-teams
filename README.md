@@ -1,5 +1,7 @@
 # MY AMERICAN FAMILY Eminem
 
+<img width="832" height="448" alt="eHLHfzJZ" src="https://github.com/user-attachments/assets/0175a7a0-2246-46f6-bfa1-94b9feb97409" />
+
 <img width="832" height="448" alt="Y3xAbkQl" src="https://github.com/user-attachments/assets/9a6906d7-180a-4f8c-af6b-195fdc1770a3" />
 
 <img width="832" height="448" alt="donald-john-trump-was-born-ossn-june-14-1946-at-jamaica" src="https://github.com/user-attachments/assets/2c609ed2-b33a-45d6-8f05-e96869fe3283" />
