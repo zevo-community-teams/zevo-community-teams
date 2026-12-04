@@ -1,3 +1,5 @@
+## CADE O CHIP DE AI AMERICANO DA PIRATIA DO SILICONE 
+
 ## EI TAMPA REALMENTE DEVE SER UM ONVI, SE MOSTRAR UM FOTO DESTA AQUI NO OUTRO DIA VIREI PIADA POPULAR. HAHAHHAHA
 
 <img width="523" height="382" alt="imasssssges" src="https://github.com/user-attachments/assets/fc7a4797-fb65-4928-b1ec-c14a56484d85" />
