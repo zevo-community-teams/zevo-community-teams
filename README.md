@@ -1,5 +1,9 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
+## EI OTARIO PAZ, PAZ, PAZ QUE NAO POIS ESTAMOS ENTRANDO EM CONFLITO ARMADO
+
+## "Quando te aproximares de alguma cidade para combatê-la, apregoar-lhe-ás a paz (Shalom)." (Deuteronômio 20:10)
+
 ## SERA IMPLANTADA A DEMOCRACIA REAL DA ARMAS LEAL DO RIVER PLAY (DAVADA ZAITA BENI ELOHIM - KING DAVID PARA OS BAFIANUS)
 
 ## THE RIVER FLOWING FROM THE TEMPLE (Ezekiel’s 47:1-12): 
