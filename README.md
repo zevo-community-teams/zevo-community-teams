@@ -1,5 +1,7 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
+## THE RIVER FLOWING FROM THE TEMPLE (Ezekiel’s 47:1-12):
+
 ## Don't worry the TAMPER lid has a score to settle with you personally about David Hotel in Israel. Adonai says the Israel Land belongs to the Hebrews, on Torah Paper.
 
 ## In the 1917 JPS Tanakh, Leviticus 25:23 reads:
