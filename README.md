@@ -1,5 +1,7 @@
 ## Eu infiltrado no EUA para pegar o ranzizo
 
+<img width="832" height="448" alt="GEoAxU2p" src="https://github.com/user-attachments/assets/a74cbee4-3f76-4203-8406-4ec8435d58c1" />
+
 <img width="832" height="448" alt="WdkoByVK" src="https://github.com/user-attachments/assets/4e53af98-b26e-4ec4-a671-fafe0fa5ea3a" />
 
 <img width="832" height="448" alt="8OBt78Xo" src="https://github.com/user-attachments/assets/1d0892b5-3876-4716-812b-f336d77fcb81" />
