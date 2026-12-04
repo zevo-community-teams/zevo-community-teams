@@ -1,6 +1,6 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
-## TIRA-SE O IRAN NAO E MEU ALIADO, SE NAO SAIR PELA A PORTA DO NATO VAO LEVAR BOMBA NO RABO E UMA ATOMICA
+## TIRA-SE O IRAN NAO E MEU ALIADO, SE NAO SAIR PELA A PORTA DO NATO VAO LEVAR UMA ATOMICA BOMBA NO RABO
 
 ## In China, Russia, and North Korea and coming soon to Israel, an American associated with the "American BAFO scheme" is an enemy to be eliminated for promoting said "American BAFO scheme."
 
