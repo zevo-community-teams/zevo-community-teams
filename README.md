@@ -6,6 +6,9 @@
 
 # SEMPRE RESTA UM, PARA ATRAPALHAR OS PLANOS DO JC BAFO DO DIABO MACACO BAUTIZADO - HAHAHA??
 
+
+## VIU A TURMA DO CHAPELAO VERDE OLIVA DAVADA ZAITA BENI ELOHIM
+
 <img width="384" height="520" alt="imafges" src="https://github.com/user-attachments/assets/3ab69d13-8230-44d3-8873-36724c6ee26b" />
 
 ---
@@ -13,8 +16,6 @@
 ## VIXE REZANDO O 1-2-3 DO DIABO ??? E MESMO A FIGURA ELIYAHU HANAVI, ELIYAHU HATISBI VENHA E NOS FALE DO MASCHIACH DAVID...
 
 ---
-
-## VIU NO CHAPELAO VERDE OLIVA DAVADA ZAITA BENI ELOHIM
 
 <img width="480" height="639" alt="imdages" src="https://github.com/user-attachments/assets/2a6fca0e-acc1-49b5-a670-651eb0802596" />
 
