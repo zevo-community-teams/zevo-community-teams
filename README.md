@@ -4,6 +4,8 @@
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
+<img width="384" height="520" alt="imafges" src="https://github.com/user-attachments/assets/3ab69d13-8230-44d3-8873-36724c6ee26b" />
+
 ---
 
 ## TERRITORIO ADMINISTRADO POR ISRAEL - Guerra dos Seis Dias - PATIO DAS NACOES
