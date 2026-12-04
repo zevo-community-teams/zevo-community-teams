@@ -1,4 +1,4 @@
-## A GALERA FEZ QUAL CURSO PARA COMANDAR QUEIMADOS???
+## A GALERA FEZ QUAL CURSO PARA COMANDAR KEIMADOS???
 
 <img width="599" height="297" alt="imsssages" src="https://github.com/user-attachments/assets/ecd4ee14-a865-4696-9aa7-d9c5226ca87b" />
 
