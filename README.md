@@ -2,7 +2,7 @@
 
 ---
 
-## HEllo, Baby e Elvis Johnson O Vovo Cenoura ja mandou passar todo mundo, que não esta de acordo com a torah em israel, pois foi alfinado por mim no crew...
+## Hello, Baby and Elvis Johnson, "Grandpa Carrot" has already given the word to clear out everyone in Israel who isn't in line with the Torah, since I brought it to his attention within the crew...
 
 ---
 
