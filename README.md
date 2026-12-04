@@ -8,6 +8,8 @@
 
 ## Hello, Baby and Elvis Johnson, "Grandpa Carrot" has already given the word to clear out everyone in Israel who isn't in line with the Torah, since I brought it to his attention within the crew...
 
+## VOVO POLITICS - 1 TUDO QUE NAO FAVORECE EM ISRAEL BOOM 2 - GAZA 3 - IRAN JA COMECARAM ???
+
 ---
 
 ## MY HOT WIFE COWGIRL HANNA ZAITA IN PORTUGAL
