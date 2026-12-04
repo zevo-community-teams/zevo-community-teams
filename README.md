@@ -4,7 +4,7 @@
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
-# SEMPRE RESTA UM, PARA ATRAPALHAR OS PLANOS DO JC BADO DIABO MACACO BAUTIZADO - HAHAHA??
+# SEMPRE RESTA UM, PARA ATRAPALHAR OS PLANOS DO JC BAFO DO DIABO MACACO BAUTIZADO - HAHAHA??
 
 ---
 
