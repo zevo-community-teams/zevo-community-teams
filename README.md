@@ -1,5 +1,11 @@
 ## General Captain Davada Beni Zaita (River Kay Play) 
 
+---
+
+## GEN LIT BENNY GANTZ, BLOW UP EVERY MUSLIM MOSQUE IN ISRAEL—I WANT TO SEE WHAT THE MUSLIMS WILL DO.
+
+---
+
 ## Iran is no ally of mine; if they don’t head for the NATO exit, they’re going to get an atomic bomb up their ass.
 
 ## In China, Russia, and North Korea and coming soon to Israel, an American associated with the "American BAFO scheme" is an enemy to be eliminated for promoting said "American BAFO scheme."
