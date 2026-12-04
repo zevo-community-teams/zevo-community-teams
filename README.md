@@ -1,5 +1,7 @@
 ## My name is Eminem (Davada Zaita Beni Elohim), is an American rapper, songwriter, music producer, and actor.
 
+<img width="832" height="448" alt="wOefrfZ0" src="https://github.com/user-attachments/assets/d3de3158-99f8-4116-9a29-461bb8eef45c" />
+
 <img width="832" height="448" alt="9hzlJlxj" src="https://github.com/user-attachments/assets/1fb8e483-db0a-4df8-a280-6431c90c0caf" />
 
 <img width="832" height="448" alt="7zG4-O0t" src="https://github.com/user-attachments/assets/7867c57f-d052-4217-afba-1ca2e5198ece" />
