@@ -10,7 +10,7 @@
 
 ---
 
-## Vamos continuar chumbo grosso nos rameiros contra zaita
+## Let’s keep hitting Hamas hard.
 
 <img width="500" height="620" alt="1967_Six_Day_War_-_conquest_of_Sinai_7-8_June" src="https://github.com/user-attachments/assets/8b2bae88-d403-4417-85b4-5f0ac3ac2a0d" />
 
