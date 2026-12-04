@@ -1,5 +1,9 @@
 ## Captain General Davada Beni Zaita
 
+<img width="452" height="678" alt="imasges" src="https://github.com/user-attachments/assets/908fa865-009d-48c8-b731-149f34d9dae7" />
+
+---
+
 ## TEM MUITO PERU EM ISRAEL MAIS SO SERVE PARA SOCAR NO KU DO AMIGO GIRL
 
 <img width="1265" height="760" alt="gaysisrael" src="https://github.com/user-attachments/assets/b788574e-8835-4061-a5f5-89554bf3b727" />
@@ -11,10 +15,6 @@
 ## TEM MUITA GATINHA EM ISRAEL MAS NAO SERVE PRA NADA NO CREW - E O QUE DIZ O VOVO GARGARMEL
 
 <img width="480" height="640" alt="imassges" src="https://github.com/user-attachments/assets/594eec65-7de2-4cf5-96e3-454a5f72196c" />
-
-<img width="452" height="678" alt="imasges" src="https://github.com/user-attachments/assets/908fa865-009d-48c8-b731-149f34d9dae7" />
-
-# REALMENTE EU DAVADA COMO CABO E HANNA BARBERA CASTELA ZAITEBA COMO VASSOURAO SOMOS OS AVENTUREIROS DO BAIRO PROIBIDO, QUE VAI APAGANDO O MUNDO INTEIRO COM O KU DELA PQ ELA E MORTADELA, OU SERA QUE ELA E DESCENDENTE DA BATI SEBA - HAHHAHA
 
 ---
 
