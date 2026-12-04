@@ -1,5 +1,7 @@
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
+## AINDA BEM QUE O CARRO NAO CONSIDERADO MORTADELA DO BAIRRO - HAHHAHA
+
 <img width="832" height="448" alt="YZCaMTnb" src="https://github.com/user-attachments/assets/73639fc4-ea18-4754-83f1-32d40d1a9a4d" />
 
 <!--
