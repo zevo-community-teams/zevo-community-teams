@@ -4,6 +4,8 @@
 
 <img width="701" height="438" alt="imasges" src="https://github.com/user-attachments/assets/226d23c5-9995-4123-a74f-4fad5133aaf6" />
 
+<img width="1300" height="1328" alt="washington-district-of-columbia-united-states-of-america-washington-monument-park-obelisk-on-national-mall-american-flags-and-us-capitol-2AHHTKP" src="https://github.com/user-attachments/assets/409151b7-8420-4bff-bf5f-7bd0cb032d0d" />
+
 <img width="1864" height="2848" alt="9780691130385" src="https://github.com/user-attachments/assets/362e118a-3574-4445-be75-b7c67f8b6c56" />
 
 ## My great Russian relative Vladimir Romanov
