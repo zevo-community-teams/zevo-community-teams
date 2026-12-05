@@ -1,36 +1,8 @@
-## Mestre Ignácio serve para tudo, o seu irmão privada não me serve para nada. Ass: Davada Zaita Beni Elohim
-
-## Luiz Ignácio Lula da Silva é lider da frente popular africana negra (FPAN)
-
-<img width="832" height="448" alt="luiz-inacio-lula-da-silva-nasceu-em-27-de-outubro-de-" src="https://github.com/user-attachments/assets/d67054dd-a7a1-41fe-a122-82ed1f43125c" />
-
-<img width="832" height="448" alt="tJXZD3e9" src="https://github.com/user-attachments/assets/5c969f38-71ad-4cbc-a6ea-914151fadc22" />
-
-<img width="832" height="448" alt="SeSolFXe" src="https://github.com/user-attachments/assets/d0de38c6-89c5-4023-957a-79ab4b4e58e1" />
-
-<img width="832" height="448" alt="dx3Ab1p0" src="https://github.com/user-attachments/assets/e6546777-4025-4018-b9a5-b15cf78e2b61" />
-
-<img width="832" height="448" alt="reF7R7G1" src="https://github.com/user-attachments/assets/bf8c5d08-1712-4a28-98e1-cfb888873f6e" />
-
-<img width="832" height="448" alt="qMs4-DyM" src="https://github.com/user-attachments/assets/9ef39e52-509c-4e58-a92d-5d144258049b" />
-
-<img width="832" height="448" alt="sXiwcDvC" src="https://github.com/user-attachments/assets/1483e821-2e74-4291-8e09-2de3b7106ddc" />
-
-<img width="832" height="448" alt="UaMSgXJd" src="https://github.com/user-attachments/assets/04373b86-5296-4d4e-95ac-89d2752d332d" />
-
-<img width="832" height="448" alt="dsrH5fgI" src="https://github.com/user-attachments/assets/5d52ac29-8399-489d-add0-547f029b53e1" />
-
-<img width="832" height="448" alt="VY_sJWb2" src="https://github.com/user-attachments/assets/e706a602-6b36-4745-a419-040eed34b8fc" />
-
-<img width="832" height="448" alt="mKFt7jD3" src="https://github.com/user-attachments/assets/243636c6-541a-476a-bfa6-e09975cfa9e2" />
-
-## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 - THUNDERCATS AHAHAHA AND IHIHIHI
+## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
 
 <img width="1080" height="549" alt="mi-24-prototype-fitted-with-a-fenestron-tail-rotor-1975-v0-0axeuzwd3x971" src="https://github.com/user-attachments/assets/04a93064-0c65-48f8-80cc-e76b51377eda" />
 
-<h3>Reference Star: https://www.redstar.gr/en/russian-aerial-means/helicopters/russian-helicopters-mil/mi-24-fenestron-multipurpose-assault-helicopter.html </h3>
-
-## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
+<h3>Reference: https://www.redstar.gr/en/russian-aerial-means/helicopters/russian-helicopters-mil/mi-24-fenestron-multipurpose-assault-helicopter.html </h3>
 
 <img width="832" height="448" alt="the-completion-of-the-first-crewed-flight-of-the-ce-2(2)" src="https://github.com/user-attachments/assets/c117754b-4c4f-4c50-a8c9-f640559ec70b" />
 
