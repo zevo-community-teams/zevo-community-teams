@@ -1,3 +1,5 @@
+<img width="739" height="415" alt="imssages" src="https://github.com/user-attachments/assets/fea06427-ac3f-47e3-88f9-65137658895f" />
+
 ## He hates Russians, and what the heck? RUSSO-PHOBIC—THANK GOODNESS FOR THE KGB. PERIOD. DON’T GET ME WRONG, BUT HE’S A CATHOLIC AND A DEVIL INCARNATE WHEN IT COMES TO THE ISSUE OF NATO.
 
 ## Are there any guys into KU SEXO ROLE BAFO in Russia???
