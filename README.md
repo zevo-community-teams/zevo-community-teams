@@ -1,4 +1,6 @@
-## Abemos Rei Charles IV
+## Abemos Royal Charles IV
+
+<img width="832" height="448" alt="charles-was-born-at-9-14-pm-on-14-november-1948-3-by-" src="https://github.com/user-attachments/assets/41ed1a18-812e-4c7d-b954-cc37a0c8839e" />
 
 <img width="832" height="448" alt="Qq8ADMgm" src="https://github.com/user-attachments/assets/0a7009ad-6d5e-4d50-a343-4cf0ee13f7bb" />
 
