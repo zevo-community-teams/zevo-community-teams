@@ -1,5 +1,7 @@
 ## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
 
+<img width="832" height="448" alt="the-completion-of-the-first-caarewed-flight-of-the-ce-2" src="https://github.com/user-attachments/assets/daa2299d-4f8e-4475-87be-b2c8fc599230" />
+
 <img width="832" height="448" alt="the-completion-of-the-first-crewed-flight-of-the-ce-2" src="https://github.com/user-attachments/assets/2d60bd0c-42f8-43a6-ae97-415359e2d4f2" />
 
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
