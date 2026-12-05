@@ -1,4 +1,4 @@
-## Luiz Ignácio Lula da Silva é lider da frente popular negra (FPN)
+## Luiz Ignácio Lula da Silva é lider da frente popular africana negra (FPAN)
 
 ## Mestre Ignácio no Congo
 
