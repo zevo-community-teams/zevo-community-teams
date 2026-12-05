@@ -1,5 +1,7 @@
 ## SERA QUE ELES NUNCA ASSISTARAM DORAMA ASIATICO NATICO - WITHIN ESSE SORISSO SARCASTICO - AHAHAHA
 
+<img width="832" height="448" alt="chinese-drama-simplified-chinese-zhonssg-guo-xi-ju-also" src="https://github.com/user-attachments/assets/dc976180-d383-48ed-af39-62122b1d169d" />
+
 <img width="832" height="448" alt="chinese-drama-simplified-chinese-zhong-guo-xi-ju-also" src="https://github.com/user-attachments/assets/f4161dce-264b-41df-81c7-dcd0ac412a6c" />
 
 <img width="832" height="448" alt="7yEHHgnn" src="https://github.com/user-attachments/assets/73846aac-d525-483e-9879-a571ca849608" />
