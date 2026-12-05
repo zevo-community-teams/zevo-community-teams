@@ -1,4 +1,4 @@
-## Reino do AtrapalhADOS do KUKAGADO (KUIDADO QUE TEM MUITO PAO IDENTICO NO JAPAO)
+## Kingdom of the KUKAGADO Muddle-heads (BE CAREFUL—THERE ARE MANY IDENTICAL-LOOKING BREADS IN JAPAN)
 
 <img width="832" height="448" alt="d4dZXwsl" src="https://github.com/user-attachments/assets/e2fac8d4-a1b2-482f-86a2-7489f901f5bf" />
 
