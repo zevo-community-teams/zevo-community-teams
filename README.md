@@ -1,6 +1,4 @@
-## Zevo Ginga Television Channel 28 - ahahahah
-
-## SERA QUE ELES NUNCA ASSISTARAM DORAMA ASIATICO NATICO - WITHIN ESSE SORISSO SARCASTICO - AHAHAHA E DA BATACH DO NATO AQUELE SORRISO SARCASTICO - IHIHIHI
+## Zevo Ginga Television Channel 28 - ahahaha or ihihihi
 
 <img width="832" height="448" alt="chinese-drama-simplified-chineseAA-zhong-guo-xi-ju-also" src="https://github.com/user-attachments/assets/7abd4abb-e781-402e-99b7-fa793aecc635" />
 
