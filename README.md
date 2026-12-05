@@ -1,10 +1,6 @@
-## O pinico (CAIM) safado madou matar o proprio irmao que viveu por muito tempo no afeganistao. 
+## Luiz Ignácio Lula da Silva é lider da frente popular negra (FPN)
 
-## Um dia é da caca e o outro do cacador, vai dar merda doutor.
-
-## Filho de Francisco irmao de pinico - Luiz Ignácio Lula da Silva
-
-## Mestre Ignácio é lider da frente popular negra (FPN)
+<img width="832" height="448" alt="SeSolFXe" src="https://github.com/user-attachments/assets/d0de38c6-89c5-4023-957a-79ab4b4e58e1" />
 
 <img width="832" height="448" alt="dsrH5fgI" src="https://github.com/user-attachments/assets/5d52ac29-8399-489d-add0-547f029b53e1" />
 
