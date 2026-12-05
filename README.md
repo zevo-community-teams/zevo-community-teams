@@ -2,7 +2,7 @@
 
 ## Filho de Francisco irmao de pinico - Luiz Ignácio Lula da Silva
 
-## Mestre Ignácio é lidar da frente popular negra (FPN)
+## Mestre Ignácio é lider da frente popular negra (FPN)
 
 <img width="832" height="448" alt="qMs4-DyM" src="https://github.com/user-attachments/assets/9ef39e52-509c-4e58-a92d-5d144258049b" />
 
