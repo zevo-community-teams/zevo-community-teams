@@ -4,7 +4,7 @@
 
 <img width="832" height="448" alt="luiz-inacio-lula-da-silva-nasceu-em-27-de-outubro-de-" src="https://github.com/user-attachments/assets/d67054dd-a7a1-41fe-a122-82ed1f43125c" />
 
-## Mestre Ignácio no Congo 1975
+## Mestre Ignácio no Cungo 1975
 
 <img width="832" height="448" alt="dx3Ab1p0" src="https://github.com/user-attachments/assets/e6546777-4025-4018-b9a5-b15cf78e2b61" />
 
