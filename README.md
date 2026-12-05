@@ -1,4 +1,4 @@
-## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 - AHAHAHA AND IHIHIHI THUNDERCATS
+## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 - THUNDERCATS AHAHAHA AND IHIHIHI
 
 <img width="1080" height="549" alt="mi-24-prototype-fitted-with-a-fenestron-tail-rotor-1975-v0-0axeuzwd3x971" src="https://github.com/user-attachments/assets/04a93064-0c65-48f8-80cc-e76b51377eda" />
 
