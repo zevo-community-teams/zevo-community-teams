@@ -1,3 +1,5 @@
+## He hates Russians, and what the heck? RUSSOFOBICO
+
 ## Are there any guys into KU SEXO ROLE BAFO in Russia???
 
 ## WHO IS BEHIND IT? THE USUAL SUSPECTS: PAPAL ROME – A SCANDAL! SEVEN HILLS - ROMA OR EGYPT - E ROLA DO BAFO NO PATIO ???
