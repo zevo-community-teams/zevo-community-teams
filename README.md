@@ -1,4 +1,6 @@
-## Qeen Sussex - Suruba Velada
+## Qeen Sussex - Roseta Stone - Faca Sexo Tomando Danone
+
+<img width="832" height="448" alt="GTdLK1Hy" src="https://github.com/user-attachments/assets/8b9b61a3-8bb2-4528-9987-1a8d1e273a01" />
 
 <img width="832" height="448" alt="DRPnTle_" src="https://github.com/user-attachments/assets/51e2f92c-4071-4cf8-91a0-3384704cdd30" />
 
