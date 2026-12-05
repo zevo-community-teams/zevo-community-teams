@@ -1,5 +1,7 @@
 ## WHO IS BEHIND IT? THE USUAL SUSPECTS: PAPAL ROME – A SCANDAL! SEVEN HILLS - ROMA OR EGYPT - E ROLA DO BAFO NO PATIO ???
 
+<img width="602" height="900" alt="series-pictures-famous-monuments-places-egypt-archaeological-ruins-cairo-abu-simbel-karnak-luxor-cairo-streets-76797731" src="https://github.com/user-attachments/assets/e79a9cf7-f4ce-4818-8008-62f4b77928fd" />
+
 <img width="701" height="438" alt="imasges" src="https://github.com/user-attachments/assets/226d23c5-9995-4123-a74f-4fad5133aaf6" />
 
 <img width="1864" height="2848" alt="9780691130385" src="https://github.com/user-attachments/assets/362e118a-3574-4445-be75-b7c67f8b6c56" />
