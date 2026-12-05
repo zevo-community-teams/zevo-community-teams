@@ -1,8 +1,10 @@
-## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
-
 ## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 
 
 <img width="1080" height="549" alt="mi-24-prototype-fitted-with-a-fenestron-tail-rotor-1975-v0-0axeuzwd3x971" src="https://github.com/user-attachments/assets/04a93064-0c65-48f8-80cc-e76b51377eda" />
+
+<h3>Reference Star: https://www.redstar.gr/en/russian-aerial-means/helicopters/russian-helicopters-mil/mi-24-fenestron-multipurpose-assault-helicopter.html </h3>
+
+## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
 
 <img width="832" height="448" alt="the-completion-of-the-first-crewed-flight-of-the-ce-2(2)" src="https://github.com/user-attachments/assets/c117754b-4c4f-4c50-a8c9-f640559ec70b" />
 
