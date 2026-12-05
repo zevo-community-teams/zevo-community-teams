@@ -1,6 +1,6 @@
 ## Esse Cara Romeno serve para tudo Seu Glicerio como e conhecido na romenia ate palmeirense ele é, o outro merda preta do esquema do BAFO NAO SERVE PRA NADA SO PRA SER TORRADO, PELO DIABO, da questao do NATO.
 
-<img width="832" height="448" alt="9jewqNJv" src="https://github.com/user-attachments/assets/b830151e-9099-4d2e-8269-de807cb2f705" />
+<img width="832" height="448" alt="jair-messias-bssolsonaro-was-born-on-21-march-1955-in-g" src="https://github.com/user-attachments/assets/fce17ec0-8815-435d-bbbb-e27f03861177" />
 
 <img width="832" height="448" alt="9jewqNJv" src="https://github.com/user-attachments/assets/78241cc1-5342-4676-9b3b-48acc0db5160" />
 
