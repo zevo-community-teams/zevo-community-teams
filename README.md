@@ -1,4 +1,4 @@
-## Aiko Katana Piniko
+## Katana Aiko Piniko do JAPAO without Fushiko
 
 <img width="832" height="448" alt="lmxPuQdA" src="https://github.com/user-attachments/assets/e0f177fb-3c26-4e10-95a1-57e4424c60dc" />
 
