@@ -2,7 +2,7 @@
 
 ## Filho de Francisco irmao de pinico - Luiz Ignácio Lula da Silva
 
-## Mestre Ignácio (ABEL)
+## Mestre Ignácio é lidar da frente popular negra (ABEL)
 
 <img width="832" height="448" alt="UaMSgXJd" src="https://github.com/user-attachments/assets/04373b86-5296-4d4e-95ac-89d2752d332d" />
 
