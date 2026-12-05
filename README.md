@@ -1,3 +1,7 @@
+## A Selva preferida do seu Glicerio para ver A Nanda Venezuela ser coida pelo SB como mortadela
+
+<img width="554" height="554" alt="ifmages" src="https://github.com/user-attachments/assets/4cc3b76f-d96d-4ce2-a950-fb2d62f213cc" />
+
 ## Esse Cara Romeno serve para tudo Seu Glicerio como e conhecido na romenia ate palmeirense ele é, o outro merda preta do esquema do BAFO NAO SERVE PRA NADA SO PRA SER TORRADO, PELO DIABO, da questao do NATO.
 
 <img width="832" height="448" alt="jair-messias-bssolsonaro-was-born-on-21-march-1955-in-g" src="https://github.com/user-attachments/assets/fce17ec0-8815-435d-bbbb-e27f03861177" />
