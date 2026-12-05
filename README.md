@@ -1,4 +1,4 @@
-## Qeem Sussex
+## Qeen Sussex
 
 <img width="832" height="448" alt="SFCWNSXC" src="https://github.com/user-attachments/assets/b5ca8731-f4c7-4f20-baeb-c634c0342572" />
 
