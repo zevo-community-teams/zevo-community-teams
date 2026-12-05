@@ -1,4 +1,4 @@
-## My Brother Giovanni Antonella Eminen 
+## My Brother Giovanni Antonelli Eminen 
 
 <img width="832" height="448" alt="1zyxQqAa" src="https://github.com/user-attachments/assets/c8f8e368-0929-4412-97a9-e9ee4e682c08" />
 
