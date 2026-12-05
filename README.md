@@ -1,3 +1,7 @@
+## Emmanuel Jean-Michel Eduarde Macron, great professor of economics
+
+<img width="832" height="448" alt="oG-zOQqt" src="https://github.com/user-attachments/assets/b8b22d8b-919d-4eaf-bb1e-d6142d5b8757" />
+
 ## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
 
 <img width="1080" height="549" alt="mi-24-prototype-fitted-with-a-fenestron-tail-rotor-1975-v0-0axeuzwd3x971" src="https://github.com/user-attachments/assets/04a93064-0c65-48f8-80cc-e76b51377eda" />
