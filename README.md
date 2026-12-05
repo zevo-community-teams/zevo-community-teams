@@ -1,18 +1,6 @@
 ## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 
 
-
-
-## Zevo Ginga Television Channel 28 - ahahaha or ihihihi
-
-<img width="832" height="448" alt="chinese-drama-simplified-chineseAA-zhong-guo-xi-ju-also" src="https://github.com/user-attachments/assets/7abd4abb-e781-402e-99b7-fa793aecc635" />
-
-<img width="832" height="448" alt="chinese-drama-simplifieddd-chinese-zhonssg-guo-xi-ju-also" src="https://github.com/user-attachments/assets/f77a5ba1-9612-44ff-a221-1727360f6e67" />
-
-<img width="832" height="448" alt="chinese-drama-simplified-chinese-zhonssg-guo-xi-ju-also" src="https://github.com/user-attachments/assets/dc976180-d383-48ed-af39-62122b1d169d" />
-
-<img width="832" height="448" alt="chinese-drama-simplified-chinese-zhong-guo-xi-ju-also" src="https://github.com/user-attachments/assets/f4161dce-264b-41df-81c7-dcd0ac412a6c" />
-
-<img width="832" height="448" alt="7yEHHgnn" src="https://github.com/user-attachments/assets/73846aac-d525-483e-9879-a571ca849608" />
+<img width="1080" height="549" alt="mi-24-prototype-fitted-with-a-fenestron-tail-rotor-1975-v0-0axeuzwd3x971" src="https://github.com/user-attachments/assets/04a93064-0c65-48f8-80cc-e76b51377eda" />
 
 ## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
 
