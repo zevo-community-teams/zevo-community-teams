@@ -1,5 +1,7 @@
 ## My Brother Mikael Eminen 
 
+<img width="832" height="448" alt="JFLcfPKx" src="https://github.com/user-attachments/assets/bb2907de-db1d-4c97-8c06-1add6f30a1ca" />
+
 <img width="832" height="448" alt="botHNNSo" src="https://github.com/user-attachments/assets/df7b364a-e41c-4e94-b466-f0edfa148a37" />
 
 ## My Brother Richard Eminen 
