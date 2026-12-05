@@ -1,3 +1,5 @@
+## KONGREESSO NACIONAL DO KU EM BRASILIA ANO QUE VEM VAI SER UMA VERDADEIRA PUTARIA, ORGANIZADA PELA BOSONARIA DA MISHEKE NO KU. HAHAHHHA
+
 ## A Selva preferida do seu Glicerio para ver A Nanda Venezuela ser comida pelo SUB ROBERTO como mortadela. Nanda tira gosto de canela - hahahha - Foi uma rapidinha no 52CT, organizada pelo getulhao - hahahha.
 
 <img width="554" height="554" alt="ifmages" src="https://github.com/user-attachments/assets/4cc3b76f-d96d-4ce2-a950-fb2d62f213cc" />
