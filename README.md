@@ -2,6 +2,8 @@
 
 <img width="832" height="448" alt="d4dZXwsl" src="https://github.com/user-attachments/assets/e2fac8d4-a1b2-482f-86a2-7489f901f5bf" />
 
+<img width="832" height="448" alt="fh3JrQa_" src="https://github.com/user-attachments/assets/83e8f3e7-a997-4451-832e-c757d418b00e" />
+
 ## Parece me que o reino do guaxinin tambem virou o rei do kuxim - ahahaha
 
 <img width="832" height="448" alt="FJdKymTf" src="https://github.com/user-attachments/assets/c7c09c54-dc23-4a72-8c42-e2cbfc7b1a83" />
