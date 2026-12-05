@@ -1,5 +1,7 @@
 ## Qeen Sussex - Suruba Velada
 
+<img width="832" height="448" alt="EiOLwVNv" src="https://github.com/user-attachments/assets/591c3311-1946-4ffa-b609-7414ebf43b8a" />
+
 <img width="832" height="448" alt="QuWZ0FgI" src="https://github.com/user-attachments/assets/b4f29ea1-c1e0-4461-ad8d-08d6ee7c863d" />
 
 <img width="832" height="448" alt="Xk913zGR" src="https://github.com/user-attachments/assets/c5bfc57d-0ab9-498e-8b3c-922e3a67cd8f" />
