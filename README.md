@@ -1,3 +1,5 @@
+## AHAHAHA - Pra que buceta pra KUMER HARRY POTER - HAHHAA - E POLITICA KUKUKU
+
 ## The Monarchy Sussex - Rosetta Stone - Faca Sexo Tomando Danone
 
 <img width="832" height="448" alt="QuWZ0FgI" src="https://github.com/user-attachments/assets/b4f29ea1-c1e0-4461-ad8d-08d6ee7c863d" />
