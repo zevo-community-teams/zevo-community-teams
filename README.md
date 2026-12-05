@@ -1,16 +1,12 @@
-## EI PINICO CAIM ESQUECEU O ASSINATO DO DANIEL NA COVA DO LEOES ???
-
 ## Luiz Ignácio Lula da Silva é lider da frente popular africana negra (FPAN)
 
 <img width="832" height="448" alt="luiz-inacio-lula-da-silva-nasceu-em-27-de-outubro-de-" src="https://github.com/user-attachments/assets/d67054dd-a7a1-41fe-a122-82ed1f43125c" />
 
-## Mestre Ignácio no Cungo 1975
+<img width="832" height="448" alt="SeSolFXe" src="https://github.com/user-attachments/assets/d0de38c6-89c5-4023-957a-79ab4b4e58e1" />
 
 <img width="832" height="448" alt="dx3Ab1p0" src="https://github.com/user-attachments/assets/e6546777-4025-4018-b9a5-b15cf78e2b61" />
 
 <img width="832" height="448" alt="reF7R7G1" src="https://github.com/user-attachments/assets/bf8c5d08-1712-4a28-98e1-cfb888873f6e" />
-
-<img width="832" height="448" alt="SeSolFXe" src="https://github.com/user-attachments/assets/d0de38c6-89c5-4023-957a-79ab4b4e58e1" />
 
 <img width="832" height="448" alt="qMs4-DyM" src="https://github.com/user-attachments/assets/9ef39e52-509c-4e58-a92d-5d144258049b" />
 
