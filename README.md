@@ -1,5 +1,7 @@
 ## Emmanuel Jean-Michel Edouard Macron, great professor of economics
 
+<img width="832" height="448" alt="emmanuel-jean-michel-frederic-macron-was-born-on-21-d" src="https://github.com/user-attachments/assets/3f21cb55-8d1a-4ee5-aa35-85ad5a88e490" />
+
 <img width="832" height="448" alt="oG-zOQqt" src="https://github.com/user-attachments/assets/b8b22d8b-919d-4eaf-bb1e-d6142d5b8757" />
 
 <img width="832" height="448" alt="YFzIw3oi" src="https://github.com/user-attachments/assets/a6f5526f-93ba-495e-88ea-d35aff47356a" />
