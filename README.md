@@ -4,6 +4,8 @@
 
 ## Mestre Ignácio é lidar da frente popular negra (FPN)
 
+<img width="832" height="448" alt="qMs4-DyM" src="https://github.com/user-attachments/assets/9ef39e52-509c-4e58-a92d-5d144258049b" />
+
 <img width="832" height="448" alt="UaMSgXJd" src="https://github.com/user-attachments/assets/04373b86-5296-4d4e-95ac-89d2752d332d" />
 
 <img width="832" height="448" alt="VY_sJWb2" src="https://github.com/user-attachments/assets/e706a602-6b36-4745-a419-040eed34b8fc" />
