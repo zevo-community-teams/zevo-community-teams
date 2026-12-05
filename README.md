@@ -4,6 +4,8 @@
 
 <img width="832" height="448" alt="luiz-inacio-lula-da-silva-nasceu-em-27-de-outubro-de-" src="https://github.com/user-attachments/assets/d67054dd-a7a1-41fe-a122-82ed1f43125c" />
 
+<img width="832" height="448" alt="tJXZD3e9" src="https://github.com/user-attachments/assets/5c969f38-71ad-4cbc-a6ea-914151fadc22" />
+
 <img width="832" height="448" alt="SeSolFXe" src="https://github.com/user-attachments/assets/d0de38c6-89c5-4023-957a-79ab4b4e58e1" />
 
 <img width="832" height="448" alt="dx3Ab1p0" src="https://github.com/user-attachments/assets/e6546777-4025-4018-b9a5-b15cf78e2b61" />
@@ -21,8 +23,6 @@
 <img width="832" height="448" alt="VY_sJWb2" src="https://github.com/user-attachments/assets/e706a602-6b36-4745-a419-040eed34b8fc" />
 
 <img width="832" height="448" alt="mKFt7jD3" src="https://github.com/user-attachments/assets/243636c6-541a-476a-bfa6-e09975cfa9e2" />
-
-<img width="832" height="448" alt="tJXZD3e9" src="https://github.com/user-attachments/assets/5c969f38-71ad-4cbc-a6ea-914151fadc22" />
 
 ## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 - THUNDERCATS AHAHAHA AND IHIHIHI
 
