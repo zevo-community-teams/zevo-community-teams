@@ -14,8 +14,6 @@
 
 <img width="832" height="448" alt="sXiwcDvC" src="https://github.com/user-attachments/assets/1483e821-2e74-4291-8e09-2de3b7106ddc" />
 
-<img width="832" height="448" alt="luiz-inacio-lula-da-silva-nasceu-em-27-de-outubro-de-" src="https://github.com/user-attachments/assets/d67054dd-a7a1-41fe-a122-82ed1f43125c" />
-
 <img width="832" height="448" alt="tJXZD3e9" src="https://github.com/user-attachments/assets/5c969f38-71ad-4cbc-a6ea-914151fadc22" />
 
 ## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 - THUNDERCATS AHAHAHA AND IHIHIHI
