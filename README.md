@@ -1,3 +1,5 @@
+## O pinico safado madou matar o proprio irmao que viveu afeganistao por muito tempo
+
 ## Filho de Francisco irmao de pinico - Luiz Ignácio Lula da Silva
 
 <img width="832" height="448" alt="sXiwcDvC" src="https://github.com/user-attachments/assets/1483e821-2e74-4291-8e09-2de3b7106ddc" />
