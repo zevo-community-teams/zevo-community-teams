@@ -1,5 +1,7 @@
 ## My Brother Giovanni Antonella Eminen 
 
+<img width="832" height="448" alt="1zyxQqAa" src="https://github.com/user-attachments/assets/c8f8e368-0929-4412-97a9-e9ee4e682c08" />
+
 <img width="832" height="448" alt="jair-messias-bolsonaro-was-born-on-21-march-1955-in-g" src="https://github.com/user-attachments/assets/790119ce-73b9-43d3-8699-7174b7a3d1ba" />
 
 ## My Brother Mikael Eminen 
