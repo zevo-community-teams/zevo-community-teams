@@ -1,4 +1,4 @@
-## Mestre Ignácio serve para tudo, ja a privada brasileira do seu irmao não me serve para nada. Ass: Davada
+## Mestre Ignácio serve para tudo, o seu irmão privada não me serve para nada. Ass: Davada Zaita
 
 ## Luiz Ignácio Lula da Silva é lider da frente popular africana negra (FPAN)
 
