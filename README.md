@@ -1,3 +1,5 @@
+## SERA QUE ELES NUNCA ASSISTARAM DOROMA ASIATICO NATICO - WITHIN ESSE SORISSO SARCASTICO - AHAHAHA
+
 ## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
 
 <img width="832" height="448" alt="the-completion-of-the-first-crewed-flight-of-the-ce-2(2)" src="https://github.com/user-attachments/assets/c117754b-4c4f-4c50-a8c9-f640559ec70b" />
