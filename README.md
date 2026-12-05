@@ -1,3 +1,5 @@
+## Reino do trapalhoes do pinico KUKAGADO
+
 ## Parece me que o reino do guaxinin tambem virou o rei do kuxim - ahahaha
 
 <img width="832" height="448" alt="FJdKymTf" src="https://github.com/user-attachments/assets/c7c09c54-dc23-4a72-8c42-e2cbfc7b1a83" />
