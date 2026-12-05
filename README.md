@@ -1,3 +1,7 @@
+## Filho de Francisco irmao de pinico - Luiz Ignácio Lula da Silva
+
+<img width="832" height="448" alt="tJXZD3e9" src="https://github.com/user-attachments/assets/5c969f38-71ad-4cbc-a6ea-914151fadc22" />
+
 ## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 - THUNDERCATS AHAHAHA AND IHIHIHI
 
 <img width="1080" height="549" alt="mi-24-prototype-fitted-with-a-fenestron-tail-rotor-1975-v0-0axeuzwd3x971" src="https://github.com/user-attachments/assets/04a93064-0c65-48f8-80cc-e76b51377eda" />
