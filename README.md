@@ -1,3 +1,7 @@
+## Abemos Rei Charles IV
+
+<img width="832" height="448" alt="Qq8ADMgm" src="https://github.com/user-attachments/assets/0a7009ad-6d5e-4d50-a343-4cf0ee13f7bb" />
+
 ## Emmanuel Jean-Michel Edouard Macron, great professor of economics
 
 <img width="832" height="448" alt="emmanuel-jean-michel-frederic-mascron-was-born-on-21-d" src="https://github.com/user-attachments/assets/f6c2fef9-b135-4fb4-b655-2ada031fea1c" />
