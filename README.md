@@ -1,8 +1,8 @@
-## O pinico safado madou matar o proprio irmao que viveu por muito tempo no afeganistao. 
+## O pinico (CAIM) safado madou matar o proprio irmao que viveu por muito tempo no afeganistao. 
 
 ## Filho de Francisco irmao de pinico - Luiz Ignácio Lula da Silva
 
-## Mestre Ignácio
+## Mestre Ignácio (ABEL)
 
 <img width="832" height="448" alt="VY_sJWb2" src="https://github.com/user-attachments/assets/e706a602-6b36-4745-a419-040eed34b8fc" />
 
