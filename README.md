@@ -1,6 +1,6 @@
 ## O pinico (CAIM) safado madou matar o proprio irmao que viveu por muito tempo no afeganistao. 
 
-## Um dia é da caca e o outro do cacador, vai dar meda doutor
+## Um dia é da caca e o outro do cacador, vai dar merda doutor.
 
 ## Filho de Francisco irmao de pinico - Luiz Ignácio Lula da Silva
 
