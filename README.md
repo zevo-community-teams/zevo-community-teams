@@ -1,4 +1,4 @@
-## The Monarchy Sussex - Roseta Stone - Faca Sexo Tomando Danone
+## The Monarchy Sussex - Rosetta Stone - Faca Sexo Tomando Danone
 
 <img width="832" height="448" alt="GTdLK1Hy" src="https://github.com/user-attachments/assets/8b9b61a3-8bb2-4528-9987-1a8d1e273a01" />
 
