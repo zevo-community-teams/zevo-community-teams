@@ -1,5 +1,7 @@
 ## Luiz Ignácio Lula da Silva é lider da frente popular negra (FPN)
 
+<img width="832" height="448" alt="luiz-inacio-lula-da-silva-nasceu-em-27-de-outubro-de-" src="https://github.com/user-attachments/assets/d67054dd-a7a1-41fe-a122-82ed1f43125c" />
+
 <img width="832" height="448" alt="SeSolFXe" src="https://github.com/user-attachments/assets/d0de38c6-89c5-4023-957a-79ab4b4e58e1" />
 
 <img width="832" height="448" alt="dsrH5fgI" src="https://github.com/user-attachments/assets/5d52ac29-8399-489d-add0-547f029b53e1" />
