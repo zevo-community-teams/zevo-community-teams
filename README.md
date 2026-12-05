@@ -1,5 +1,7 @@
 ## My great Russian relative Vladimir Romanov Eminem
 
+<img width="832" height="448" alt="6zsYb3R3" src="https://github.com/user-attachments/assets/2c86c194-18e8-4b12-8347-b8d0cc46c9fa" />
+
 <img width="832" height="448" alt="UeS0PE3d" src="https://github.com/user-attachments/assets/c5623669-9c60-4dd1-b65c-577b6152880b" />
 
 <img width="832" height="448" alt="OJFIzU7M" src="https://github.com/user-attachments/assets/66ced524-f1ea-4758-8dfc-fc2de7556817" />
