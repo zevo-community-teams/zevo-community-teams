@@ -1,4 +1,4 @@
-## Esse Cara Romeno serve para tudo Seu Glicerio como e conhecido na romenia ate palmeirense ele é, o outro merda preta do esquema do BAFO NAO SERVE PRA NADA SO PRA SER TORRADO, PELO DIABO.
+## Esse Cara Romeno serve para tudo Seu Glicerio como e conhecido na romenia ate palmeirense ele é, o outro merda preta do esquema do BAFO NAO SERVE PRA NADA SO PRA SER TORRADO, PELO DIABO, da questao do NATO.
 
 <img width="832" height="448" alt="irWIXeaT" src="https://github.com/user-attachments/assets/271b82f3-be00-4c8a-8547-64a0c8d31c5e" />
 
