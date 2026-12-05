@@ -1,3 +1,7 @@
+## Mi-24 prototype fitted with a Fenestron tail rotor, 1975 
+
+
+
 ## Zevo Ginga Television Channel 28 - ahahaha or ihihihi
 
 <img width="832" height="448" alt="chinese-drama-simplified-chineseAA-zhong-guo-xi-ju-also" src="https://github.com/user-attachments/assets/7abd4abb-e781-402e-99b7-fa793aecc635" />
