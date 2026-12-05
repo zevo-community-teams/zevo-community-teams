@@ -1,4 +1,4 @@
-## He hates Russians, and what the heck? RUSSOFOBICO
+## He hates Russians, and what the heck? RUSSOFOBICO AINDA BEM QUE TEM A KGB. PONTO FINAL NÃO ME LEVE A MAL, CATOLICO E O DIABO DECLARADO.
 
 ## Are there any guys into KU SEXO ROLE BAFO in Russia???
 
