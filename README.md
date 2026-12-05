@@ -1,4 +1,4 @@
-## Emmanuel Jean-Michel Eduarde Macron, great professor of economics
+## Emmanuel Jean-Michel Edouard Macron, great professor of economics
 
 <img width="832" height="448" alt="oG-zOQqt" src="https://github.com/user-attachments/assets/b8b22d8b-919d-4eaf-bb1e-d6142d5b8757" />
 
