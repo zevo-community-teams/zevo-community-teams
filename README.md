@@ -1,5 +1,7 @@
 ## My great Russian Vladimir Romanov Eminem
 
+<img width="832" height="448" alt="F_Srs2t0" src="https://github.com/user-attachments/assets/978bacdf-0035-4aff-8859-39e7136662e3" />
+
 <img width="832" height="448" alt="PdEfmXoD" src="https://github.com/user-attachments/assets/f909fb1c-b027-41bb-a60a-5a787b3ac137" />
 
 ## My Brother Giovanni Antonelli Eminen
