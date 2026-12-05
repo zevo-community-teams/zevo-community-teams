@@ -1,4 +1,4 @@
-## WHO IS BEHIND IT? THE USUAL SUSPECTS: PAPAL ROME – A SCANDAL! SEVEN HILLS - ROMA OR EGYPT ???
+## WHO IS BEHIND IT? THE USUAL SUSPECTS: PAPAL ROME – A SCANDAL! SEVEN HILLS - ROMA OR EGYPT - E ROLA DO BAFO NO PATIO ???
 
 <img width="701" height="438" alt="imasges" src="https://github.com/user-attachments/assets/226d23c5-9995-4123-a74f-4fad5133aaf6" />
 
