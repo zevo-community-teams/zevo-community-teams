@@ -1,5 +1,7 @@
 ## SERA QUE ELES NUNCA ASSISTARAM DORAMA ASIATICO NATICO - WITHIN ESSE SORISSO SARCASTICO - AHAHAHA
 
+<img width="832" height="448" alt="7yEHHgnn" src="https://github.com/user-attachments/assets/73846aac-d525-483e-9879-a571ca849608" />
+
 ## Evolutia Techion Corporation - High-performance electrified aviation (HPEA)
 
 <img width="832" height="448" alt="the-completion-of-the-first-crewed-flight-of-the-ce-2(2)" src="https://github.com/user-attachments/assets/c117754b-4c4f-4c50-a8c9-f640559ec70b" />
