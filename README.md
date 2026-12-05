@@ -1,3 +1,5 @@
+## EI PINICO CAIM ESQUECEU O ASSINATO DO DANIEL NA COVA DO LEOES ???
+
 ## Luiz Ignácio Lula da Silva é lider da frente popular africana negra (FPAN)
 
 ## Mestre Ignácio no Congo
