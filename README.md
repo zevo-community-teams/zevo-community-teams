@@ -2,9 +2,9 @@
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
 
-## Alibaba NVIDIA is NATO VIDAL IA
+## Alibaba NVIDIA is NATO VIDAL IA !!!
 
-## Alibaba Presents Nvidia Data-Sheet AI Chip ??? 
+## Alibaba Presents Nvidia AI Chip Data-Sheet ??? 
 
 ## Alibaba Presents the Post-Quantum Cryptography Data-Sheet ???? 
 
