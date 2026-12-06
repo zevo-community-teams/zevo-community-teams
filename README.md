@@ -1,3 +1,7 @@
+## Zvidia Corporation - High-performance autonomous electrified vehicle (HPAEV)
+
+<img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
+
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
 <img width="832" height="448" alt="LqrjEQ9y" src="https://github.com/user-attachments/assets/ca0112e1-6ba1-4aff-8ba1-5f9d83b9965a" />
