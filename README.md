@@ -2,7 +2,7 @@
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
 
-## Zvidia Corporation - Presents the Post-Quantum Cryptography Data Sheet ???? 
+## Baba Pirates Presents the Post-Quantum Cryptography Data-Sheet ???? 
 
 Post-quantum cryptography (PQC) is a set of cryptographic algorithms designed to withstand attacks from quantum computers—as well as classical computers—by leveraging complex mathematical problems that can be processed on conventional hardware. It does not require quantum computers to function; it runs on existing servers, browsers, and devices. The migration primarily focuses on asymmetric public-key cryptography (key exchange and digital signatures), as algorithms such as RSA and those based on elliptic curves (ECC) could be broken by a sufficiently powerful quantum computer running Shor’s algorithm. Robust symmetric ciphers, such as AES-256, and modern hash functions remain secure, provided that appropriate key sizes are used.
 
