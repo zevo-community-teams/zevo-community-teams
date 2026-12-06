@@ -1,17 +1,3 @@
-## Katana Aiko Piniko do JAPAO without Fushiko
-
-<img width="832" height="448" alt="lmxPuQdA" src="https://github.com/user-attachments/assets/e0f177fb-3c26-4e10-95a1-57e4424c60dc" />
-
-## Kingdom of the KUKAGADO Muddle-heads (BE CAREFUL—THERE ARE MANY IDENTICAL-LOOKING BREADS IN JAPAN)
-
-<img width="832" height="448" alt="d4dZXwsl" src="https://github.com/user-attachments/assets/e2fac8d4-a1b2-482f-86a2-7489f901f5bf" />
-
-<img width="832" height="448" alt="fh3JrQa_" src="https://github.com/user-attachments/assets/83e8f3e7-a997-4451-832e-c757d418b00e" />
-
-## Parece me que o reino do guaxinin tambem virou o rei do kuxim - ahahaha
-
-<img width="832" height="448" alt="FJdKymTf" src="https://github.com/user-attachments/assets/c7c09c54-dc23-4a72-8c42-e2cbfc7b1a83" />
-
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
 <img width="832" height="448" alt="LqrjEQ9y" src="https://github.com/user-attachments/assets/ca0112e1-6ba1-4aff-8ba1-5f9d83b9965a" />
