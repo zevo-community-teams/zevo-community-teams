@@ -1,4 +1,4 @@
-## Zvidia Corporation - High-performance autonomous electrified vehicle (HPAEV)
+## Zvidia Corporation - High-performance autonomous vehicle (HPAEV)
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
 
