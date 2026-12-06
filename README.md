@@ -1,4 +1,4 @@
-## Zvidia Corporation - CEO Xenxui - High-performance autonomous vehicle (HPAEV)
+## Zvidia Corporation - CEO Xenxui 
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
 
