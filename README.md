@@ -1,5 +1,7 @@
 ## E fantasma que assombra o poder dado pelo diabo a artista KEIMADO.
 
+<img width="832" height="448" alt="jair-messias-bolsonaro-was-born-ssson-21-march-1955-in-g" src="https://github.com/user-attachments/assets/0c20ba59-73de-4df4-ac64-b15771d2522c" />
+
 <img width="832" height="448" alt="donald-john-trump-was-born-on-june-14-1946-at-jamaica" src="https://github.com/user-attachments/assets/40fdf58a-e5f3-485e-b8e3-d1425f384494" />
 
 <img width="832" height="448" alt="UL7DSSt3" src="https://github.com/user-attachments/assets/5ea60ff1-9180-40d7-8198-115c058bb7b6" />
