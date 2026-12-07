@@ -2,17 +2,8 @@
 
 <img width="900" height="506" alt="torcedores-do-corinthians-se-vestem-de-fantasmas-da-serie-b-em-provocacao-ao-gremio-1638840878715_v2_900x506" src="https://github.com/user-attachments/assets/3a212bf4-22d2-4c02-b9c1-743540d3aeb8" />
 
-# EI BRABA QUANTO TA HOJE A SEXTA BASICA ??? E CARRO DE 50 MIL ??? O PRECO DO LITRO DA GASOLINA ??? JA IMPLANTOU UM REFINA ??? E A COOPERATIVA PARA A COMIDA FICAR BARATINHA ??? E POR ISSO QUE BABACA IGUAL BOLSOMICRO ACABA SEM PITO ??? FICA AGUARDA NA RAMPA SENTADO QUE TU VAI O QUE O TEU AMIGO BAFO VAI FAZER CONTIGO E TODOS OS TEUS QUE VOTOU EM TIGO E EM FAVRIO BOLSONITO - HAHHAHAHA
 
-## O so quero ver o braba sair correndo com o dedo enfiado no KU quando o sistema cair derrubado pelo BAFOMI.
-
-## TETO AJUSTE, FISCAL FOME MISERIA VIXE, VAI DA MERDA 8 MARCO SO FOI DEDINHO DO RABO ???
-
-## CORTE PRO POBRES ??? JA SEI, JA SEI, JA SEI VAI DESCER RAMPA NU COM ESCARNIO NO KU???
-
-## Governo Lula apresenta pacote para economizar até R$ 78 bilhões em 2027 
-
-https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/ministros-detalham-nova-rodada-de-medidas-de-ajuste-fiscal.htm
+# Eu tenho certeza que a democracia das armas vai voltar no ano que, do jeito que foi alfinetado o vestapa que riscou fogo e se apagou no ano para F! que nao ve. hahhahha VAMOS VER SE ESTOU ESTOU ERRADO - HAHHAHHA
 
 ---
 ---
