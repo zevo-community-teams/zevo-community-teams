@@ -1,5 +1,7 @@
 # AHAHAHA AND IHIHIHI - Quem RIR POR ULTIMO RIR MELHOR
 
+## SERA QUE OS MACACOS DO BAFO JA TRANSFORMARAM TUDO PARA CALCULO ONE, SAINDO COMPLETAMENTE DO CALCULO ZERO ??? REALEMENTE A FOTO E CORRENTE.
+
 ## IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão? HAHAHHA - QUAL A CUBO ONE OU A DO CUBO ZERO - HHAHHHA
 
 https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o
