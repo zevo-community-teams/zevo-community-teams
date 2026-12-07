@@ -1,6 +1,6 @@
 ## Deveriam estar preocupado com os fantasmas que assombra o poder.
 
-<h3>Bolsenro ja esta ate fora prisao em casa na questao estao preparando um dosimetria pra viajar todos num so dia - HAHAHAH</h3>
+<h3>Bolsoreno ja esta ate fora prisao em casa na questao estao preparando um dosimetria pra viajar todos num so dia, junto com o BAFAO - HAHAHAH</h3>
 
 <img width="832" height="448" alt="ZzqwaW4R" src="https://github.com/user-attachments/assets/ce05ddbf-3635-43a8-b111-172bcaf42c28" />
 
