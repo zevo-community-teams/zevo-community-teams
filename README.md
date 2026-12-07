@@ -2,6 +2,9 @@
 
 <h3>By Davada Zaita Beni Elohim and Alaia Beni Tisiba</h3>
 
+
+<img width="832" height="448" alt="Xi1NzEvw" src="https://github.com/user-attachments/assets/98c8c176-4679-44a8-af20-64c55c4653eb" />
+
 <img width="832" height="448" alt="the-render-3d-8k-bgra-mercedes-amg-f1-aw17-e-performan" src="https://github.com/user-attachments/assets/7f18efb8-6932-40a8-985f-b235117bfc23" />
 
 <img width="832" height="448" alt="WRmIeBEk" src="https://github.com/user-attachments/assets/9010808d-941c-4a4e-a03a-fd42f18f544c" />
