@@ -8,6 +8,12 @@
 
 ## CABO FOLGADO BEBADO ASSALARIADO
 
+## O Braba ja reajustou o teto do imposto de renda dos pobres assalariados e do mei dos abestados ???
+
+## Salários nos EUA em 2026: salário mínimo por estado, salário médio e onde se ganha mais
+
+<h3>https://www.dol.gov/agencies/whd/minimum-wage</h3>
+
 ## Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026
 
 https://bahianapolitica.com.br/focus-mercado-mantem-selic-em-1375-e-eleva-projecoes-de-inflacao-para-2026/
