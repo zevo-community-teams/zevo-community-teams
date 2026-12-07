@@ -1,4 +1,6 @@
-## Just a reminder to my enemies and opponents who claim to have the "mother of all bombs"—I have the "father of all bombs": "Allah Adonai."
+## Just a reminder to my enemies and opponents who claim to have the "mother of all bombs" I have the "father of all bombs": "Allah Adonai."
+
+---
 
 ## Once again, the BAFO Macaco crew got screwed. Nato is barred from showing up at the scene, but I’ve already taken steps to exert some serious influence over the situation and how things play out. 
 
