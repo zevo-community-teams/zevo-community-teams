@@ -1,5 +1,9 @@
 ## Deveriam estar preocupado com os fantasmas que assombra o poder.
 
+## Gadi Eisenkot: quem é o rival de Netanyahu que está perto de se tornar o novo primeiro-ministro de Israel?
+
+<h3>https://www.bbc.com/portuguese/articles/cxe8r9gmj699o<h3>
+
 ## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
 
 <h3>https://www.bbc.com/portuguese/articles/cndgy8zggdlo<h3>
