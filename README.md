@@ -1,5 +1,7 @@
 ## O so quero ver o braba sair correndo com o dedo enfiado no KU quando o sistema cair derrubado pelo BAFOMI.
 
+<img width="900" height="506" alt="torcedores-do-corinthians-se-vestem-de-fantasmas-da-serie-b-em-provocacao-ao-gremio-1638840878715_v2_900x506" src="https://github.com/user-attachments/assets/3a212bf4-22d2-4c02-b9c1-743540d3aeb8" />
+
 ## TETO AJUSTE, FISCAL FOME MISERIA VIXE, VAI DA MERDA 8 MARCO SO FOI DEDINHO DO RABO ???
 
 ## Governo Lula apresenta pacote para economizar até R$ 78 bilhões em 2027 
