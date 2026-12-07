@@ -1,3 +1,7 @@
+## Os macacos BADOS deverima esta muito preocupados com a putaria da quebra da bastilha - hahhaha
+
+<img width="832" height="448" alt="uHo_76Bj" src="https://github.com/user-attachments/assets/54f882f1-cd88-42a3-8b51-a1f880cce6ce" />
+
 ## Just a reminder to my enemies and opponents who claim to have the "mother of all bombs - Alla BAFO" I have the "father of all bombs", "Allah Adonai."
 
 ---
