@@ -2,8 +2,17 @@
 
 <img width="900" height="506" alt="torcedores-do-corinthians-se-vestem-de-fantasmas-da-serie-b-em-provocacao-ao-gremio-1638840878715_v2_900x506" src="https://github.com/user-attachments/assets/3a212bf4-22d2-4c02-b9c1-743540d3aeb8" />
 
-
 # Eu tenho certeza que a democracia das armas vai voltar no ano que, do jeito que foi alfinetado o vestapa que riscou fogo e se apagou no ano para F! que nao ve. hahhahha VAMOS VER SE ESTOU ESTOU ERRADO - HAHHAHHA
+
+---
+
+## 1 SLARIO MINIMO
+
+## AGUA - LUZ - INTERNET - CHIP PRE PAGO LIMITADO ??? COMO ASSIM
+
+## ALUGUEL - CONDONMINIO - SEXTA BASICA 
+
+## SALDO NA PUPANCA DEFASADO QUE NAO RENDE UM CENTAVO
 
 ---
 ---
