@@ -1,4 +1,6 @@
-## Once again, the BAFO Macaco crew got screwed. Nato is barred from showing up at the scene, but I’ve already taken steps to exert some serious influence over the situation and how things play out. Ponto Final
+## Once again, the BAFO Macaco crew got screwed. Nato is barred from showing up at the scene, but I’ve already taken steps to exert some serious influence over the situation and how things play out. 
+
+<h3>By Davada Zaita Beni Elohim and Alaia Beni Tisiba</h3>
 
 <img width="832" height="448" alt="WRmIeBEk" src="https://github.com/user-attachments/assets/9010808d-941c-4a4e-a03a-fd42f18f544c" />
 
