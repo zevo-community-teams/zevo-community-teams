@@ -32,7 +32,10 @@ Na prática, o valor real varia bastante por estado, município e setor (como re
 
 ---
 
-## O Braba ja reajustou o teto do imposto de renda dos pobres assalariados e do mei dos abestados ???
+## O Braba ja reajustou o teto do salario, o teto do imposto de renda dos pobres assalariados e do mei dos abestados ???
+
+
+## Segue o piso federal de US$ 7,25/hora.
 
 ## Salários nos EUA em 2026: salário mínimo por estado, salário médio e onde se ganha mais
 
