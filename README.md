@@ -2,6 +2,7 @@
 
 <h3>By Davada Zaita Beni Elohim and Alaia Beni Tisiba</h3>
 
+<img width="832" height="448" alt="Sswk09XU" src="https://github.com/user-attachments/assets/6d59e541-1c11-49e3-adb3-d76b5f6234ff" />
 
 <img width="832" height="448" alt="Xi1NzEvw" src="https://github.com/user-attachments/assets/98c8c176-4679-44a8-af20-64c55c4653eb" />
 
