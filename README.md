@@ -2,6 +2,8 @@
 
 ## Gadi Eisenkot: quem é o rival de Netanyahu que está perto de se tornar o novo primeiro-ministro de Israel?
 
+<img width="800" height="449" alt="f8c86150-db59-11f1-a701-fddedf244c16" src="https://github.com/user-attachments/assets/7f81fca3-b982-4d26-99bf-3c5bc2058b2d" />
+
 <h3>https://www.bbc.com/portuguese/articles/cxe8r9gmj699o<h3>
 
 ## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
