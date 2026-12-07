@@ -1,3 +1,7 @@
+## E fantasma que assombra o poder dado pelo diabo a artista KEIMADO.
+
+<img width="832" height="448" alt="UL7DSSt3" src="https://github.com/user-attachments/assets/5ea60ff1-9180-40d7-8198-115c058bb7b6" />
+
 ## Os macacos BAFOS deveriam esta muito preocupados com a putaria da quebra da bastilha - hahhaha
 
 <img width="832" height="448" alt="zjOGKGMC" src="https://github.com/user-attachments/assets/b5b6501b-ba6e-4212-a65a-620c0beff882" />
