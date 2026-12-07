@@ -1,5 +1,7 @@
 ## Deveriam estar preocupado com os fantasmas que assombra o poder.
 
+<img width="832" height="448" alt="v0JhinpT" src="https://github.com/user-attachments/assets/aebcb873-1945-44a3-a9db-c0c7cbcf3aca" />
+
 <img width="832" height="448" alt="OYMs62Ua" src="https://github.com/user-attachments/assets/51902d96-1d74-45b4-9e5f-b8bb912f200a" />
 
 <img width="832" height="448" alt="vBjohL-3" src="https://github.com/user-attachments/assets/e18d2bb3-d9ca-4090-b709-6a195bb12788" />
