@@ -12,48 +12,6 @@ https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/ministros-detalh
 ---
 ---
 
-<img width="832" height="448" alt="ZzqwaW4R" src="https://github.com/user-attachments/assets/ce05ddbf-3635-43a8-b111-172bcaf42c28" />
-
-<img width="832" height="448" alt="v0JhinpT" src="https://github.com/user-attachments/assets/aebcb873-1945-44a3-a9db-c0c7cbcf3aca" />
-
-<img width="832" height="448" alt="OYMs62Ua" src="https://github.com/user-attachments/assets/51902d96-1d74-45b4-9e5f-b8bb912f200a" />
-
-<img width="832" height="448" alt="vBjohL-3" src="https://github.com/user-attachments/assets/e18d2bb3-d9ca-4090-b709-6a195bb12788" />
-
-<img width="832" height="448" alt="jair-messias-bolsonaro-was-born-ssson-21-march-1955-in-g" src="https://github.com/user-attachments/assets/0c20ba59-73de-4df4-ac64-b15771d2522c" />
-
-<img width="832" height="448" alt="donald-john-trump-was-born-on-june-14-1946-at-jamaica" src="https://github.com/user-attachments/assets/40fdf58a-e5f3-485e-b8e3-d1425f384494" />
-
-<img width="832" height="448" alt="UL7DSSt3" src="https://github.com/user-attachments/assets/5ea60ff1-9180-40d7-8198-115c058bb7b6" />
-
-## Os macacos BAFOS deveriam esta muito preocupados com a putaria da quebra da bastilha - hahhaha
-
-<img width="832" height="448" alt="zjOGKGMC" src="https://github.com/user-attachments/assets/b5b6501b-ba6e-4212-a65a-620c0beff882" />
-
-<img width="832" height="448" alt="uHo_76Bj" src="https://github.com/user-attachments/assets/54f882f1-cd88-42a3-8b51-a1f880cce6ce" />
-
-## Just a reminder to my enemies and opponents who claim to have the "mother of all bombs - Alla BAFO" I have the "father of all bombs", "Allah Adonai."
-
----
-
-## Once again, the BAFO Macaco crew got screwed. Nato is barred from showing up at the scene, but I’ve already taken steps to exert some serious influence over the situation and how things play out. 
-
-<h3>By Davada Zaita Beni Elohim and Alaia Beni Tisiba</h3>
-
-<img width="832" height="448" alt="Sswk09XU" src="https://github.com/user-attachments/assets/6d59e541-1c11-49e3-adb3-d76b5f6234ff" />
-
-<img width="832" height="448" alt="Xi1NzEvw" src="https://github.com/user-attachments/assets/98c8c176-4679-44a8-af20-64c55c4653eb" />
-
-<img width="832" height="448" alt="the-render-3d-8k-bgra-mercedes-amg-f1-aw17-e-performan" src="https://github.com/user-attachments/assets/7f18efb8-6932-40a8-985f-b235117bfc23" />
-
-<img width="832" height="448" alt="WRmIeBEk" src="https://github.com/user-attachments/assets/9010808d-941c-4a4e-a03a-fd42f18f544c" />
-
-<img width="832" height="448" alt="rhP6w_NG" src="https://github.com/user-attachments/assets/902246d6-9595-46c1-b012-22f7b1fe76d8" />
-
-## Zvidia Techion Corporation - CEO Xenxui 
-
-<img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
-
 ## Evolutia Techion Corporation - High-performance electrified vehicle (HPEV)
 
 <img width="832" height="448" alt="LqrjEQ9y" src="https://github.com/user-attachments/assets/ca0112e1-6ba1-4aff-8ba1-5f9d83b9965a" />
