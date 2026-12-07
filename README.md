@@ -1,4 +1,4 @@
-## Just a reminder to my enemies and opponents who claim to have the "mother of all bombs" I have the "father of all bombs": "Allah Adonai."
+## Just a reminder to my enemies and opponents who claim to have the "mother of all bombs - Alla BAFO" I have the "father of all bombs", "Allah Adonai."
 
 ---
 
