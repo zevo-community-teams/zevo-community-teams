@@ -1,61 +1,10 @@
-# AHAHAHA AND IHIHIHI - QUEM RIR POR ULTIMO RIR MELHOR
+## O so quero ver o braba sair correndo com o dedo enfiado no KU quando o sistema cair derrubado pelo BAFOMI.
 
-# SE PREOCOUPA GALERA DO MAL ESTOU ESPERANDO O BAFO DESLIGAR O SISTEMA DELE TOTAL PARA NOIS ENTRAR NO AR, QUE VERO COPA DAS MUI, F1 2027, LOUCO 4 MANDATO, E OUTROS FATOS SEREM NOTICIADOS SEM SATELITE, SEM ENERGIA, SEM NADA TODO DIA. HAHAHHAH
+## TETO AJUSTE, FISCAL FOME MISERIA VIXE, VAI DA MERDA 8 MARCO SO FOI DEDINHO DO RABO ???
 
+## Governo Lula apresenta pacote para economizar até R$ 78 bilhões em 2027 
 
-## ISSO BAFO VARE TUDO QUE ESTAVA DEBAIXO DO TAPETE 
-
-<img width="369" height="542" alt="imssssages" src="https://github.com/user-attachments/assets/577b52aa-6700-4028-bfa8-527841120a8a" />
-
-# ESSAS CARTAS ELE JA JOGOU - ISSO BAFO COMERAO A MERDA ESCOLAR - O MINISTRO DA EDUCADAO QUE MANDOU PIRATEAR HHAHHA
-
-<img width="461" height="665" alt="iaamages" src="https://github.com/user-attachments/assets/cc0ef015-bd07-4226-8f4a-c6117dd5b14e" />
-
-# ESSAS CARTAS ELE JA JOGOU - HHAHHA
-
-<img width="645" height="461" alt="imssages" src="https://github.com/user-attachments/assets/a8cc430d-afbd-4fe8-a7b1-6917ebcabed3" />
-
----
-
-<img width="468" height="656" alt="imasssges" src="https://github.com/user-attachments/assets/25acbb96-9860-48e2-bfbc-08c8bc7f3cda" />
-
-<img width="467" height="657" alt="imagsses" src="https://github.com/user-attachments/assets/43f2c760-176d-41f3-b2bd-d1f0218c2622" />
-
-<img width="470" height="653" alt="imasssssges" src="https://github.com/user-attachments/assets/b0f49cef-5547-4316-972a-37803364285e" />
-
-<img width="468" height="655" alt="imsssages" src="https://github.com/user-attachments/assets/3e338113-fb2a-4c36-9f43-79af151553b8" />
-
-## SERA QUE OS MACACOS DO BAFO JA TRANSFORMARAM TUDO PARA CALCULO ONE, SAINDO COMPLETAMENTE DO CALCULO ZERO ??? REALMENTE A FOTO E CORRENTE. 
-
-## ISSO BAFO KAVA RAPIDO PARA LEVAR RAPIDINHO TODOS OS KUKUKU QUEIMADINHO QUE DIZEM QUE TEM O KU AZULADINHO. PONTO FINAL ...
-
-<img width="800" height="450" alt="5d2a7250-e5a9-11ed-8089-dfa15fc8835c" src="https://github.com/user-attachments/assets/a78143fd-6d7e-469a-bf99-fca3f25c5a88" />
-
-## IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão? HAHAHHA - QUAL A CUBO ONE OU A DO CUBO ZERO - HHAHHHA
-
-https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o
-
-## Deveriam estar preocupados com os fantasmas que rodam e assombram o poder dado pelo BAFO.
-
-## A macabra descoberta de dezenas de corpos de fiéis de seita que defendia jejum 'para encontrar Jesus'
-
-<h3>https://www.bbc.com/portuguese/articles/cnk0vjpxwgdo<h3>
-
-## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
-
-<h3>https://www.bbc.com/portuguese/articles/cndgy8zggdlo<h3>
-
-## Gadi Eisenkot: quem é o rival de Netanyahu que está perto de se tornar o novo primeiro-ministro de Israel?
-
-<img width="800" height="449" alt="f8c86150-db59-11f1-a701-fddedf244c16" src="https://github.com/user-attachments/assets/7f81fca3-b982-4d26-99bf-3c5bc2058b2d" />
-
-<h3>https://www.bbc.com/portuguese/articles/cxe8r9gmj699o<h3>
-
-## STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento
-
-<img width="800" height="449" alt="e17e2fc0-f17f-11f1-b8ec-f71800d56289" src="https://github.com/user-attachments/assets/c90393d0-087d-4440-bbb6-84f3c920bae2" />
-
-<h3>https://www.bbc.com/portuguese/articles/cm782v0qwyd4o<h3>
+https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/ministros-detalham-nova-rodada-de-medidas-de-ajuste-fiscal.htm
 
 ---
 ---
