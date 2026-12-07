@@ -18,8 +18,6 @@ https://www.bbc.com/portuguese/articles/cm782v0qwyd4o
 
 ---
 
-<h3>Bolsoreno ja esta ate fora prisao em casa na questao estao preparando um dosimetria pra viajar todos num so dia, junto com o BAFAO - HAHAHAH</h3>
-
 <img width="832" height="448" alt="ZzqwaW4R" src="https://github.com/user-attachments/assets/ce05ddbf-3635-43a8-b111-172bcaf42c28" />
 
 <img width="832" height="448" alt="v0JhinpT" src="https://github.com/user-attachments/assets/aebcb873-1945-44a3-a9db-c0c7cbcf3aca" />
