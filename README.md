@@ -1,4 +1,10 @@
+# AHAHAHA AND IHIHIHI
+
 ## Deveriam estar preocupados com os fantasmas que rodam e assombram o poder dado pelo BAFO.
+
+## A macabra descoberta de dezenas de corpos de fiéis de seita que defendia jejum 'para encontrar Jesus'
+
+<h3>https://www.bbc.com/portuguese/articles/cnk0vjpxwgdo<h3>
 
 ## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
 
