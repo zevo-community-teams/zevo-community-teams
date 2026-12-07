@@ -1,4 +1,4 @@
-# AHAHAHA AND IHIHIHI
+# AHAHAHA AND IHIHIHI - Quem RIR POR ULTIMO RIR MELHOR
 
 ## Deveriam estar preocupados com os fantasmas que rodam e assombram o poder dado pelo BAFO.
 
