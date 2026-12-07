@@ -1,4 +1,4 @@
-## E fantasma que assombra o poder dado pelo diabo a artista KEIMADO.
+## Deveriam estar preocupado com os fantasma que assombra o poder.
 
 <img width="832" height="448" alt="OYMs62Ua" src="https://github.com/user-attachments/assets/51902d96-1d74-45b4-9e5f-b8bb912f200a" />
 
