@@ -1,4 +1,4 @@
-## Deveriam estar preocupado com os fantasmas que assombra e rodam o poder dado pelo BAFO.
+## Deveriam estar preocupados com os fantasmas que assombra e rodam o poder dado pelo BAFO.
 
 ## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
 
