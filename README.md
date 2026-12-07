@@ -8,6 +8,30 @@
 
 ## CABO FOLGADO BEBADO ASSALARIADO
 
+---
+
+Qual é o salário mínimo de 2026 na EUA?
+
+Em 2026, o salário mínimo federal dos Estados Unidos continua em US$ 7,25 por hora, mas a maioria dos estados e várias cidades pagam pisos maiores. 
+Universidade do Intercâmbio +5
+Como os salários nos EUA costumam ser calculados por hora, o valor mensal depende da jornada (uma base comum de 40 horas semanais equivale a cerca de 173 horas no mês). 
+Universidade do Intercâmbio
+Principais referências em 2026
+
+    Piso federal: US$ 7,25/hora (cerca de US$ 1.160 a US$ 1.257 brutos por mês em jornada de 40h/semana). Vale onde não há lei estadual superior. 
+    Universidade do Intercâmbio +1
+    Nova York: US$ 17,00/hora na cidade de Nova York, Long Island e Westchester (cerca de US$ 2.720/mês em 40h/semana), e US$ 16,00/hora no restante do estado. 
+    Califórnia: US$ 16,90/hora (cerca de US$ 2.704/mês em 40h/semana), com pisos setoriais mais altos em áreas como fast food e saúde.
+     
+    Flórida: US$ 15,00/hora desde 30 de setembro de 2026 (cerca de US$ 2.600/mês em jornada integral). 
+    Instagram·imigrar.eua
+    Texas: segue o piso federal de US$ 7,25/hora. 
+    Instagram·Especialista em visto americano👇🏼
+
+Na prática, o valor real varia bastante por estado, município e setor (como restaurantes com gorjetas ou fast food), e pisos mais altos costumam vir acompanhados de moradia e custo de vida mais caros. Você pode conferir os detalhes oficiais no Departamento do Trabalho dos EUA. 
+
+---
+
 ## O Braba ja reajustou o teto do imposto de renda dos pobres assalariados e do mei dos abestados ???
 
 ## Salários nos EUA em 2026: salário mínimo por estado, salário médio e onde se ganha mais
