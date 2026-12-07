@@ -6,6 +6,10 @@
 
 <h3>https://www.bbc.com/portuguese/articles/cxe8r9gmj699o<h3>
 
+## STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento
+
+https://www.bbc.com/portuguese/articles/cm782v0qwyd4o
+
 ## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
 
 <h3>https://www.bbc.com/portuguese/articles/cndgy8zggdlo<h3>
