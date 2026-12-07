@@ -1,5 +1,9 @@
 ## Deveriam estar preocupado com os fantasmas que assombra o poder.
 
+<h3>Bolsenro ja esta ate fora prisao em casa na questao estao preparando um dosimetria pra viajar todos num so dia - HAHAHAH</h3>
+
+<img width="832" height="448" alt="ZzqwaW4R" src="https://github.com/user-attachments/assets/ce05ddbf-3635-43a8-b111-172bcaf42c28" />
+
 <img width="832" height="448" alt="v0JhinpT" src="https://github.com/user-attachments/assets/aebcb873-1945-44a3-a9db-c0c7cbcf3aca" />
 
 <img width="832" height="448" alt="OYMs62Ua" src="https://github.com/user-attachments/assets/51902d96-1d74-45b4-9e5f-b8bb912f200a" />
