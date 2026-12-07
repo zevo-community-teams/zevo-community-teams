@@ -1,4 +1,8 @@
-## Deveriam estar preocupado com os fantasmas que assombra o poder.
+## Deveriam estar preocupado com os fantasmas que assombra e rodam o poder dado pelo BAFO.
+
+## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
+
+<h3>https://www.bbc.com/portuguese/articles/cndgy8zggdlo<h3>
 
 ## Gadi Eisenkot: quem é o rival de Netanyahu que está perto de se tornar o novo primeiro-ministro de Israel?
 
@@ -11,10 +15,6 @@
 <img width="800" height="449" alt="e17e2fc0-f17f-11f1-b8ec-f71800d56289" src="https://github.com/user-attachments/assets/c90393d0-087d-4440-bbb6-84f3c920bae2" />
 
 https://www.bbc.com/portuguese/articles/cm782v0qwyd4o
-
-## 3 seitas 'apocalípticas' que levaram seus membros a suicídio em massa
-
-<h3>https://www.bbc.com/portuguese/articles/cndgy8zggdlo<h3>
 
 ---
 
