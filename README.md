@@ -1,3 +1,7 @@
+## Mais uma vez a turma do BAFO Macaco se fudeu. Ponto Final
+
+<img width="832" height="448" alt="rhP6w_NG" src="https://github.com/user-attachments/assets/902246d6-9595-46c1-b012-22f7b1fe76d8" />
+
 ## Zvidia Techion Corporation - CEO Xenxui 
 
 <img width="832" height="448" alt="F8_bcOT4" src="https://github.com/user-attachments/assets/cd840e01-ffd3-462c-a993-ec9df26d6d14" />
