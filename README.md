@@ -2,6 +2,8 @@
 
 ## SERA QUE OS MACACOS DO BAFO JA TRANSFORMARAM TUDO PARA CALCULO ONE, SAINDO COMPLETAMENTE DO CALCULO ZERO ??? REALEMENTE A FOTO E CORRENTE.
 
+<img width="800" height="450" alt="5d2a7250-e5a9-11ed-8089-dfa15fc8835c" src="https://github.com/user-attachments/assets/a78143fd-6d7e-469a-bf99-fca3f25c5a88" />
+
 ## IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão? HAHAHHA - QUAL A CUBO ONE OU A DO CUBO ZERO - HHAHHHA
 
 https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o
