@@ -1,6 +1,6 @@
 # AHAHAHA AND IHIHIHI - Quem RIR POR ULTIMO RIR MELHOR
 
-## IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?
+## IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão? HAHAHHA - QUAL A CUBO 1 OU A DO CUBO ZERO - HHAHHHA
 
 https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o
 
