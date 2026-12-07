@@ -4,6 +4,8 @@
 
 ## TETO AJUSTE, FISCAL FOME MISERIA VIXE, VAI DA MERDA 8 MARCO SO FOI DEDINHO DO RABO ???
 
+## CORTE PRO POBRES ??? JA SEI, JA SEI, JA SEI VAI DESCER RAMPA NU COM ESCARNIO NO KU???
+
 ## Governo Lula apresenta pacote para economizar até R$ 78 bilhões em 2027 
 
 https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/ministros-detalham-nova-rodada-de-medidas-de-ajuste-fiscal.htm
