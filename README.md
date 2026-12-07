@@ -2,6 +2,8 @@
 
 # SE PREOCOUPA GALERA DO MAL ESTOU ESPERANDO O BAFO DESLIGAR O SISTEMA DELE TOTAL PARA NOIS ENTRAR NO AR, QUE VERO COPA DAS MUI, F1 2027, LOUCO 4 MANDATO, E OUTROS FATOS SEREM NOTICIADOS SEM SATELITE, SEM ENERGIA, SEM NADA TODO DIA. HAHAHHAH
 
+<img width="468" height="656" alt="imasssges" src="https://github.com/user-attachments/assets/25acbb96-9860-48e2-bfbc-08c8bc7f3cda" />
+
 <img width="467" height="657" alt="imagsses" src="https://github.com/user-attachments/assets/43f2c760-176d-41f3-b2bd-d1f0218c2622" />
 
 <img width="470" height="653" alt="imasssssges" src="https://github.com/user-attachments/assets/b0f49cef-5547-4316-972a-37803364285e" />
