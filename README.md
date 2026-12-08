@@ -7,6 +7,12 @@
 <img width="832" height="448" alt="Ya2Gz3ZQ" src="https://github.com/user-attachments/assets/1df01bd2-fd48-4e64-8b12-e5d0aa7f74cd" />
 
 ---
+
+# Ja ouviram falar na quebra da bastilha ???
+
+<img width="832" height="448" alt="qH9S8UUr" src="https://github.com/user-attachments/assets/adb98a91-e21c-4c25-8569-80e5f6fdd293" />
+
+---
 ---
 ---
 
