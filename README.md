@@ -10,7 +10,7 @@
 
 # Ja ouviram falar na quebra da bastilha ???
 
-# Tem Senador, Tem Deputado, Tem Governador, Tem Prefeito, Tem Milicros esperando os sinal para mandar os vagabundos para o saco preto ...
+# Tem Presidente, Senador, Tem Deputado, Tem Governador, Tem Prefeito, Tem Milicros esperando os sinal para mandar os vagabundos para o saco preto ...
 
 ## This guy is good a true Hollywood artist.
 
