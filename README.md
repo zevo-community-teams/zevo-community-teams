@@ -12,7 +12,7 @@
 
 # Tem Senador, Tem Deputado, Tem Governador, Tem Prefeito, Tem Milicros esperando os sinal para mandar os vagabundos para o saco preto ...
 
-## Esse cara é bom um verdadeiro artista de holyhood
+## This guy is good a true Hollywood artist.
 
 <img width="832" height="448" alt="donald-john-trump-was-born-on-june-14-1946-at-jamaica" src="https://github.com/user-attachments/assets/b3fa3674-aa45-4e5c-a1ec-1f16e2a04ed1" />
 
