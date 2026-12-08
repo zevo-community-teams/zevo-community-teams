@@ -8,21 +8,9 @@
 
 ---
 
-# Ja ouviram falar na quebra da bastilha ???
+# This guy is a true artist from the Northeast, in the style of Hollywood.
 
-# Tem Presidente, Senador, Tem Deputado, Tem Governador, Tem Prefeito, Tem Milicros esperando os sinal para mandar os vagabundos para o saco preto ...
-
-## This guy is good a true Hollywood artist.
-
-<img width="832" height="448" alt="donald-john-trump-was-born-on-june-14-1946-at-jamaica" src="https://github.com/user-attachments/assets/b3fa3674-aa45-4e5c-a1ec-1f16e2a04ed1" />
-
-<img width="832" height="448" alt="sCpmNpBx" src="https://github.com/user-attachments/assets/0789528f-a9a0-48cf-aff1-62ee8738fdb8" />
-
-<img width="832" height="448" alt="G3kYXPWP" src="https://github.com/user-attachments/assets/d682b954-265b-4b94-8785-62916f665a0e" />
-
-<img width="832" height="448" alt="977AkTGA" src="https://github.com/user-attachments/assets/67756645-3309-4563-b06a-dac7d61d9cbe" />
-
-<img width="832" height="448" alt="qH9S8UUr" src="https://github.com/user-attachments/assets/adb98a91-e21c-4c25-8569-80e5f6fdd293" />
+<img width="832" height="448" alt="kCodxIZK" src="https://github.com/user-attachments/assets/c1a8eab4-4bdc-4391-bd23-10c081f9ecc1" />
 
 ---
 ---
