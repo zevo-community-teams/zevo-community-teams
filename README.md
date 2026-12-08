@@ -2,62 +2,13 @@
 
 <img width="900" height="506" alt="torcedores-do-corinthians-se-vestem-de-fantasmas-da-serie-b-em-provocacao-ao-gremio-1638840878715_v2_900x506" src="https://github.com/user-attachments/assets/3a212bf4-22d2-4c02-b9c1-743540d3aeb8" />
 
-# Eu tenho certeza que a democracia das armas vai voltar no ano que, do jeito que foi alfinetado o vestapa que riscou fogo e se apagou no ano para F! que nao ve. hahhahha VAMOS VER SE ESTOU ESTOU ERRADO - HAHHAHHA
+## Hacker rouba centavos de contas e junta mais de US$ 50 mil
 
----
+https://g1.globo.com/Noticias/Tecnologia/0,,MUL582211-6174,00.html
 
-## CABO FOLGADO BEBADO ASSALARIADO
+## Governo braba rouba centavos da poupanca de metamorficos miseraveis 
 
----
-
-Qual é o salário mínimo de 2026 na EUA?
-
-Em 2026, o salário mínimo federal dos Estados Unidos continua em US$ 7,25 por hora, mas a maioria dos estados e várias cidades pagam pisos maiores. 
-Universidade do Intercâmbio +5
-Como os salários nos EUA costumam ser calculados por hora, o valor mensal depende da jornada (uma base comum de 40 horas semanais equivale a cerca de 173 horas no mês). 
-Universidade do Intercâmbio
-Principais referências em 2026
-
-    Piso federal: US$ 7,25/hora (cerca de US$ 1.160 a US$ 1.257 brutos por mês em jornada de 40h/semana). Vale onde não há lei estadual superior. 
-    Universidade do Intercâmbio +1
-    Nova York: US$ 17,00/hora na cidade de Nova York, Long Island e Westchester (cerca de US$ 2.720/mês em 40h/semana), e US$ 16,00/hora no restante do estado. 
-    Califórnia: US$ 16,90/hora (cerca de US$ 2.704/mês em 40h/semana), com pisos setoriais mais altos em áreas como fast food e saúde.
-     
-    Flórida: US$ 15,00/hora desde 30 de setembro de 2026 (cerca de US$ 2.600/mês em jornada integral). 
-    Instagram·imigrar.eua
-    Texas: segue o piso federal de US$ 7,25/hora. 
-    Instagram·Especialista em visto americano👇🏼
-
-Na prática, o valor real varia bastante por estado, município e setor (como restaurantes com gorjetas ou fast food), e pisos mais altos costumam vir acompanhados de moradia e custo de vida mais caros. Você pode conferir os detalhes oficiais no Departamento do Trabalho dos EUA. 
-
----
-
-## O Braba ja reajustou o teto do salario, o teto do imposto de renda dos pobres assalariados e do mei dos abestados ???
-
-
-## On American EUA Segue o piso federal de US$ 7,25/hora x 40 horas semanal.
-
-## Salários nos EUA em 2026: salário mínimo por estado, salário médio e onde se ganha mais
-
-<h3>https://www.dol.gov/agencies/whd/minimum-wage</h3>
-
-## Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026
-
-https://bahianapolitica.com.br/focus-mercado-mantem-selic-em-1375-e-eleva-projecoes-de-inflacao-para-2026/
-
----
-
-## 1 SLARIO MINIMO [VAMOS CORTAR NA CARNE]
-
-## AGUA - LUZ - INTERNET [CORTA] - CHIP PRE PAGO LIMITADO ??? COMO ASSIM
-
-## ALUGUEL - CONDONMINIO [CORTA] - SEXTA BASICA 
-
-## SALDO NA PUPANCA DEFASADO QUE NAO RENDE UM CENTAVO
-
-## FICOU UM 1 RIAL NA POUPACA NO ANO NAO CONRRIGIU ON INFLACIONADO, MAS UTILIZARAM O MEU UM CENTAVO
-
-## EI SEU MOSSO EU DEIXEI NO BANCO FEDERAL UM REAL + DEFLACAO = 1 + 13,75% = 1,13 CENTAVOS, COMO E QUE SO DEU UM REAL X 0,60 = VIXE A POUPANCA E PARA SER ROUBADO PELO BANCO FEDREAL QUE PEGOU MEU UM RIAL EMPRESTADO PARA CONSTRUIR A CASA NO BAIRRO.
+EI SEU MOSSO EU DEIXEI NO BANCO FEDERAL UM REAL + DEFLACAO = 1 + 13,75% = 1,13 CENTAVOS, COMO E QUE SO DEU UM REAL X 0,60 = VIXE A POUPANCA E PARA SER ROUBADO PELO BANCO FEDREAL QUE PEGOU MEU UM RIAL EMPRESTADO PARA CONSTRUIR A CASA NO BAIRRO.
 
 ---
 ---
