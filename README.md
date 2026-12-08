@@ -12,6 +12,8 @@
 
 # This Lula is a true artist from the Northeast in true Hollywood style, he now goes around with a heater by his side.
 
+# O assaltante legalizado da nação
+
 # Enquanto voce rir do assaltante legalizado da nacao ele ja roubou milhoes de centavos que o povo juntou na poupanca deflacionada seria a seguranca sua da comida no prato bendida.
 
 <img width="832" height="448" alt="president-lula-sitting-in-brasilia-with-a-38-caliber-" src="https://github.com/user-attachments/assets/b913407d-7975-4b72-a2fd-e14ab13b7004" />
