@@ -10,11 +10,11 @@
 ---
 ---
 
+# The Lula nation’s legalized robber
+
 # This Lula is a true artist from the Northeast in true Hollywood style, he now goes around with a heater by his side.
 
 # While you laugh at the nation’s legalized plunderer, he has already stolen millions of cents—savings that the people had set aside, now eroded by deflation—which were meant to be your safety net and ensure there was food on your table.
-
-# The Lula nation’s legalized robber
 
 # While you laugh at the nation’s legalized plunderer, he has already stolen millions of cents from the savings the people had set aside savings now eroded by deflation which were meant to serve as their financial security.
 
