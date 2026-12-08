@@ -18,6 +18,10 @@
 
 # While you laugh at the nation’s legalized plunderer, he has already stolen millions of cents from the savings the people had set aside savings now eroded by deflation which were meant to serve as their financial security.
 
+# I SAID I WOULD CATCH THEM ALL AT THE CRIME SCENE
+
+<img width="832" height="448" alt="Cb-b6zqN" src="https://github.com/user-attachments/assets/a5fa88f8-894c-4a26-8c28-e2cef2b8ad18" />
+
 <img width="832" height="448" alt="president-lula-sitting-in-brasilia-with-a-38-caliber-" src="https://github.com/user-attachments/assets/b913407d-7975-4b72-a2fd-e14ab13b7004" />
 
 <img width="832" height="448" alt="kCodxIZK" src="https://github.com/user-attachments/assets/c1a8eab4-4bdc-4391-bd23-10c081f9ecc1" />
