@@ -16,7 +16,7 @@
 
 # O assaltante legalizado da nação
 
-# Enquanto voce rir do assaltante legalizado da nacao ele ja roubou milhoes de centavos que o povo juntou na poupanca deflacionada seria a seguranca sua da comida no prato abençoado.
+# Enquanto voce rir do assaltante legalizado da nacao ele ja roubou milhoes de centavos que o povo juntou na poupanca deflacionada que seria a seguranca economizada.
 
 <img width="832" height="448" alt="president-lula-sitting-in-brasilia-with-a-38-caliber-" src="https://github.com/user-attachments/assets/b913407d-7975-4b72-a2fd-e14ab13b7004" />
 
