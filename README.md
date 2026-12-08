@@ -12,9 +12,11 @@
 
 # This Lula is a true artist from the Northeast in true Hollywood style, he now goes around with a heater by his side.
 
+# While you laugh at the nation’s legalized plunderer, he has already stolen millions of cents—savings that the people had set aside, now eroded by deflation—which were meant to be your safety net and ensure there was food on your table.
+
 # O assaltante legalizado da nação
 
-# Enquanto voce rir do assaltante legalizado da nacao ele ja roubou milhoes de centavos que o povo juntou na poupanca deflacionada seria a seguranca sua da comida no prato bendida.
+# Enquanto voce rir do assaltante legalizado da nacao ele ja roubou milhoes de centavos que o povo juntou na poupanca deflacionada seria a seguranca sua da comida no prato abençoado.
 
 <img width="832" height="448" alt="president-lula-sitting-in-brasilia-with-a-38-caliber-" src="https://github.com/user-attachments/assets/b913407d-7975-4b72-a2fd-e14ab13b7004" />
 
