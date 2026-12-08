@@ -12,6 +12,8 @@
 
 # This guy is a true artist from the Northeast, in the style of Hollywood within Trabuco in your Hand.
 
+<img width="832" height="448" alt="president-lula-sitting-in-brasilia-with-a-38-caliber-" src="https://github.com/user-attachments/assets/b913407d-7975-4b72-a2fd-e14ab13b7004" />
+
 <img width="832" height="448" alt="kCodxIZK" src="https://github.com/user-attachments/assets/c1a8eab4-4bdc-4391-bd23-10c081f9ecc1" />
 
 ---
