@@ -12,6 +12,10 @@
 
 # Tem Senador, Tem Deputado, Tem Governador, Tem Prefeito, Tem Milicros esperando os sinal para mandar os vagabundos para o saco preto ...
 
+## Esse cara é bom um verdadeiro artista de holyhood
+
+<img width="832" height="448" alt="donald-john-trump-was-born-on-june-14-1946-at-jamaica" src="https://github.com/user-attachments/assets/b3fa3674-aa45-4e5c-a1ec-1f16e2a04ed1" />
+
 <img width="832" height="448" alt="sCpmNpBx" src="https://github.com/user-attachments/assets/0789528f-a9a0-48cf-aff1-62ee8738fdb8" />
 
 <img width="832" height="448" alt="G3kYXPWP" src="https://github.com/user-attachments/assets/d682b954-265b-4b94-8785-62916f665a0e" />
