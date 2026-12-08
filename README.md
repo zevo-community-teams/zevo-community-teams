@@ -12,6 +12,8 @@
 
 # Tem Senador, Tem Deputado, Tem Governador, Tem Prefeito, Tem Milicros esperando os sinal para mandar os vagabundos para o saco preto ...
 
+<img width="832" height="448" alt="sCpmNpBx" src="https://github.com/user-attachments/assets/0789528f-a9a0-48cf-aff1-62ee8738fdb8" />
+
 <img width="832" height="448" alt="G3kYXPWP" src="https://github.com/user-attachments/assets/d682b954-265b-4b94-8785-62916f665a0e" />
 
 <img width="832" height="448" alt="977AkTGA" src="https://github.com/user-attachments/assets/67756645-3309-4563-b06a-dac7d61d9cbe" />
