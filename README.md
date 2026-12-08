@@ -1,3 +1,5 @@
+## Eles acharam que eu estou blefando, que nao vou pegar eles cagando... SEM RISOS SARCASTICO !!!
+
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
 <img width="832" height="448" alt="s_YJfOIk" src="https://github.com/user-attachments/assets/0a09ac8c-56ac-4ed1-afec-9bfb117dad31" />
