@@ -10,7 +10,7 @@
 ---
 ---
 
-# This guy is a true artist from the Northeast—he’s got that Hollywood style, always carrying a Trabuco by his side.
+# This guy is a true artist from the Northeast, he’s got that Hollywood style, always carrying a Trabuco by his side.
 
 <img width="832" height="448" alt="je8-pJr8" src="https://github.com/user-attachments/assets/f09a490c-60b3-49d0-bb01-b76a81352385" />
 
