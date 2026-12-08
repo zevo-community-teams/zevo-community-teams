@@ -1,11 +1,13 @@
-## They thought I was bluffing, that I wouldn’t catch them in the act of doing number one... 
-
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
 <img width="832" height="448" alt="s_YJfOIk" src="https://github.com/user-attachments/assets/0a09ac8c-56ac-4ed1-afec-9bfb117dad31" />
 
 <img width="832" height="448" alt="Ya2Gz3ZQ" src="https://github.com/user-attachments/assets/1df01bd2-fd48-4e64-8b12-e5d0aa7f74cd" />
 
+## They thought I was bluffing, that I wouldn’t catch them in the act of doing number one... 
+
+---
+---
 ---
 
 # This guy is a true artist from the Northeast, in the style of Hollywood.
