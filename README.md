@@ -1,4 +1,4 @@
-# Se qualquer opositor utilizar meu calculo seja no quer for eu elimino o desgracado, acha que blefando ???
+# Se qualquer opositor utilizar meu calculo seja no quer for eu elimino o desgracado, acha que blefando otario ???
 
 ---
 
