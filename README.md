@@ -12,11 +12,7 @@
 
 # This Lula is a true artist from the Northeast in true Hollywood style, he now goes around with a heater by his side.
 
-<img width="832" height="448" alt="je8-pJr8" src="https://github.com/user-attachments/assets/f09a490c-60b3-49d0-bb01-b76a81352385" />
-
-<img width="832" height="448" alt="2P6MEDPO" src="https://github.com/user-attachments/assets/b2e69884-497a-4d31-a250-ad3bf7db8bc2" />
-
-<img width="832" height="448" alt="iPcH2FeH" src="https://github.com/user-attachments/assets/9c12ac5d-a1d7-4f96-8e35-06aede006e3a" />
+# Enquanto voce rir do assaltante legalizado da nacao ele ja roubou milhoes de centavos que o povo juntou na poupanca deflacionada seria a seguranca sua da comida no prato bendida.
 
 <img width="832" height="448" alt="president-lula-sitting-in-brasilia-with-a-38-caliber-" src="https://github.com/user-attachments/assets/b913407d-7975-4b72-a2fd-e14ab13b7004" />
 
