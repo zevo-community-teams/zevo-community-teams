@@ -1,4 +1,4 @@
-## Eles acharam que eu estou blefando, que nao vou pegar eles cagando... SEM RISOS SARCASTICO !!!
+## They thought I was bluffing, that I wouldn’t catch them in the act of taking a dump... NO SARCASTIC LAUGHTER !!!
 
 <img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
