@@ -10,6 +10,10 @@
 ---
 ---
 
+# EU AFIRMO EM NOME ADONAI TZEVAOT COMO O QUEBRA QUEBRA JA COMECOU. COMO EU PEGUE LULA ALEJO COM O TRABUCO MÃO, SINAL QUE O BRAZIL QUEBROU NA QUESTAO.
+
+---
+
 # The Lula nation’s legalized robber
 
 # This Lula is a true artist from the Northeast in true Hollywood style, he now goes around with a heater by his side.
