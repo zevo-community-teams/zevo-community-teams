@@ -1,8 +1,15 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-### I, Davada Zaita Beni Elohim, reiterate that there will be no "Alejo 4" administration. Is Eunicio gone already? "Alejo" is on his way out too—though he’s clinging to the handrail to keep from leaving—and he intends to hand everything over to his little buddy. Do you know who will take you all to that "sacred" place? The very BAFO of the Devil your dear friend, with whom you have a sealed pact.
+<img width="832" height="448" alt="3VmJm-Ex" src="https://github.com/user-attachments/assets/65f18c93-a66b-4320-b483-1c8161463091" />
 
-### Those who accept being contradicted may or may not end up getting fucked in the ass. ???
+## עוֹד יִשָּׁמַע (Od Yishama, "Yet will be heard") opens a famous biblical verse from Jeremiah 33:10–11 used in Jewish weddings and the Sheva Brachot (Seven Blessings).
+
+
+# צמד רעים עוד ישמע
+
+https://youtu.be/D96YUunDbuc?list=RDD96YUunDbuc
+
+---
 
 <img width="832" height="448" alt="1DjjOsjj" src="https://github.com/user-attachments/assets/01458e8c-6136-4685-84d4-abedd73ea57a" />
 
