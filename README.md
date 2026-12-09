@@ -1,25 +1,13 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-## What’s the point of having all this "stuff" covering your head, while leaving the entire back exposed just so a friend can slip in there and deliver a quick thrust?
+# צמד רעים עוד ישמע 
+<h3>https://youtu.be/D96YUunDbuc?list=RDD96YUunDbuc</h3>
+
+---
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
 
-## I am the good shepherd, and the good shepherd knows his sheep; the rest are wolves that must be kept away from the flock of my Father, Adonai Tzevaot.
-
-### The more they hate me, the better it is for my reputation among my brothers.
-
----
-
-## If the opponents use a TAV based on my calculation, they’re totally fucked.
-
-## עוֹד יִשָּׁמַע (Od Yishama, "Yet will be heard") opens a famous biblical verse from Jeremiah 33:10–11 used in Jewish weddings and the Sheva Brachot (Seven Blessings).
-
-# צמד רעים עוד ישמע 
-https://youtu.be/D96YUunDbuc?list=RDD96YUunDbuc
-
 <img width="832" height="448" alt="3VmJm-Ex" src="https://github.com/user-attachments/assets/65f18c93-a66b-4320-b483-1c8161463091" />
-
----
 
 <img width="832" height="448" alt="1DjjOsjj" src="https://github.com/user-attachments/assets/01458e8c-6136-4685-84d4-abedd73ea57a" />
 
