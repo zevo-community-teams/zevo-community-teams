@@ -1,6 +1,6 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-## What’s the point of having all this "stuff" covering your head, while leaving the entire back exposed—just so a friend can slip in there and deliver a quick thrust?
+## What’s the point of having all this "stuff" covering your head, while leaving the entire back exposed just so a friend can slip in there and deliver a quick thrust?
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
 
