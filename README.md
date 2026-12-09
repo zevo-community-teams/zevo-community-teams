@@ -1,5 +1,7 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
+<img width="832" height="448" alt="78h8Ttcf" src="https://github.com/user-attachments/assets/d6a7a90f-6173-4df3-b1c3-3ac11821fe5c" />
+
 <img width="640" height="640" alt="the-king-davada-zaita-beni-elohim-al" src="https://github.com/user-attachments/assets/44331ebb-d630-4b43-8768-de26697fa3aa" />
 
 <img width="832" height="448" alt="the-king-davada-zaita-beni-elohim-portrayed-as-a-28-y(5)" src="https://github.com/user-attachments/assets/48581124-09fd-4dea-bda1-f18d30f91b07" />
