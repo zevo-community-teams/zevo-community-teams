@@ -1,6 +1,6 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-## If opponents use a TAV based on my calculation, they can go fuck themselves.
+## If the opponents use a TAV based on my calculation, they’re totally fucked.
 
 <img width="832" height="448" alt="3VmJm-Ex" src="https://github.com/user-attachments/assets/65f18c93-a66b-4320-b483-1c8161463091" />
 
