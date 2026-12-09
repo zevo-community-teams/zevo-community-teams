@@ -9,6 +9,9 @@
 
 ## תודה רבה יובל דיין
 
+
+<img width="624" height="383" alt="imasges" src="https://github.com/user-attachments/assets/54a620a6-fee6-48dc-9fec-e0222410fc2c" />
+
 ---
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
