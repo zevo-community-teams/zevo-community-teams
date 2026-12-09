@@ -1,3 +1,5 @@
+<img width="832" height="448" alt="the-king-davada-zaita-beni-elohim-spanish-young-man-w" src="https://github.com/user-attachments/assets/e0e35dfb-4e93-43ca-a21e-b0389799f2ca" />
+
 <img width="832" height="448" alt="4Xtja8Om" src="https://github.com/user-attachments/assets/ee0188a5-cbad-4c07-96ce-8f583a502fa2" />
 
 <img width="832" height="448" alt="YyFj9Zub" src="https://github.com/user-attachments/assets/91aaa553-fbd6-4a8d-adba-c72196ae3d86" />
