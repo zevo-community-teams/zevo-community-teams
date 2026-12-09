@@ -1,6 +1,6 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-## Que Adianta tanta goyaba que cobre a cabeca e mostra a raba todinha, para o amigo da uma metidinha rapidinha.
+## What’s the point of all that "GUACA - GOYA" covering your head while leaving your entire backside exposed—just so a friend can slip it in for a quick thrust?
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
 
