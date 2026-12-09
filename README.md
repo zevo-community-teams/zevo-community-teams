@@ -1,6 +1,6 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-### I, Davada Zaita Beni Elohim, reiterate that there will be no "Alejo 4" administration. Has Eunicio already left? Alejo 4 will follow the same path clinging to the handrail to avoid having to go—and will leave everything behind for his little buddy.
+### I, Davada Zaita Beni Elohim, reiterate that there will be no "Alejo 4" administration. Hasn't Eunicio left yet? "Alejo 4" will follow the same path—clinging to the handrail to avoid having to leave and will hand everything over to his little buddy. Do you know where he’s going to take you, to that "sacred" place? Straight into the STENCH of the Devil your beloved friend, with whom you have a sealed pact.
 
 <img width="832" height="448" alt="1DjjOsjj" src="https://github.com/user-attachments/assets/01458e8c-6136-4685-84d4-abedd73ea57a" />
 
