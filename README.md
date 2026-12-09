@@ -2,6 +2,8 @@
 
 ## Dogs Supervisors Major Weider and Major Maciel
 
+<img width="832" height="448" alt="3iyn1pBh" src="https://github.com/user-attachments/assets/377d76a2-f8c3-4fc4-a354-20b40f905cf8" />
+
 <img width="832" height="448" alt="zb7hq5bi" src="https://github.com/user-attachments/assets/b69eb381-d567-44ee-8a9b-cb23dce277f6" />
 
 <img width="832" height="448" alt="3mlpYR2O" src="https://github.com/user-attachments/assets/591fb8fe-6afd-4f63-b64d-1801684937ac" />
