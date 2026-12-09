@@ -1,6 +1,6 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-# Two Supervisor Portuguese Dogs Named Major Aspirina Sousa and Bucho Djalma and Sarnento Maciel
+# Tree Supervisors Portugueses Dogs named Major Aspirina Sousa and Bucho Djalma and Sarnento Maciel
 
 <img width="832" height="448" alt="an-israeli-home-facility-in-jericho-supporting-featur" src="https://github.com/user-attachments/assets/4401b62b-cc16-453e-a48f-6bc0f040be31" />
 
