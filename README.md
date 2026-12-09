@@ -1,8 +1,8 @@
-<img width="464" height="660" alt="images" src="https://github.com/user-attachments/assets/f65001cd-b9dc-4f1f-b22f-cfff7a8160fb" />
+<img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
 
-# Chuck Norris Saves The Hostages | The Delta Force (4K) 
+<img width="832" height="448" alt="s_YJfOIk" src="https://github.com/user-attachments/assets/0a09ac8c-56ac-4ed1-afec-9bfb117dad31" />
 
-<h3>https://youtu.be/1rP402h6Euo</h3>
+<img width="832" height="448" alt="Ya2Gz3ZQ" src="https://github.com/user-attachments/assets/1df01bd2-fd48-4e64-8b12-e5d0aa7f74cd" />
 
 ---
 ---
@@ -23,12 +23,6 @@
 <img width="832" height="448" alt="4Xtja8Om" src="https://github.com/user-attachments/assets/ee0188a5-cbad-4c07-96ce-8f583a502fa2" />
 
 <img width="832" height="448" alt="YyFj9Zub" src="https://github.com/user-attachments/assets/91aaa553-fbd6-4a8d-adba-c72196ae3d86" />
-
-<img width="832" height="448" alt="9Jv_O5l7" src="https://github.com/user-attachments/assets/9a7ad3cb-3a61-4df9-b14f-22343c9ea79f" />
-
-<img width="832" height="448" alt="s_YJfOIk" src="https://github.com/user-attachments/assets/0a09ac8c-56ac-4ed1-afec-9bfb117dad31" />
-
-<img width="832" height="448" alt="Ya2Gz3ZQ" src="https://github.com/user-attachments/assets/1df01bd2-fd48-4e64-8b12-e5d0aa7f74cd" />
 
 ---
 ---
