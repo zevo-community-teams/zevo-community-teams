@@ -3,6 +3,8 @@
 # צמד רעים עוד ישמע 
 <h3>https://youtu.be/D96YUunDbuc?list=RDD96YUunDbuc</h3>
 
+# מיד מיד
+
 ---
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
