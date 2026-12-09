@@ -1,6 +1,6 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-## Dogs Supervisors Major Weider and Major Maciel
+## The Portuguese Dogs Supervisors Major Weider and Major Maciel
 
 <img width="832" height="448" alt="3iyn1pBh" src="https://github.com/user-attachments/assets/377d76a2-f8c3-4fc4-a354-20b40f905cf8" />
 
