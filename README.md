@@ -10,7 +10,7 @@
 ## תודה רבה יובל דיין
 
 
-<img width="624" height="383" alt="imasges" src="https://github.com/user-attachments/assets/54a620a6-fee6-48dc-9fec-e0222410fc2c" />
+<img width="686" height="386" alt="hq720" src="https://github.com/user-attachments/assets/b2cbdf24-0435-4f15-a66c-09cc0383dc5f" />
 
 ---
 
