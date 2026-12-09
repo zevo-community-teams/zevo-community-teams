@@ -2,14 +2,12 @@
 
 ## If the opponents use a TAV based on my calculation, they’re totally fucked.
 
-<img width="832" height="448" alt="3VmJm-Ex" src="https://github.com/user-attachments/assets/65f18c93-a66b-4320-b483-1c8161463091" />
-
 ## עוֹד יִשָּׁמַע (Od Yishama, "Yet will be heard") opens a famous biblical verse from Jeremiah 33:10–11 used in Jewish weddings and the Sheva Brachot (Seven Blessings).
 
-
 # צמד רעים עוד ישמע
-
 https://youtu.be/D96YUunDbuc?list=RDD96YUunDbuc
+
+<img width="832" height="448" alt="3VmJm-Ex" src="https://github.com/user-attachments/assets/65f18c93-a66b-4320-b483-1c8161463091" />
 
 ---
 
