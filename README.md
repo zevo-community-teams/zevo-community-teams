@@ -1,12 +1,6 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-### All Response about Adonai Tzevaot and Me Davada Zaita and Halaia, Written on Torah Book.
-
 ## "Ha Derech Tzadikim" is available only in the Sefer Torah;
-
-## Do you know what the end of the road is for the wicked? Becoming vulture food.
-
-## The Rabbis' books aren't even fit for wiping one's ass; they have all been cut out and struck from the Book of Life of Adonai Tzevaot.
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
 
