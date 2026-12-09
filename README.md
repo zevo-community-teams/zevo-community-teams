@@ -1,5 +1,7 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
+## Que Adianta tanta goyaba que cobre a cabeca e mostra a raba todinha, para o amigo da uma metidinha rapidinha.
+
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
 
 ## I am the good shepherd, and the good shepherd knows his sheep; the rest are wolves that must be kept away from the flock of my Father, Adonai Tzevaot.
