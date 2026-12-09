@@ -1,23 +1,5 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-# צמד רעים עוד ישמע 
-<h3>https://youtu.be/D96YUunDbuc?list=RDD96YUunDbuc</h3>
-
-# מיד מיד
-
----
-
-## תודה רבה יובל דיין
-
-
-<img width="686" height="386" alt="hq720" src="https://github.com/user-attachments/assets/b2cbdf24-0435-4f15-a66c-09cc0383dc5f" />
-
----
-
-#  יובל דיין Marry You 
-
-<h3>https://www.youtube.com/watch?v=TUjL8lAD5kY</h3>
-
 ---
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
