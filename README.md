@@ -1,5 +1,7 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
+## Eu sou o bom pastor, e o bom pastor conhece as suas ovelhas, o resto são o lobos que devem serem afasto do rebanho do meu pai Adonai Tzevaot.
+
 ### The more they hate me, the better it is for my reputation among my brothers.
 
 ---
