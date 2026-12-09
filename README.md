@@ -1,5 +1,7 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
+## If opponents use a TAV based on my calculation, they can go fuck themselves.
+
 <img width="832" height="448" alt="3VmJm-Ex" src="https://github.com/user-attachments/assets/65f18c93-a66b-4320-b483-1c8161463091" />
 
 ## עוֹד יִשָּׁמַע (Od Yishama, "Yet will be heard") opens a famous biblical verse from Jeremiah 33:10–11 used in Jewish weddings and the Sheva Brachot (Seven Blessings).
