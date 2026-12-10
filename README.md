@@ -1,39 +1,3 @@
-## Captain General Davada Zaita Beni Elohim 
-
-## I’m going to round up all these **PEYOTEIROS RABUNU BANAI URUBU SATANU** and send them running for their lives under a hail of bulletsin the name of Adonai Tzevaot. Write that down, you *talmudim*.
-
-## It’s a good thing they’re useless in the army and don’t know how to shoot; it’s going to be a real mess.
-
-## Dynamite cord for controlled building demolition
-
-<img width="545" height="366" alt="images" src="https://github.com/user-attachments/assets/a18924f4-eaed-459b-83a1-e66e289fd2a6" />
-
-<img width="596" height="335" alt="imsssages" src="https://github.com/user-attachments/assets/baf921d5-73fd-4ca3-b24f-8c4e009ef6af" />
-
-## Israeli territory captured in the Six-Day War
-
-## If they have not heeded the command of Allah Adonai to go to the Court of the Nations territory conquered by Israel during the Six-Day War then all their belongings, as well as the people themselves, should be cast into the sea, so that they may swim off to some other place.
-
-<img width="1326" height="653" alt="19" src="https://github.com/user-attachments/assets/0868c8fe-3f0a-45fe-b772-ef4487a8b07d" />
-
-<img width="330" height="569" alt="6DayWarEnglish" src="https://github.com/user-attachments/assets/1ee5d552-2d3e-4567-8bae-613400ee52ed" />
-
-<img width="832" height="448" alt="the-king-davada-zaita-beni-elohim-is-captain-general-" src="https://github.com/user-attachments/assets/14176998-d743-4f4d-87f2-d836c836a386" />
-
-<img width="832" height="448" alt="pr1tWmSl" src="https://github.com/user-attachments/assets/dca7ad61-b853-4601-a0a1-ad85ab5b1f85" />
-
-<img width="832" height="448" alt="z8LjLpfr" src="https://github.com/user-attachments/assets/61fb331a-7093-491f-911e-2c91799cfbf3" />
-
-<img width="832" height="448" alt="LqKbK7cQ" src="https://github.com/user-attachments/assets/d2da7885-0266-487d-bec8-dc13bb426900" />
-
-<img width="832" height="448" alt="mKsAqF54" src="https://github.com/user-attachments/assets/5f8c048b-258e-402f-a002-484472910074" />
-
-<img width="832" height="448" alt="3NBTFXs-" src="https://github.com/user-attachments/assets/c4e263e2-cea9-4060-8626-e7c1957614a0" />
-
----
----
----
-
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
