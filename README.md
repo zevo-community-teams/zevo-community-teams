@@ -1,3 +1,9 @@
+# Black Fraud, yoia o kit, Yoia o Kit, Yoia o Kit Lava KU, KOTA, e KAO nao pode utilizar agua nao e para contradição na funciona não, use PAPEL KU, HIGIENICO NAO E NAO.
+
+---
+---
+---
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
