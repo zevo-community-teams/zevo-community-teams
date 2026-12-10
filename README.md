@@ -1,5 +1,7 @@
 ## Captain General Davada Zaita Beni Elohim 
 
+<img width="832" height="448" alt="3NBTFXs-" src="https://github.com/user-attachments/assets/c4e263e2-cea9-4060-8626-e7c1957614a0" />
+
 <img width="832" height="448" alt="mKsAqF54" src="https://github.com/user-attachments/assets/5f8c048b-258e-402f-a002-484472910074" />
 
 ---
