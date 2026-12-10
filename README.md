@@ -2,7 +2,7 @@
 
 ## The fools had shashin Peiot **פאות** better know how to shoot, because bullets are going to fly. !!!
 
-<img width="640" height="480" alt="imssages" src="https://github.com/user-attachments/assets/21d0993c-5758-49b7-bf63-81f7905493c4" />
+<img width="596" height="335" alt="imsssages" src="https://github.com/user-attachments/assets/baf921d5-73fd-4ca3-b24f-8c4e009ef6af" />
 
 <img width="832" height="448" alt="the-king-davada-zaita-beni-elohim-is-captain-general-" src="https://github.com/user-attachments/assets/14176998-d743-4f4d-87f2-d836c836a386" />
 
