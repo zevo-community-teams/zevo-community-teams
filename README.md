@@ -2,6 +2,8 @@
 
 ## Dynamite cord for controlled building demolition
 
+<img width="545" height="366" alt="images" src="https://github.com/user-attachments/assets/a18924f4-eaed-459b-83a1-e66e289fd2a6" />
+
 <img width="596" height="335" alt="imsssages" src="https://github.com/user-attachments/assets/baf921d5-73fd-4ca3-b24f-8c4e009ef6af" />
 
 ## Israeli territory captured in the Six-Day War
