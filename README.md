@@ -1,5 +1,7 @@
 ## Captain General Davada Zaita Beni Elohim 
 
+## Dynamite cord for controlled building demolition
+
 <img width="596" height="335" alt="imsssages" src="https://github.com/user-attachments/assets/baf921d5-73fd-4ca3-b24f-8c4e009ef6af" />
 
 ## Israeli territory captured in the Six-Day War
