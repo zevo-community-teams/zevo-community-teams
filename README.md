@@ -2,7 +2,7 @@
 
 ## "Ha Derech Tzadikim" is available only in the Sefer Torah.
 
-## Eles realmente não sabem quem sou eu. !!!
+## Eles realmente não sabem quem sou eu. !!! - Zoia os malachim ba kodasim !!! 
 
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(7)" src="https://github.com/user-attachments/assets/a237f151-c483-4686-ad7e-34c23a9363cc" />
 
