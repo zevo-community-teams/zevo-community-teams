@@ -4,6 +4,10 @@
 
 ## Israeli territory captured in the Six-Day War
 
+---
+
+## If they have not heeded the command of Allah Adonai to go to the Court of the Nations—territory conquered by Israel during the Six-Day War then they, along with all their belongings, should be cast into the sea.
+
 <img width="1326" height="653" alt="19" src="https://github.com/user-attachments/assets/0868c8fe-3f0a-45fe-b772-ef4487a8b07d" />
 
 <img width="330" height="569" alt="6DayWarEnglish" src="https://github.com/user-attachments/assets/1ee5d552-2d3e-4567-8bae-613400ee52ed" />
