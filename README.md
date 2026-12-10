@@ -2,6 +2,10 @@
 
 # A correcao da Poupex ta 0.60 no aniversario e juros do mes anda os oi da cara ...
 
+# O rendimento da Poupança POUPEX segue a regra oficial do Banco Central do Brasil, ficando em torno de 0,50% ao mês mais a Taxa Referencial (TR) — o que frequentemente resulta em valores próximos a 0,60% a 0,64% ao mês quando a taxa Selic está acima de 8,5% ao ano
+
+## https://www.poupex.com.br/poupancas/poupanca-poupex/
+
 <img width="554" height="554" alt="images" src="https://github.com/user-attachments/assets/40bd7af9-b2fb-4b65-80c9-5be63eaa51b8" />
 
 ---
