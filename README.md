@@ -4,6 +4,8 @@
 
 ## Eles realmente não sabem quem sou eu. !!!
 
+<img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(1)" src="https://github.com/user-attachments/assets/71b804f8-e413-4c7e-9842-a231718230e6" />
+
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of" src="https://github.com/user-attachments/assets/ef8b9268-154c-41d1-a8db-5a45d304f041" />
 
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
