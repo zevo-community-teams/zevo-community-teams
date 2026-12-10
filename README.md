@@ -1,7 +1,5 @@
 ## Captain General Davada Zaita Beni Elohim 
 
-## The fools had shashin Peiot **פאות** better know how to shoot, because bullets are going to fly. !!!
-
 <img width="596" height="335" alt="imsssages" src="https://github.com/user-attachments/assets/baf921d5-73fd-4ca3-b24f-8c4e009ef6af" />
 
 <img width="1326" height="653" alt="19" src="https://github.com/user-attachments/assets/0868c8fe-3f0a-45fe-b772-ef4487a8b07d" />
