@@ -1,3 +1,5 @@
+## EU DUVIDO com D de Davada que Haja um governo LULA 4. Vamos ver se vai existir esse governo no Brazil...
+
 ## Captain General Davada Zaita Beni Elohim, Eu me divirto e Eles é que dancam com KU na MAO
 
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(14)" src="https://github.com/user-attachments/assets/8928a5c3-f4f7-440a-bd5a-b27f13e3e613" />
