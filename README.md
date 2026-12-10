@@ -1,8 +1,8 @@
 ### Captain General Davada Zaita Beni Elohim is a major commander Dava Defense Forces
 
-## "Ha Derech Tzadikim" is available only in the Sefer Torah.
+## They really don’t know who we are !!!
 
-## They really don’t know who we are!!!
+## "Ha Derech Tzadikim" is available only in the Sefer Torah.
 
 ## On background malachim Ba Kodasin Dance On the Night in Yerusalaim.
 
