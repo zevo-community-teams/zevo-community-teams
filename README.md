@@ -2,7 +2,7 @@
 
 ## "Ha Derech Tzadikim" is available only in the Sefer Torah.
 
-## Elevarrr
+## The Princess Bati Saul and Princess Bati Eliaquim 
 
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(13)" src="https://github.com/user-attachments/assets/cf2f48f9-8b2e-44fe-8400-dd5305d0553c" />
 
