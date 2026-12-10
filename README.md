@@ -1,5 +1,7 @@
 ## Captain General Davada Zaita Beni Elohim 
 
+## I’m going to round up all these peyote-users and send them running for their lives under a hail of bulletsin the name of Adonai Tzevaot. Write that down, you *talmudim*.
+
 ## Dynamite cord for controlled building demolition
 
 <img width="545" height="366" alt="images" src="https://github.com/user-attachments/assets/a18924f4-eaed-459b-83a1-e66e289fd2a6" />
