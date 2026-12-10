@@ -4,6 +4,8 @@
 
 ## Elevarrr
 
+<img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(11)" src="https://github.com/user-attachments/assets/8c1d1157-4e8f-4d6c-9ccb-0052161ac707" />
+
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(10)" src="https://github.com/user-attachments/assets/57acadf0-815f-44fb-88b5-9d7cc8580b60" />
 
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(9)" src="https://github.com/user-attachments/assets/9be98978-7f6b-4f9c-bec6-61c51db167ce" />
