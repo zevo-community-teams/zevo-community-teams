@@ -2,6 +2,8 @@
 
 ## "Ha Derech Tzadikim" is available only in the Sefer Torah.
 
+<img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(10)" src="https://github.com/user-attachments/assets/57acadf0-815f-44fb-88b5-9d7cc8580b60" />
+
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(9)" src="https://github.com/user-attachments/assets/9be98978-7f6b-4f9c-bec6-61c51db167ce" />
 
 <img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(7)" src="https://github.com/user-attachments/assets/a237f151-c483-4686-ad7e-34c23a9363cc" />
