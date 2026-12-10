@@ -1,6 +1,8 @@
 ## Captain General Davada Zaita Beni Elohim 
 
-## I’m going to round up all these peyote-users and send them running for their lives under a hail of bulletsin the name of Adonai Tzevaot. Write that down, you *talmudim*.
+## I’m going to round up all these **PEYOTEIROS** and send them running for their lives under a hail of bulletsin the name of Adonai Tzevaot. Write that down, you *talmudim*.
+
+## It’s a good thing they’re useless in the army and don’t know how to shoot; it’s going to be a real mess.
 
 ## Dynamite cord for controlled building demolition
 
