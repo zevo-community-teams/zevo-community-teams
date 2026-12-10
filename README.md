@@ -1,4 +1,6 @@
-## CADE O CARRO ELETRICO DE 50 MIL RIAL ???
+## CADE O CARRO ELETRICO CHINES DE 50 MIL RIAL ???
+
+<img width="552" height="554" alt="issmages" src="https://github.com/user-attachments/assets/769623db-987c-4853-a3c5-d5fdccafeff7" />
 
 # Black Fraud, Yoia o kit, Yoia o Kit, Yoia o Kit Lava KU, KOTA, e KAO nao pode utilizar agua nao e para contradição na funciona não, use PAPEL KU, HIGIENICO NAO E NAO. 
 
