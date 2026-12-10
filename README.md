@@ -2,6 +2,10 @@
 
 ## "Ha Derech Tzadikim" is available only in the Sefer Torah.
 
+## Eles realmente não sabem quem sou eu. !!!
+
+<img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of" src="https://github.com/user-attachments/assets/ef8b9268-154c-41d1-a8db-5a45d304f041" />
+
 <img width="832" height="448" alt="the-captain-general-davada-zaita-beni-elohim-is-a-maj" src="https://github.com/user-attachments/assets/281a023c-69e4-4f99-b7ca-d47328863fd2" />
 
 <img width="832" height="448" alt="3VmJm-Ex" src="https://github.com/user-attachments/assets/65f18c93-a66b-4320-b483-1c8161463091" />
