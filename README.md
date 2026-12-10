@@ -21,8 +21,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
----
-
 # El Torito Bootable CD-ROM Format Specification
 
 <img width="1366" height="735" alt="csrtosv1" src="https://github.com/user-attachments/assets/4577677c-3b35-42db-88de-e70569594734" />
