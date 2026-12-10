@@ -1,8 +1,8 @@
+## Eu me divirto e eles é dancam com KU na MAO
+
 ## EU DUVIDO com D de Davada que Haja um governo LULA 4. Vamos ver se vai existir esse governo no Brazil... 
 
 ## Não Sabe quem eu sou e poder que tenho como DAVADA ZAITA BENI ELOHIM, nao sabe o poder de fogo militar que tenho em minha mão, acha que estou a blefando, tu vai ver lula quanto custa uma saudade dos teus roubos feitos com apoio do teu BAFO MI...
-
-## Eu me divirto e eles é dancam com KU na MAO
 
 ## Primeiro, Lula Bolso Mi, Nao de Sistema de Defesa Area para guarda sua propria cabeca e dos seus coyotes, quando tu menos esperar BRAZILIA VAI SE TRANSFORMAR EM CHAMAS, DUVIDA, QUEM DUVIDA PERDE A VIDA... E SO UM RECADO ANTECIPADO DO KING DAVADA ZAITA BENI ELOHIM...
 
