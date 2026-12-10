@@ -1,32 +1,6 @@
 ## Captain General Davada Zaita Beni Elohim 
 
-<img width="832" height="448" alt="the-davada-zaita-beni-elohim-is-portrayed-as-a-man-of(14)" src="https://github.com/user-attachments/assets/8928a5c3-f4f7-440a-bd5a-b27f13e3e613" />
-
-## Eu me divirto e eles é dancam com KU na MAO
-
-## EU DUVIDO com D de Davada que Haja um governo LULA 4. Vamos ver se vai existir esse governo no Brazil... 
-
-## Não Sabe quem eu sou e poder que tenho como DAVADA ZAITA BENI ELOHIM, nao sabe o poder de fogo militar que tenho em minha mão, acha que estou a blefando, tu vai ver lula quanto custa uma saudade dos teus roubos feitos com apoio do teu BAFO MI...
-
-## Primeiro, Lula Bolso Mi, nao tem um sistema de defesa area para guarda sua propria cabeca e dos seus coyotes, quando tu menos esperar BRAZILIA VAI SE TRANSFORMAR NO INFERNO, DUVIDA, QUEM DUVIDA PERDE A VIDA... E SO UM RECADO ANTECIPADO DO KING DAVADA ZAITA BENI ELOHIM...
-
-## CADE O CARRO ELETRICO CHINES DE 50 MIL NO BRAZIL ???
-
-<img width="552" height="554" alt="issmages" src="https://github.com/user-attachments/assets/769623db-987c-4853-a3c5-d5fdccafeff7" />
-
-# Black Fraud, Yoia o kit, Yoia o Kit, Yoia o Kit Lava KU, KOTA, e KAO nao pode utilizar agua nao e para contradição na funciona não, use PAPEL KU, HIGIENICO NAO E NAO. 
-
-<img width="554" height="554" alt="images" src="https://github.com/user-attachments/assets/40bd7af9-b2fb-4b65-80c9-5be63eaa51b8" />
-
-# A correcao da Poupex ta 0.60 no aniversario e juros do mes anda os oi da cara ...
-
-## Crédito Simples está com juros menores A partir de agora, servidores públicos federais e demais conveniados podem ter acesso ao empréstimo com juros de 0,99% a 1,49% ao mês, a depender do prazo de pagamento. 
-
-## https://www.poupex.com.br/noticia/poupex-reduz-taxa-de-juros-do-credito-simples/
-
-# O rendimento da Poupança POUPEX segue a regra oficial do Banco Central do Brasil, ficando em torno de 0,50% ao mês mais a Taxa Referencial (TR) — o que frequentemente resulta em valores próximos a 0,60% a 0,64% ao mês quando a taxa Selic está acima de 8,5% ao ano
-
-## https://www.poupex.com.br/poupancas/poupanca-poupex/
+<img width="832" height="448" alt="MfcMWygq" src="https://github.com/user-attachments/assets/39c02d8e-43fb-4de9-b46c-ab4411dc801f" />
 
 ---
 ---
