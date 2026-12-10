@@ -1,4 +1,6 @@
-# Black Fraud, Yoia o kit, Yoia o Kit, Yoia o Kit Lava KU, KOTA, e KAO nao pode utilizar agua nao e para contradição na funciona não, use PAPEL KU, HIGIENICO NAO E NAO.
+# Black Fraud, Yoia o kit, Yoia o Kit, Yoia o Kit Lava KU, KOTA, e KAO nao pode utilizar agua nao e para contradição na funciona não, use PAPEL KU, HIGIENICO NAO E NAO. 
+
+# A correcao da Poupex ta 0.60 no aniversario e juros do mes anda os oi da cara ...
 
 <img width="554" height="554" alt="images" src="https://github.com/user-attachments/assets/40bd7af9-b2fb-4b65-80c9-5be63eaa51b8" />
 
