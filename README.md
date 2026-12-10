@@ -1,5 +1,9 @@
 # Black Fraud, Yoia o kit, Yoia o Kit, Yoia o Kit Lava KU, KOTA, e KAO nao pode utilizar agua nao e para contradição na funciona não, use PAPEL KU, HIGIENICO NAO E NAO. 
 
+## Crédito Simples está com juros menores A partir de agora, servidores públicos federais e demais conveniados podem ter acesso ao empréstimo com juros de 0,99% a 1,49% ao mês, a depender do prazo de pagamento. 
+
+## https://www.poupex.com.br/noticia/poupex-reduz-taxa-de-juros-do-credito-simples/
+
 # A correcao da Poupex ta 0.60 no aniversario e juros do mes anda os oi da cara ...
 
 # O rendimento da Poupança POUPEX segue a regra oficial do Banco Central do Brasil, ficando em torno de 0,50% ao mês mais a Taxa Referencial (TR) — o que frequentemente resulta em valores próximos a 0,60% a 0,64% ao mês quando a taxa Selic está acima de 8,5% ao ano
