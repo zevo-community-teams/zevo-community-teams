@@ -6,6 +6,8 @@
 
 <img width="1326" height="653" alt="19" src="https://github.com/user-attachments/assets/0868c8fe-3f0a-45fe-b772-ef4487a8b07d" />
 
+<img width="330" height="569" alt="6DayWarEnglish" src="https://github.com/user-attachments/assets/1ee5d552-2d3e-4567-8bae-613400ee52ed" />
+
 <img width="832" height="448" alt="the-king-davada-zaita-beni-elohim-is-captain-general-" src="https://github.com/user-attachments/assets/14176998-d743-4f4d-87f2-d836c836a386" />
 
 <img width="832" height="448" alt="pr1tWmSl" src="https://github.com/user-attachments/assets/dca7ad61-b853-4601-a0a1-ad85ab5b1f85" />
