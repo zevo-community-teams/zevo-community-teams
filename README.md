@@ -1,6 +1,6 @@
 ## Captain General Davada Zaita Beni Elohim 
 
-## The fools had shashin better know how to shoot, because bullets are going to fly. !!!
+## The fools had shashin **OS PEOTINS** better know how to shoot, because bullets are going to fly. !!!
 
 <img width="640" height="480" alt="imssages" src="https://github.com/user-attachments/assets/21d0993c-5758-49b7-bf63-81f7905493c4" />
 
