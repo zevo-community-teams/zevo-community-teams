@@ -1,4 +1,4 @@
-## CADE O CARRO ELETRICO CHINES DE 50 MIL RIAL ???
+## CADE O CARRO ELETRICO CHINES DE 50 MIL NO BRAZIL ???
 
 <img width="552" height="554" alt="issmages" src="https://github.com/user-attachments/assets/769623db-987c-4853-a3c5-d5fdccafeff7" />
 
