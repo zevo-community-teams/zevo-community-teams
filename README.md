@@ -18,6 +18,10 @@ Here are some ideas to get you started:
 ---
 ---
 
+## Evolution Mountain HPEA™ 
+
+<img width="832" height="448" alt="pcUn86iA" src="https://github.com/user-attachments/assets/746e93c5-85ac-41e8-8f9e-cc1f1d63f06c" />
+
 ## Evolution Spiking HPEA™ 
 
 <img width="832" height="448" alt="wwo7TkeN" src="https://github.com/user-attachments/assets/93ee363e-71ee-463e-a8fa-2c965fed6b3f" />
