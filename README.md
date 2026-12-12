@@ -1,4 +1,4 @@
-## Zevo Hurricane High-Performance Electrified Automobile (ZH²PEA) 
+## Zevo Hurricane Highest Performance Electrified Automobile (ZH²PEA) 
 
 <img width="832" height="448" alt="RqVl2rQr" src="https://github.com/user-attachments/assets/f852426d-8f0f-420d-b97c-ab593c531a2d" />
 
