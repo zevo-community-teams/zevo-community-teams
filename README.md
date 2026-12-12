@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
 ## Evolution Korsa HPEA™ 
 
-<img width="832" height="448" alt="DlMPOmJR" src="https://github.com/user-attachments/assets/c8991887-f090-46a4-899a-2e487017e5bd" />
+<img width="832" height="448" alt="create-an-8k-photorealistic-3d-render-with-bgra-outpu" src="https://github.com/user-attachments/assets/f331dc44-ffd0-443e-86d1-b19b7d88513f" />
 
 ## Evolution Mountain HPEA™ 
 
