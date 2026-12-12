@@ -1,4 +1,4 @@
-## Evolution Highest Performance Electrified Automobile (HPEA) 
+## Evolution Highest Performance Electrified Automobile (HPEA)™ 
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,11 +17,11 @@ Here are some ideas to get you started:
 
 ---
 
-## Evolution Sonic Puma HPEA 
+## Evolution Sonic Puma HPEA™ 
 
 <img width="832" height="448" alt="ViDgD2Uy" src="https://github.com/user-attachments/assets/ac0cb57c-41b9-4c30-9e95-1cf643f1ed28" />
 
-## Evolution Hurricane HPEA 
+## Evolution Hurricane HPEA™ 
 
 <img width="832" height="448" alt="RqVl2rQr" src="https://github.com/user-attachments/assets/f852426d-8f0f-420d-b97c-ab593c531a2d" />
 
