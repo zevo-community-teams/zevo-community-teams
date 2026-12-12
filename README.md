@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ---
 
-## Evolution Sonic Puma HPEA™ 
+## Evolution Puma HPEA™ 
 
 <img width="832" height="448" alt="ViDgD2Uy" src="https://github.com/user-attachments/assets/ac0cb57c-41b9-4c30-9e95-1cf643f1ed28" />
 
