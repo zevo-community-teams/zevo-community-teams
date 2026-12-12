@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 ## Evolution Spiking HPEA™ 
 
-<img width="832" height="448" alt="5t038AlD" src="https://github.com/user-attachments/assets/01a06c06-ae8c-4280-827d-dc284d0987e2" />
+<img width="832" height="448" alt="tx-Tbzo7" src="https://github.com/user-attachments/assets/d1e478d3-1af0-4419-b3c9-889b07da2055" />
 
 ## Evolution Puma HPEA™ 
 
