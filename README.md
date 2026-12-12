@@ -18,6 +18,10 @@ Here are some ideas to get you started:
 ---
 ---
 
+## Evolution Pampa HPEA™ 
+
+<img width="832" height="448" alt="rZ9J2koA" src="https://github.com/user-attachments/assets/aeac63ec-a774-4762-9a37-f0e7def111a9" />
+
 ## Evolution Korsa HPEA™ 
 
 <img width="832" height="448" alt="create-an-8k-photorealistic-3d-render-with-bgra-outpu" src="https://github.com/user-attachments/assets/f331dc44-ffd0-443e-86d1-b19b7d88513f" />
