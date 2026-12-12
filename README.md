@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 ## Evolution Sonic Puma HPEA 
 
+<img width="832" height="448" alt="BBHLPkFF" src="https://github.com/user-attachments/assets/72a0e2f9-df12-4223-a229-eebfabb6b309" />
+
 <img width="832" height="448" alt="pLbmn-s1" src="https://github.com/user-attachments/assets/08f05782-0719-4bc0-9dcb-50754f59d5c8" />
 
 ## Evolution Hurricane HPEA 
