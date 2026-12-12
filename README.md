@@ -1,3 +1,7 @@
+## Zevo Puma Hurricane High-Performance Electrified Automobile (HPEA) 
+
+<img width="832" height="448" alt="RqVl2rQr" src="https://github.com/user-attachments/assets/f852426d-8f0f-420d-b97c-ab593c531a2d" />
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
