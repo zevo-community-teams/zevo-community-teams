@@ -1,6 +1,4 @@
-## Zevo Hurricane Highest Performance Electrified Automobile (ZH²PEA) 
-
-<img width="832" height="448" alt="RqVl2rQr" src="https://github.com/user-attachments/assets/f852426d-8f0f-420d-b97c-ab593c531a2d" />
+## Evolution Highest Performance Electrified Automobile (HPEA) 
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -16,4 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+---
+
+## Evolution Sonic Puma HPEA 
+
+<img width="832" height="448" alt="pLbmn-s1" src="https://github.com/user-attachments/assets/08f05782-0719-4bc0-9dcb-50754f59d5c8" />
+
+## Evolution Hurricane HPEA 
+
+<img width="832" height="448" alt="RqVl2rQr" src="https://github.com/user-attachments/assets/f852426d-8f0f-420d-b97c-ab593c531a2d" />
 
