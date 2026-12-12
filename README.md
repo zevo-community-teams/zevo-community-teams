@@ -1375,34 +1375,10 @@ TOTAL_VDS_DRIVERS=12
 [VDS-DRIVER] virtio-net — Network (WiFi/Ethernet)
 
 # ============================================================
-# END OF COMPLETE HARDWARE ZEVOFEST
+# END OF COMPLETE HARDWARE MANIFEST
 # ============================================================
 
 ```
----
-
-### The Gnu Sources Blue Student Heart Chain Projects
-
----
-
-<h3>https://github.com/zevo-community-teams/bootchain<h3>
-
----
-
-### The Gnu Sources Blue Cobra Xan Student Heart Chain Projects
-
----
-
-<h3> https://github.com/zevo-community-teams/bootchaincobraxan <h3>
-
----
-
-### The Gnu Sources Blue Spiking Student Heart Chain Projects
-
----
-
-<h3> https://github.com/zevo-community-teams/bookchaimspiking <h3>
-
 ---
 
 ### A Spatial Cognitive Framework Architecture (SCFA) for the Construction of Spatial Cognitive Processing Unit Architecture (SCPUA): Foundations for Interactive 5A Projections of OLAP Hypercubes via Cascaded Wave Fusion of Von Neumann and Spiking Neuron Principles
