@@ -1,5 +1,7 @@
 ## The Evolution Spiking Pet HPEA™ 
 
+<img width="832" height="448" alt="fkMdWkum" src="https://github.com/user-attachments/assets/17fe9f7b-eed9-4cfb-9c07-72b3a5592ffd" />
+
 <img width="832" height="448" alt="tK103TFc" src="https://github.com/user-attachments/assets/1f8d2712-2cd3-43dd-bf4b-73260b841ac3" />
 
 ## The Original Car is Evolution Hyper Car Within Two Engines
