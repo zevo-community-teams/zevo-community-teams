@@ -1,4 +1,4 @@
-## Sega Neptune
+## Sega Neptune 16 Bits
 
 ## My First Electronic Game Console Sega Neptune Building on Russian by Me Davada Zaita Beni Elohim
 
