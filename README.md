@@ -1,5 +1,7 @@
 ## You’ve washed your aircraft’s turbine, are you just going to wait for it to catch fire from all the accumulated grime ???
 
+<img width="832" height="448" alt="MzgfxOSH" src="https://github.com/user-attachments/assets/3070a55c-637e-409a-bdf3-ae1eb03d9e7e" />
+
 <img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/c9915140-9d99-4177-b908-ddfc32b5c0f9" />
 
 <img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/75f0d4d7-a33f-4cfa-9aa2-356a374f2c97" />
