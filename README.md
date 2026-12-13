@@ -1,12 +1,6 @@
-## You’ve washed your aircraft’s turbine, are you just going to wait for it to catch fire from all the accumulated grime ???
+## After a workout, it’s always a good idea to wash your KOKOTA.
 
-<img width="832" height="448" alt="MzgfxOSH" src="https://github.com/user-attachments/assets/3070a55c-637e-409a-bdf3-ae1eb03d9e7e" />
-
-<img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/c9915140-9d99-4177-b908-ddfc32b5c0f9" />
-
-<img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/75f0d4d7-a33f-4cfa-9aa2-356a374f2c97" />
-
-<img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/2c57b550-9a4c-4edd-ada7-b0a5e2797c7e" />
+<img width="832" height="448" alt="uw9k3bdg" src="https://github.com/user-attachments/assets/1104296c-d1a0-4deb-9f19-c059bf017447" />
 
 ---
 
