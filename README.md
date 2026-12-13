@@ -1,4 +1,4 @@
-## The Evolution Spiking Pet HPEA™  - Disengaged Engine
+## The Evolution Spiking Pet HPEA™  - Engaged Engine
 
 <img width="832" height="448" alt="IjsNCw4G" src="https://github.com/user-attachments/assets/3d13370b-881f-4693-9919-b3f5a833b482" />
 
