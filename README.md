@@ -1,5 +1,7 @@
 ## After a workout, it’s always a good idea to wash your KOKOTA.
 
+<img width="832" height="448" alt="rMri7P3h" src="https://github.com/user-attachments/assets/079ecc84-b2b2-4574-aa1f-dfdc8fe86adb" />
+
 <img width="832" height="448" alt="lFB887ZE" src="https://github.com/user-attachments/assets/12c25ea6-e35e-4c8f-ac03-33389d816ea7" />
 
 <img width="832" height="448" alt="uw9k3bdg" src="https://github.com/user-attachments/assets/1104296c-d1a0-4deb-9f19-c059bf017447" />
