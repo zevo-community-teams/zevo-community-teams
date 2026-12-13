@@ -1,3 +1,7 @@
+## The Evolution Spiking 5D Cognitive HPEA™  
+
+<img width="832" height="448" alt="TPAxddxN" src="https://github.com/user-attachments/assets/91424323-4dc1-442c-ad5a-decb9cfb6e85" />
+
 ## The Evolution Spiking HPEA™ - 5D Fully Polymer Chassis 
 
 <img width="832" height="448" alt="RvLBzCLA" src="https://github.com/user-attachments/assets/2672f775-fbf0-4916-9079-c74c5d5cc37c" />
