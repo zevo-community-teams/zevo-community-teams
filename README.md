@@ -18,6 +18,10 @@ Here are some ideas to get you started:
 ---
 ---
 
+## Evolution Tetra HPEA™ 
+
+<img width="832" height="448" alt="hEWCzyKj" src="https://github.com/user-attachments/assets/503dce67-dcd5-48fc-97b1-27f72586ff75" />
+
 ## Evolution Siberian HPEA™ 
 
 <img width="832" height="448" alt="pik2G96y" src="https://github.com/user-attachments/assets/885a4bd3-4eca-4e1d-8e78-529ceb94c01c" />
