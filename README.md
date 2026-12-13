@@ -1,3 +1,5 @@
+## Sega Neptune
+
 ## My First Electronic Game Console Sega Neptune Building on Russian by Me Davada Zaita Beni Elohim
 
 <img width="832" height="448" alt="MyZjbEuY" src="https://github.com/user-attachments/assets/59ee7739-8809-41d8-bfb2-4b250778ad15" />
