@@ -22,6 +22,10 @@ Here are some ideas to get you started:
 
 <img width="832" height="448" alt="5ZJUPRwQ" src="https://github.com/user-attachments/assets/cb254682-f6ea-4a16-a280-407863ea5009" />
 
+## Evolution Hurricane HPEA™ 
+
+<img width="832" height="448" alt="RqVl2rQr" src="https://github.com/user-attachments/assets/f852426d-8f0f-420d-b97c-ab593c531a2d" />
+
 ## Evolution Horse HPEA™ 
 
 <img width="832" height="448" alt="GUBKcZlD" src="https://github.com/user-attachments/assets/b689bc83-3ebd-4c74-a722-27e147f01f06" />
@@ -53,8 +57,3 @@ Here are some ideas to get you started:
 ## Evolution Puma HPEA™ 
 
 <img width="832" height="448" alt="ViDgD2Uy" src="https://github.com/user-attachments/assets/ac0cb57c-41b9-4c30-9e95-1cf643f1ed28" />
-
-## Evolution Hurricane HPEA™ 
-
-<img width="832" height="448" alt="RqVl2rQr" src="https://github.com/user-attachments/assets/f852426d-8f0f-420d-b97c-ab593c531a2d" />
-
