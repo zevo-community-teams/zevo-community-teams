@@ -1,4 +1,6 @@
-## You’ve washed your aircraft’s turbine—are you just going to wait for it to catch fire from all the accumulated grime ???
+## You’ve washed your aircraft’s turbine, are you just going to wait for it to catch fire from all the accumulated grime ???
+
+<img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/75f0d4d7-a33f-4cfa-9aa2-356a374f2c97" />
 
 <img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/2c57b550-9a4c-4edd-ada7-b0a5e2797c7e" />
 
