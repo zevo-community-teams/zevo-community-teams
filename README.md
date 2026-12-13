@@ -18,6 +18,10 @@ Here are some ideas to get you started:
 ---
 ---
 
+## Evolution Horse HPEA™ 
+
+<img width="832" height="448" alt="GUBKcZlD" src="https://github.com/user-attachments/assets/b689bc83-3ebd-4c74-a722-27e147f01f06" />
+
 ## Evolution Bus HPEA™ 
 
 <img width="832" height="448" alt="a2yurMPW" src="https://github.com/user-attachments/assets/d4cf77eb-93de-495b-8709-b9a43d387d0e" />
