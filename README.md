@@ -1,4 +1,6 @@
-## After a workout, it’s always a good idea to wash your KOKOTA.
+## Re-manufactured the Toy Racing  
+
+<img width="832" height="448" alt="hg-BgmPJ" src="https://github.com/user-attachments/assets/bac4bc04-876a-40c1-9838-3c63bd29c838" />
 
 <img width="832" height="448" alt="rMri7P3h" src="https://github.com/user-attachments/assets/079ecc84-b2b2-4574-aa1f-dfdc8fe86adb" />
 
