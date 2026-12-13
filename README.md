@@ -1,4 +1,4 @@
-## Sega Neptune 5D in 64 Bits in D Programming Language
+## Sega Neptune 5D in 64 Bits Blue Ray in D Programming Language
 
 <img width="832" height="448" alt="ZVlb980o" src="https://github.com/user-attachments/assets/72397446-6c24-4813-b396-fd085ccc9367" />
 
