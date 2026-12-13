@@ -1,4 +1,8 @@
-## The Evolution Spiking Pet HPEA - Power Bank Anti-Tamper™ 
+## The Evolution Spiking Pet HPEA™  - Disengaged Engine
+
+<img width="832" height="448" alt="IjsNCw4G" src="https://github.com/user-attachments/assets/3d13370b-881f-4693-9919-b3f5a833b482" />
+
+## The Evolution Spiking Pet HPEA™ - Power Bank Anti-Tamper 
 
 <img width="832" height="448" alt="OY2MPVAX" src="https://github.com/user-attachments/assets/392a064e-d750-492f-9563-bbd1c559bb16" />
 
