@@ -1,3 +1,7 @@
+## My First Electronics Games Console Building on Russian by Me Davada Zaita Beni Elohim
+
+<img width="832" height="448" alt="MyZjbEuY" src="https://github.com/user-attachments/assets/59ee7739-8809-41d8-bfb2-4b250778ad15" />
+
 ## My Firsts Electronics Games Development on Russian by Me Davada Zaita Beni Elohim
 
 <img width="832" height="448" alt="sega" src="https://github.com/user-attachments/assets/ef2535b7-dfdf-4d56-b265-c5d538382cda" />
