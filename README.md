@@ -2,9 +2,7 @@
 
 <img width="832" height="448" alt="nK0cze3x" src="https://github.com/user-attachments/assets/faee89e9-0c4d-420e-a7cf-fa14bbd48e65" />
 
-## Sega Neptune 5D in 16 Bits in D de Davada equivalent ANSI C89/90 Freestanding as Boy of 14 Years Younger
-
-## Sega Neptune 5D in 32 Bits in D Programming Language
+## Sega Neptune 5D in 16 Bits in D Programming Language
 
 <img width="832" height="448" alt="MyZjbEuY" src="https://github.com/user-attachments/assets/59ee7739-8809-41d8-bfb2-4b250778ad15" />
 
