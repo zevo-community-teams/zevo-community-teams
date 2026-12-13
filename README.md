@@ -1,3 +1,7 @@
+## The Evolution Spiking Pet HPEA - Power Bank Anti-Tamper™ 
+
+<img width="832" height="448" alt="OY2MPVAX" src="https://github.com/user-attachments/assets/392a064e-d750-492f-9563-bbd1c559bb16" />
+
 ## The Evolution Spiking Pet HPEA™ 
 
 <img width="832" height="448" alt="fkMdWkum" src="https://github.com/user-attachments/assets/17fe9f7b-eed9-4cfb-9c07-72b3a5592ffd" />
@@ -10,7 +14,7 @@
 
 <img width="832" height="448" alt="ura" src="https://github.com/user-attachments/assets/b0baf96d-0255-454a-86ca-c86eab8ae49f" />
 
-## Re-manufactured the Toy Racing  is Evolution Super Car Within One Engine
+## Re-manufactured the Toy Racing is Evolution Super Car Within One Engine
 
 <img width="832" height="448" alt="hg-BgmPJ" src="https://github.com/user-attachments/assets/bac4bc04-876a-40c1-9838-3c63bd29c838" />
 
