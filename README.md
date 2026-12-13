@@ -1,4 +1,4 @@
-## Sega Neptune 16 Bits
+## Sega Neptune 16 Bits em D de Davada equivalent ANSI C89/90 Freestanding
 
 ## My First Electronic Game Console Sega Neptune Building on Russian by Me Davada Zaita Beni Elohim
 
