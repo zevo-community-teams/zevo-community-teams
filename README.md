@@ -1,4 +1,6 @@
-## Evolution Highest Performance Electrified Automobile (HPEA)™ 
+## First Electronics Games Development By Me 
+
+<img width="832" height="448" alt="sega" src="https://github.com/user-attachments/assets/ef2535b7-dfdf-4d56-b265-c5d538382cda" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,6 +19,8 @@ Here are some ideas to get you started:
 
 ---
 ---
+
+## Evolution Highest Performance Electrified Automobile (HPEA)™ 
 
 ## Evolution Hero HPEA™ 
 
