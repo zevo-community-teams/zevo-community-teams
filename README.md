@@ -1,3 +1,9 @@
+## My Firsts Electronics Games Development in D on Russian by Me Davada Zaita Beni Elohim
+
+<img width="832" height="448" alt="sega" src="https://github.com/user-attachments/assets/ef2535b7-dfdf-4d56-b265-c5d538382cda" />
+
+## D programming language is equivalent ANSI C89/90 Freestanding 
+
 ## Sega Neptune 5D in 64 Bits Blue Ray in D Programming Language
 
 <img width="832" height="448" alt="ZVlb980o" src="https://github.com/user-attachments/assets/72397446-6c24-4813-b396-fd085ccc9367" />
@@ -9,12 +15,6 @@
 ## Sega Neptune 5D in 16 Bits in D Programming Language
 
 <img width="832" height="448" alt="MyZjbEuY" src="https://github.com/user-attachments/assets/59ee7739-8809-41d8-bfb2-4b250778ad15" />
-
-## D programming language is equivalent ANSI C89/90 Freestanding 
-
-## My Firsts Electronics Games Development on Russian by Me Davada Zaita Beni Elohim
-
-<img width="832" height="448" alt="sega" src="https://github.com/user-attachments/assets/ef2535b7-dfdf-4d56-b265-c5d538382cda" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
