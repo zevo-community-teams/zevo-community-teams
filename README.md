@@ -8,19 +8,19 @@
 
 ---
 
-## Evo Neptune AI 5D in 64 Bits Blue Ray in D Programming Language
+## Evo Neptune AI 5A in 64 Bits Blue Ray in D Programming Language
 
 <img width="832" height="448" alt="fnZ0bDU0" src="https://github.com/user-attachments/assets/ed23f0f7-83e8-4b9e-99f2-d49b6fff7edb" />
 
-## Evo Neptune 5D in 64 Bits Blue Ray in D Programming Language
+## Evo Neptune 5A in 64 Bits Blue Ray in D Programming Language
 
 <img width="832" height="448" alt="ZVlb980o" src="https://github.com/user-attachments/assets/72397446-6c24-4813-b396-fd085ccc9367" />
 
-## Evo Neptune 5D in 32 Bits in D Programming Language
+## Evo Neptune 5A in 32 Bits in D Programming Language
 
 <img width="832" height="448" alt="nK0cze3x" src="https://github.com/user-attachments/assets/faee89e9-0c4d-420e-a7cf-fa14bbd48e65" />
 
-## Evo Neptune 5D in 16 Bits in D Programming Language
+## Evo Neptune 5A in 16 Bits in D Programming Language
 
 <img width="832" height="448" alt="MyZjbEuY" src="https://github.com/user-attachments/assets/59ee7739-8809-41d8-bfb2-4b250778ad15" />
 
