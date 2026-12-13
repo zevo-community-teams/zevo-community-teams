@@ -1,5 +1,7 @@
 ## You’ve washed your aircraft’s turbine—are you just going to wait for it to catch fire from all the accumulated grime ???
 
+<img width="832" height="448" alt="wa" src="https://github.com/user-attachments/assets/2c57b550-9a4c-4edd-ada7-b0a5e2797c7e" />
+
 ---
 
 ## D programming language is equivalent ANSI C89/90 Freestanding extended Assembly In-line
