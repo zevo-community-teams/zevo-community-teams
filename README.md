@@ -1,6 +1,8 @@
-## My Firsts Electronics Games Development on Neptune Console in D on Russian
-
 ## D programming language is equivalent ANSI C89/90 Freestanding 
+
+---
+
+## My Firsts Electronics Games Development on Evo Neptune in D on Russian
 
 <img width="832" height="448" alt="sega" src="https://github.com/user-attachments/assets/ef2535b7-dfdf-4d56-b265-c5d538382cda" />
 
