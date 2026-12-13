@@ -18,6 +18,10 @@ Here are some ideas to get you started:
 ---
 ---
 
+## Evolution Cyborg HPEA™ 
+
+<img width="832" height="448" alt="5ZJUPRwQ" src="https://github.com/user-attachments/assets/cb254682-f6ea-4a16-a280-407863ea5009" />
+
 ## Evolution Horse HPEA™ 
 
 <img width="832" height="448" alt="GUBKcZlD" src="https://github.com/user-attachments/assets/b689bc83-3ebd-4c74-a722-27e147f01f06" />
