@@ -1,4 +1,4 @@
-## Washed the turbine of their aircraft ???
+## You’ve washed your aircraft’s turbine—are you just going to wait for it to catch fire from all the accumulated grime ???
 
 ---
 
