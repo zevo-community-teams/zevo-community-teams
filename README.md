@@ -1,12 +1,16 @@
-## The Evolution Spiking Pet HPEA™  - Engaged Engine
+## The Evolution Spiking HPEA™ - 5D Fully Polymer Chassis 
+
+<img width="832" height="448" alt="RvLBzCLA" src="https://github.com/user-attachments/assets/2672f775-fbf0-4916-9079-c74c5d5cc37c" />
+
+## The Evolution Spiking HPEA™  - Engaged Engine
 
 <img width="832" height="448" alt="IjsNCw4G" src="https://github.com/user-attachments/assets/3d13370b-881f-4693-9919-b3f5a833b482" />
 
-## The Evolution Spiking Pet HPEA™ - Power Bank Anti-Tamper 
+## The Evolution Spiking HPEA™ - Power Bank Anti-Tamper 
 
 <img width="832" height="448" alt="OY2MPVAX" src="https://github.com/user-attachments/assets/392a064e-d750-492f-9563-bbd1c559bb16" />
 
-## The Evolution Spiking Pet HPEA™ 
+## The Evolution Spiking HPEA™ 
 
 <img width="832" height="448" alt="fkMdWkum" src="https://github.com/user-attachments/assets/17fe9f7b-eed9-4cfb-9c07-72b3a5592ffd" />
 
