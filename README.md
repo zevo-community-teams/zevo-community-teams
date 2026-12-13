@@ -1,5 +1,7 @@
 ## The Evolution Spiking 5D Cognitive HPEA™
 
+<img width="832" height="448" alt="g6uJtoM5" src="https://github.com/user-attachments/assets/71d3fbad-d3c3-4569-bc33-f16417c7068e" />
+
 <img width="832" height="448" alt="bgNCRinz" src="https://github.com/user-attachments/assets/a478ff67-c996-4418-a8a6-790dcd26b611" />
 
 <img width="832" height="448" alt="TPAxddxN" src="https://github.com/user-attachments/assets/91424323-4dc1-442c-ad5a-decb9cfb6e85" />
