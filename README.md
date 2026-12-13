@@ -18,6 +18,10 @@ Here are some ideas to get you started:
 ---
 ---
 
+## Evolution Hero HPEA™ 
+
+<img width="832" height="448" alt="aFoBBkuQ" src="https://github.com/user-attachments/assets/a6cd627c-d69f-40ef-b290-bb5249646e48" />
+
 ## Evolution Pietra HPEA™ 
 
 <img width="832" height="448" alt="hEWCzyKj" src="https://github.com/user-attachments/assets/503dce67-dcd5-48fc-97b1-27f72586ff75" />
