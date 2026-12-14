@@ -1,4 +1,4 @@
-### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
+#### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
 
@@ -40,7 +40,7 @@ Here are some ideas to get you started:
 ---
 ---
 
-## Evolution Highest Performance Electrified Automobile (HPEA)™ 
+## The Evolution Spiking 5D Cognitive Highest Performance Electrified Automobile (HPEA)™
 
 <img width="832" height="448" alt="eYKoQRKJ" src="https://github.com/user-attachments/assets/ec064560-0279-4616-a11a-b90448c92d3a" />
 
@@ -51,6 +51,40 @@ Here are some ideas to get you started:
 <img width="832" height="448" alt="bgNCRinz" src="https://github.com/user-attachments/assets/a478ff67-c996-4418-a8a6-790dcd26b611" />
 
 <img width="832" height="448" alt="TPAxddxN" src="https://github.com/user-attachments/assets/91424323-4dc1-442c-ad5a-decb9cfb6e85" />
+
+## The Evolution Spiking HPEA™ - 5D Fully Polymer Chassis 
+
+<img width="832" height="448" alt="RvLBzCLA" src="https://github.com/user-attachments/assets/2672f775-fbf0-4916-9079-c74c5d5cc37c" />
+
+## The Evolution Spiking HPEA™  - Engaged Engine
+
+<img width="832" height="448" alt="IjsNCw4G" src="https://github.com/user-attachments/assets/3d13370b-881f-4693-9919-b3f5a833b482" />
+
+## The Evolution Spiking HPEA™ - Power Bank Anti-Tamper 
+
+<img width="832" height="448" alt="OY2MPVAX" src="https://github.com/user-attachments/assets/392a064e-d750-492f-9563-bbd1c559bb16" />
+
+## The Evolution Spiking HPEA™ 
+
+<img width="832" height="448" alt="fkMdWkum" src="https://github.com/user-attachments/assets/17fe9f7b-eed9-4cfb-9c07-72b3a5592ffd" />
+
+<img width="832" height="448" alt="tK103TFc" src="https://github.com/user-attachments/assets/1f8d2712-2cd3-43dd-bf4b-73260b841ac3" />
+
+## The Original Car is Evolution Hyper Car Within Two Engines
+
+<img width="832" height="448" alt="Cxcx2qHv" src="https://github.com/user-attachments/assets/fa6c397b-be1a-46b1-9e00-1c68ded88637" />
+
+<img width="832" height="448" alt="ura" src="https://github.com/user-attachments/assets/b0baf96d-0255-454a-86ca-c86eab8ae49f" />
+
+## Re-manufactured the Toy Racing is Evolution Super Car Within One Engine
+
+<img width="832" height="448" alt="hg-BgmPJ" src="https://github.com/user-attachments/assets/bac4bc04-876a-40c1-9838-3c63bd29c838" />
+
+<img width="832" height="448" alt="rMri7P3h" src="https://github.com/user-attachments/assets/079ecc84-b2b2-4574-aa1f-dfdc8fe86adb" />
+
+<img width="832" height="448" alt="lFB887ZE" src="https://github.com/user-attachments/assets/12c25ea6-e35e-4c8f-ac03-33389d816ea7" />
+
+<img width="832" height="448" alt="uw9k3bdg" src="https://github.com/user-attachments/assets/1104296c-d1a0-4deb-9f19-c059bf017447" />
 
 ## Evolution Hero HPEA™ 
 
