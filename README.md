@@ -1,6 +1,6 @@
 ## Where the knowledge of them all died—along with the innate understanding—when, in his own era, he IS NATO accepted being contradicted by SHIVA-RAMA.
 
-## THEY ALL DIE THERE EV CAR PROTOTYPE ACADEMIC. PUTTING AN END TO THE HISTORY OF QUESTION.
+## THEY ALL DIE IN AN ELECTRIC VEHICLE PROTOTYPE FROM AN ACADEMIC STUDY. 
 
 ## How much does this piece-of-shit, fake Japanese product cost?
 
