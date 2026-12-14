@@ -10,6 +10,8 @@ https://www.honda.co.jp/CIVIC/
 
 ## The Evolution Spiking 5D Cognitive HPEA™
 
+## How much would this setup cost??? 98,000.0 Euro
+
 <img width="832" height="448" alt="eYKoQRKJ" src="https://github.com/user-attachments/assets/ec064560-0279-4616-a11a-b90448c92d3a" />
 
 <img width="832" height="448" alt="3IE8pdBX" src="https://github.com/user-attachments/assets/02a304ae-4c9f-406f-bd9c-55eac8aa9ffe" />
