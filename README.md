@@ -2,7 +2,7 @@
 
 <img width="1920" height="828" alt="img_mainvisual" src="https://github.com/user-attachments/assets/9b9520e5-8fb4-43c4-950a-76252083bf39" />
 
-## HEV EX => 4,659,600 円  OR 26,766.7 Euro
+## HEV RS => 4,659,600 円  OR 26,766.7 Euro
 
 https://www.honda.co.jp/CIVIC/
 
