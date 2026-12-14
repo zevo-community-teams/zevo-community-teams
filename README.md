@@ -1,4 +1,4 @@
-## D programming language is equivalent ANSI C89/90 Freestanding extended Assembly In-line
+### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
 
