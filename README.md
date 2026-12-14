@@ -1,3 +1,7 @@
+## Where the knowledge of them all died—along with the innate understanding—when, in his own era, he accepted being contradicted by SHIVA-RAMA.
+
+## THEY ALL DIE THERE. PUTTING AN END TO THE HISTORY OF QUESTION.
+
 ## How much does this piece-of-shit, fake Japanese product cost?
 
 <img width="1920" height="828" alt="img_mainvisual" src="https://github.com/user-attachments/assets/9b9520e5-8fb4-43c4-950a-76252083bf39" />
