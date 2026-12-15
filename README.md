@@ -2,7 +2,7 @@
 
 ---
 
-## Quando o bebado puxar o tabuco e sinal que quebraram tudo. Ai eu pego todos eles na questão. PONTO FINAL.
+## Quando o bebado puxar o trabuco e sinal que quebraram tudo. Ai eu pego todos eles na questão. PONTO FINAL.
 
 ---
 
