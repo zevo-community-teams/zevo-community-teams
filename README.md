@@ -14,6 +14,8 @@
 
 #### Zevo JAB: How are they going to triangulate to determine the location without a satellite??? HAHAHAHHA
 
+#### Zevo JAB: The chickens girls passing the whole thing through their KUKUKU so they can eat beans, rice, and pasta with eggs.
+
 #### Zevo JAB - Reference:  Chicken Little - The Sky Is Falling and INWO - Killer Satellite and Malaquias, Catholic
 
 ---
