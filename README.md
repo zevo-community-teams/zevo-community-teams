@@ -12,6 +12,10 @@
 
 ---
 
+## No Brasil, as restrições sobre o envolvimento de militares em atividades político-partidárias, associações e empresas estão previstas principalmente na Constituição Federal de 1988 e no Estatuto dos Militares (Lei nº 6.880/1980).
+
+---
+
 ## The Bastille is stormed, Paris, 14 July 1789 
 
 ## https://youtu.be/hyPBp29GTQI
