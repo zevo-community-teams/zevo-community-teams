@@ -2,7 +2,7 @@
 
 ---
 
-## Quando o bebado puxar o trabuco e sinal que quebraram tudo. Ai eu pego todos eles na questão. PONTO FINAL.
+## Quando o bebado puxar o trabuco e sinal que quebraram tudo. Ai eu pego todos eles na questão. PONTO FINAL. Estao tentando salvar a bastilha o reduto, o 8 de marco de 2027, sera um inferno na brasileia do KAO.
 
 ---
 
