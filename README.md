@@ -14,6 +14,16 @@
 
 ---
 
+## O Regulamento permite militar reformado ser politizado ??? NAO SENHORES, E CRIME MILITAR
+
+---
+
+## Este senhor poder ser politico ????
+
+<img width="678" height="452" alt="imagedds" src="https://github.com/user-attachments/assets/476e8645-5116-4d95-b81d-469085a0f450" />
+
+---
+
 ## Este senhor poder ser politico ????
 
 <img width="656" height="467" alt="imagsses" src="https://github.com/user-attachments/assets/331e0d41-db21-4419-9d8f-0c3a55664ba4" />
