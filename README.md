@@ -1,4 +1,4 @@
-## Deuteronômio 15:4-6 : para que entre ti não haja pobre; pois o SENHOR, teu Deus, te abençoará abundantemente na terra que te dá por herança, para a possuíres, se apenas ouvires, atentamente, a voz do SENHOR, teu Deus, para cuidares em cumprir todos estes mandamentos que hoje te ordeno."
+## Deuteronômio 15:4-6 : "O SENHOR, nosso Deus, os abençoará ricamente na terra que lhes vai dar. Portanto, não haverá nenhum israelita pobre, se todos derem atenção ao que o SENHOR ordena e obedecerem a todos os mandamentos que hoje eu estou dando a vocês. Conforme prometeu, o SENHOR Deus os abençoará: vocês emprestarão a muitos povos, mas não tomarão emprestado de ninguém; terão domínio sobre muitos povos, mas não serão dominados por ninguém."
 
 ---
 
