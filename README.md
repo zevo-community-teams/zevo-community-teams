@@ -14,6 +14,8 @@
 
 #### Zevo JAB: How are they going to triangulate to determine the location without a satellite??? HAHAHAHHA
 
+#### Reference JAB:  Chicken Little - The Sky Is Falling and INWO - Killer Satellite
+
 ---
 
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
