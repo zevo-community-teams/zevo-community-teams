@@ -2,6 +2,10 @@
 
 ---
 
+## Deuteronômio 15:4-6 : para que entre ti não haja pobre; pois o SENHOR, teu Deus, te abençoará abundantemente na terra que te dá por herança, para a possuíres, se apenas ouvires, atentamente, a voz do SENHOR, teu Deus, para cuidares em cumprir todos estes mandamentos que hoje te ordeno."
+
+---
+
 ## O Rei Alejo da Selfie
 
 ## Sera que o rei alejo da selfie ja resolveu a desigualdade social na caserna que ele comanda o quartel ??? AHAHAHA
