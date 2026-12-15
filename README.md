@@ -1,3 +1,5 @@
+#### Zevo Note: When programming for AMD using AMD-V or Intel using VT-X, the results shown in the "bootchain" examples from the Spiking project may appear different, depending on how the processor has been implemented.
+
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
