@@ -14,7 +14,7 @@
 
 ---
 
-## O Regulamento permite militar reformado ser politizado ??? NAO SENHORES, E CRIME MILITAR
+## O Regulamento permite militar reformado ser politizado ??? NAO SENHORES, E CRIME MILITAR SER POLITICO E ASSOCIADO.
 
 ---
 
