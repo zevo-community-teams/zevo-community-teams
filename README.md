@@ -4,7 +4,7 @@
 
 ---
 
-## Segundo os Jornalistas Bananeiras Azedas, existe direita no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
+## Segundo os Jornalistas Bananeiras Azedas, existe direita tupinikim no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
 
 ---
 
@@ -27,6 +27,12 @@
 ## Este senhor poder ser politico ????
 
 <img width="656" height="467" alt="imagsses" src="https://github.com/user-attachments/assets/331e0d41-db21-4419-9d8f-0c3a55664ba4" />
+
+---
+
+## Este senhor poder ser politico ????
+
+<img width="553" height="554" alt="imddages" src="https://github.com/user-attachments/assets/fb320d58-6943-4a54-b1e5-4859b8f2ddb4" />
 
 ---
 
