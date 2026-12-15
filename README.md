@@ -18,13 +18,15 @@
 
 ---
 
-## O Rei Alejo da Selfie
-
-## Sera que o rei alejo da selfie ja resolveu a desigualdade social na caserna que ele comanda o quartel ??? AHAHAHA
+## Denuncia Publica feita pelo padrao ex-cabo sousa do gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
 
 ---
 
-## Denuncia Publica feita pelo padrao ex-cabo sousa do gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
+## O Rei Alejo da Selfie
+
+---
+
+## Sera que o rei alejo da selfie ja resolveu a desigualdade social na caserna que ele comanda o quartel ??? AHAHAHA
 
 ---
 
