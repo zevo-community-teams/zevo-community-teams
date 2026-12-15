@@ -14,7 +14,7 @@
 
 ---
 
-## Denuncia feita pelo padrao ex-cabo sousa do gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
+## Denuncia Publica feita pelo padrao ex-cabo sousa do gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
 
 ---
 
