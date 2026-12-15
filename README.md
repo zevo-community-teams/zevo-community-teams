@@ -4,7 +4,7 @@
 
 ---
 
-## Segundo os Jornalistas Bananeiras Azedas, existe direita tupinikim no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
+## Segundo os Jornalistas Bananeiras Azedas tupinikim, grita que existe direita tupinikim no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
 
 ---
 
