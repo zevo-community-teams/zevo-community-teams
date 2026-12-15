@@ -18,7 +18,7 @@
 
 ---
 
-## Este senhor poder ser politico ???? Sim, ele pediu para sair da funcao de Juiz 
+## Este senhor poder ser politico ???? Sim, ele pediu para sair da funcao de Juiz para ser politico
 
 <img width="400" height="400" alt="imassges" src="https://github.com/user-attachments/assets/a25fdaf6-ded7-4932-8821-3afd20228de5" />
 
