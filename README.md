@@ -4,10 +4,6 @@
 
 ---
 
-## Denuncia feita pelo ex-cabo sousa padrao do ex-gabinete do cmt da 10 Regiao aos tempos de Gen Laranjeira
-
----
-
 ## Segundo os Jornalistas Bananeiras Azedas tupinikim, grita que existe direita tupinikim no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
 
 ---
@@ -15,6 +11,10 @@
 ## O Rei Alejo da Selfie
 
 ## Sera que o rei alejo da selfie ja resolveu a desigualdade social na caserna que ele comanda o quartel ??? AHAHAHA
+
+---
+
+## Denuncia feita pelo ex-cabo sousa padrao do ex-gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
 
 ---
 
