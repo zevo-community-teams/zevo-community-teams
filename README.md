@@ -8,7 +8,7 @@
 
 #### Zevo JAB: The contradictory lessons learned by NATO (NATHANAEL BANACH ELOHIM - THE DAVA PLANET - Nato Christ - "The Crystal," as he was known — AHAHAHA - were confined to the expert-system chips and softwares, giving rise only to rudimentary AI prototypes.
 
-#### Zevo JAB: The Black Jesus - IS CONTRADICTION OF RANZINZO - THE BAPHOMET CONTRADICTION NATO'S ON THE EARTH PLANET) - **INRI** - Iesua Ha-Galili - The chicken's salvation (**A MISSA DO GALINHEIRO - AHAHAHA**)
+#### Zevo JAB: The Black Jesus - IS CONTRADICTION OF RANZINZO - (THE BAPHOMET ON THE EARTH PLANET CONTRADICTION NATO'S BANACH) - **INRI** - Iesua Ha-Galili - The chicken's salvation (**A MISSA DO GALINHEIRO - AHAHAHA**)
 
 ---
 
