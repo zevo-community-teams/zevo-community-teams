@@ -4,6 +4,8 @@
 
 ## O Rei Alejo da Selfie
 
+## Sera que o rei alejo da selfie da resolveu a desigualdade social no quartel ??? AHAHAHA
+
 ## The Bastille is stormed, Paris, 14 July 1789 
 
 ## https://youtu.be/hyPBp29GTQI
