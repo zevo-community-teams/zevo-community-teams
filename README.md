@@ -14,6 +14,32 @@
 
 ## No Brasil, as restrições sobre o envolvimento de militares em atividades político-partidárias, associações e empresas estão previstas principalmente na Constituição Federal de 1988 e no Estatuto dos Militares (Lei nº 6.880/1980).
 
+## Dispõe sobre o Conselho de Justificação e dá outras providências
+
+https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5836.htm
+
+A norma que trata exatamente dessa situação é a Lei nº 5.836, de 5 de dezembro de 1972, em conjunto com a Constituição Federal de 1988.
+Veja como cada regra funciona na prática:
+
+1. A Lei do Conselho de Justificação (Lei nº 5.836/1972)
+
+A Lei nº 5.836/72 regula o processo administrativo especial que avalia se um oficial das Forças Armadas tem condições morais ou profissionais de continuar na ativa (ou na inatividade).
+• Participação em grupos proibidos: O artigo 2º (inciso V) determina a abertura do processo contra o oficial que integrar partido político ou associação que tenham sido dissolvidos/suspensos pela Justiça ou por lei, ou que realizem ações nocivas à segurança nacional.
+• O que configura o vínculo: A norma enquadra o militar que estiver filiado, prestar serviços, arrecadar dinheiro, divulgar ideias ou colaborar intencionalmente com essas organizações, de forma aberta ou secreta.
+• Afastamento imediato: Ao responder ao processo por esse motivo, o oficial da ativa é afastado automaticamente de suas funções.
+
+2. O Papel da Constituição Federal e do Estatuto
+
+• Proibição partidária e sindical: O artigo 142 (§ 3º, incisos IV e V) da Constituição veda que qualquer militar da ativa faça greve, forme sindicato ou se filie a partidos políticos.
+• Manifestações e regulamentos: O Estatuto dos Militares (Lei nº 6.880/1980) e os regulamentos disciplinares proíbem militares da ativa de emitir opiniões políticas públicas ou ir a atos partidários sem autorização, sob pena de punição disciplinar.
+
+3. Encaminhamento ao STM
+
+O Conselho de Justificação funciona como um processo em duas etapas:
+• Fase administrativa: Começa dentro da própria Força Armada (Marinha, Exército ou Aeronáutica), onde uma comissão de oficiais investiga o caso e garante o direito de defesa.
+• Julgamento no STM: Se o conselho entender que o oficial é culpado e não pode manter o posto, o processo é enviado ao Superior Tribunal Militar (STM). Pela Constituição (art. 142, § 3º, VI), apenas um tribunal pode decretar a perda do posto e da patente de um oficial, ou determinar sua reforma.
+(Observação: O Conselho de Justificação aplica-se apenas a oficiais. Para praças — como soldados, cabos e sargentos — existe um procedimento próprio chamado Conselho de Disciplina).
+
 ---
 
 ## The Bastille is stormed, Paris, 14 July 1789 
