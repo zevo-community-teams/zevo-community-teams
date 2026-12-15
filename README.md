@@ -16,6 +16,12 @@
 
 ## Este senhor poder ser politico ????
 
+<img width="656" height="467" alt="imagsses" src="https://github.com/user-attachments/assets/331e0d41-db21-4419-9d8f-0c3a55664ba4" />
+
+---
+
+## Este senhor poder ser politico ????
+
 <img width="480" height="320" alt="images" src="https://github.com/user-attachments/assets/cfbe748d-3aa3-4b1e-b6af-7f03d64bd151" />
 
 ---
