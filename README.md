@@ -2,7 +2,7 @@
 
 ---
 
-#### Zevo JAB: The contradictory lessons learned by NATO were confined to the chip or expert-system software, giving rise only to rudimentary AI prototypes.
+#### Zevo JAB: The contradictory lessons learned by NATO were confined to the expert-system chips and softwares, giving rise only to rudimentary AI prototypes.
 
 #### Zevo JAB: There no exists cognitive chip or cognitive software in the known world that opposes ELOHIM from a globalist perspective.
 
