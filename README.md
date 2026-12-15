@@ -1,7 +1,3 @@
-#### Zevo Note: When programming Expert System CHIP AS AMD using AMD-V or Intel using VT-X, the results shown in the "bootchain" examples from the Spiking project may appear different, depending on how the processor has been implemented (FLOAT POINTERS).
-
----
-
 ## Deuteronômio 15:4-6 : para que entre ti não haja pobre; pois o SENHOR, teu Deus, te abençoará abundantemente na terra que te dá por herança, para a possuíres, se apenas ouvires, atentamente, a voz do SENHOR, teu Deus, para cuidares em cumprir todos estes mandamentos que hoje te ordeno."
 
 ---
@@ -21,6 +17,10 @@
 ## THE GOLDEN TOUCH - Walt Disney 1935 [Subtitled] 
 
 ## https://youtu.be/ZZWOSSHQbsI
+
+---
+
+#### Zevo Note: When programming Expert System CHIP AS AMD using AMD-V or Intel using VT-X, the results shown in the "bootchain" examples from the Spiking project may appear different, depending on how the processor has been implemented (FLOAT POINTERS).
 
 ---
 
