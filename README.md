@@ -6,6 +6,12 @@
 
 ## Sera que o rei alejo da selfie ja resolveu a desigualdade social na caserna que ele comanda o quartel ??? AHAHAHA
 
+---
+
+## Brasil: O artigo 142 da constituicao federal: estabelece que as Forças Armadas (Marinha, Exército e Aeronáutica) estão sob a autoridade suprema do Presidente da República, e o artigo 84, inciso XIII, define o exercício do comando supremo como competência privativa presidencial. Na estrutura administrativa, a direção superior cabe ao Ministério da Defesa, conforme a Estrutura organizacional do Ministério da Defesa e a Lei Complementar nº 97/1999.
+
+---
+
 ## The Bastille is stormed, Paris, 14 July 1789 
 
 ## https://youtu.be/hyPBp29GTQI
