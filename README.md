@@ -2,7 +2,7 @@
 
 ---
 
-## Quando o bebado puxar o trabuco e sinal que quebraram tudo. Ai eu pego todos eles na questão. PONTO FINAL. Estao tentando salvar a bastilha o reduto, o 8 de marco de 2027, com um pacotao financeiro na questao, mas eles ja sabem que nao como nao. AHAHAHA - sera um inferno na brasileia do KAO.
+## Quando o bebado puxar o trabuco e sinal que quebraram tudo. Ai eu pego todos eles na questão. PONTO FINAL. Estao tentando salvar a bastilha o reduto, o 8 de marco de 2027, com um pacotao financeiro na questao, mas eles ja sabem que nao tem como nao. Sera um inferno na brasileia do KAO. AHAHAHA
 
 ---
 
