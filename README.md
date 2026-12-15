@@ -4,7 +4,9 @@
 
 #### Zevo JAB: There no exists cognitive chip or cognitive software in the known world that opposes ELOHIM from a globalist perspective.
 
-#### Zevo JAB: The contradictory lessons learned by NATO (NATHANAEL BANACH ELOHIM - THE DAVA PLANET - Nato Christ - "The Crystal," as he was known — AHAHAHA - THE **INRI** - Iesua Ha-Galili - The chicken's salvation (**A MISSA DO GALO - AHAHAHA**) IS CONTRADICTION OF RANZINZO - THE BAPHOMET) were confined to the expert-system chips and softwares, giving rise only to rudimentary AI prototypes.
+#### Zevo JAB: The contradictory lessons learned by NATO (NATHANAEL BANACH ELOHIM - THE DAVA PLANET - Nato Christ - "The Crystal," as he was known — AHAHAHA - were confined to the expert-system chips and softwares, giving rise only to rudimentary AI prototypes.
+
+#### Zevo JAB: The Black Jesus - IS CONTRADICTION OF RANZINZO - THE BAPHOMET) - **INRI** - Iesua Ha-Galili - The chicken's salvation (**A MISSA DO GALO - AHAHAHA**) 
 
 #### Zevo JAB: Don’t fall for the scams, a cognitive chip functions just like a living organism. Neurons are not fixed entities; they emerge or disappear based on the learning process. A conventional chip, which operates as a closed-loop circuit, is neither AI or Cognitive Chip.
 
