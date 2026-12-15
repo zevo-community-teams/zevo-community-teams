@@ -20,6 +20,12 @@
 
 #### Zevo JAB - Reference: https://www.youtube.com/watch?v=Vnp4kj5lLOU (Walt Disney - Chicken Little - 1943)
 
+#### Zevo JAB: It’s incredible how some people actually believe that this economy—the way it’s been planned—can be saved! Hah! It’s like me borrowing money from myself, using all sorts of elaborate, packaged-up schemes just to create the illusion that the economy is working. It’s truly amazing how fools love being deceived by the "hot air" (the empty rhetoric)—and how they, in turn, go around deceiving others on behalf of that same "hot air"—by peddling economic packages that solve absolutely nothing at all.
+
+#### Zevo JAB - Reference: A Revolução dos Bichos (título original em inglês: Animal Farm), de George Orwell, é uma fábula satírica publicada em 17 de agosto de 1945 que narra a revolta dos animais de uma fazenda contra seus donos humanos — e como o sonho de igualdade acaba virando uma nova tirania.
+
+#### Zevo JAB - Reference: https://www.youtube.com/watch?v=kjcWuAn7fdw (The Global Economic Broken) - AHAHAHA
+
 ---
 
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
