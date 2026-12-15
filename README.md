@@ -2,11 +2,13 @@
 
 ---
 
+## O Rei Alejo da Selfie
+
 ## Quando o bebado puxar o trabuco e sinal que quebraram tudo. Ai eu pego todos eles na questão. PONTO FINAL. Estao tentando salvar a bastilha o reduto, o 8 de marco de 2027, com um pacotao financeiro na questao, mas eles ja sabem que nao tem como nao. Sera um inferno na brasileia do KAO. AHAHAHA
 
 ## O Toque Dourado (The Golden Touch) é um curta-metragem de animação de 1935 da série Silly Symphonies, dirigido por Walt Disney e baseado no mito grego do Rei Midas.
 
-## THE GOLDEN TOUCH - Walt Disney 1935 [Subtitled] - O Rei da Selfie
+## THE GOLDEN TOUCH - Walt Disney 1935 [Subtitled] 
 
 ## https://youtu.be/ZZWOSSHQbsI
 
