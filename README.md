@@ -1,3 +1,5 @@
+## Ainda bem que Adonai, estabeleu a Lei para que nao sejamos almadicoados pela graca do Diabo.
+
 ## Deuteronômio 15:4-6 : "O SENHOR, nosso Deus, os abençoará ricamente na terra que lhes vai dar. Portanto, não haverá nenhum israelita pobre, se todos derem atenção ao que o SENHOR ordena e obedecerem a todos os mandamentos que hoje eu estou dando a vocês. Conforme prometeu, o SENHOR Deus os abençoará: vocês emprestarão a muitos povos, mas não tomarão emprestado de ninguém; terão domínio sobre muitos povos, mas não serão dominados por ninguém."
 
 ---
