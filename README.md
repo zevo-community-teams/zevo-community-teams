@@ -2,6 +2,16 @@
 
 ## Deuteronômio 15:4-6 : "O SENHOR, nosso Deus, os abençoará ricamente na terra que lhes vai dar. Portanto, não haverá nenhum israelita pobre, se todos derem atenção ao que o SENHOR ordena e obedecerem a todos os mandamentos que hoje eu estou dando a vocês. Conforme prometeu, o SENHOR Deus os abençoará: vocês emprestarão a muitos povos, mas não tomarão emprestado de ninguém; terão domínio sobre muitos povos, mas não serão dominados por ninguém."
 
+## Este senhor poder ser politico ???? Sim, ele pediu para sair da funcao de Juiz para ser politico
+
+<img width="400" height="400" alt="imassges" src="https://github.com/user-attachments/assets/a25fdaf6-ded7-4932-8821-3afd20228de5" />
+
+---
+
+## Este senhor poder ser politico ???? Sim, ele pediu para sair da policia federal para ser politico
+
+<img width="645" height="388" alt="luis-boudens-e-eduardo-bolsonaro" src="https://github.com/user-attachments/assets/87330c2c-72ac-40a1-bd6f-43c4aafa33ca" />
+
 ---
 
 ## Segundo os Jornalistas Tupinikim Enrolados e Azedos, grita que existe direita tupinikim no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
@@ -15,18 +25,6 @@
 ---
 
 ## Denuncia Publica feita pelo padrao ex-cabo sousa do gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
-
----
-
-## Este senhor poder ser politico ???? Sim, ele pediu para sair da funcao de Juiz para ser politico
-
-<img width="400" height="400" alt="imassges" src="https://github.com/user-attachments/assets/a25fdaf6-ded7-4932-8821-3afd20228de5" />
-
----
-
-## Este senhor poder ser politico ???? Sim, ele pediu para sair da policia federal para ser politico
-
-<img width="645" height="388" alt="luis-boudens-e-eduardo-bolsonaro" src="https://github.com/user-attachments/assets/87330c2c-72ac-40a1-bd6f-43c4aafa33ca" />
 
 ---
 
