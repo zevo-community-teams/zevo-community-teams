@@ -10,6 +10,10 @@
 
 #### Zevo JAB: The Black Jesus - IS CONTRADICTION OF RANZINZO - (THE BAPHOMET ON THE EARTH PLANET CONTRADICTION NATO'S BANACH) - **INRI** - Iesua Ha-Galili - The chicken's salvation (**A MISSA DO GALINHEIRO - AHAHAHA**)
 
+#### Zevo JAB: I want to see what happens when Baphomet drops a piece of the sky onto the heads of the chickens in the coop.
+
+#### Zevo JAB: How are they going to use triangulation for geolocation??? HAHAHAHHA
+
 ---
 
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
