@@ -1,4 +1,4 @@
-## Segundo os Jornalistas Bananeiras Azedas, existe direita no Brazil, so queria saber que são ELES ???
+## Segundo os Jornalistas Bananeiras Azedas, existe direita no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extermista, mediano e Fabiano ???
 
 ## Ainda bem que Adonai, estabeleceu a Lei para que nao sejamos almadicoados pela graca do Diabo.
 
