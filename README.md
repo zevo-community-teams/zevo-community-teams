@@ -1,3 +1,21 @@
+#### Contradiction about me Davada and Mariama Zaita Bati Seba:
+
+#### Today we are going to watch
+
+## The Wraith | Charlie Sheen, Sherilyn Fenn 
+
+https://www.youtube.com/watch?v=_hACYziBzs4
+
+## The Tomorrow People (1973) TV Series: 
+
+https://www.youtube.com/watch?v=j7A7avzqIuE&list=PLBdqUtT-T4suek3ekWRIF-q6uVEXZ1MWv
+
+## THE TOMORROW PEOPLE - Episode 1 (Complete) - Season 1 
+
+https://www.youtube.com/watch?v=LYM7Bvj45x8
+
+---
+
 #### Adonai Tzevaot is my shield (red side, dead end)
 
 <img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
