@@ -1,4 +1,4 @@
-#### Adonai Tzevaot is my shield
+#### Adonai Tzevaot is my shield (Red side, dead end)
 
 <img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
