@@ -6,7 +6,7 @@
 
 #### Zevo JAB: The contradictory lessons learned by NATO (NATHANAEL BANACH ELOHIM - Nato Christ - "The Crystal," as he was known — AHAHAHA) were confined to the expert-system chips and softwares, giving rise only to rudimentary AI prototypes.
 
-#### Zevo JAB: Don’t fall for the scams, a cognitive chip functions just like a living organism. Neurons are not fixed entities; they emerge or disappear based on the learning process. A conventional chip, which operates as a closed-loop circuit, is neither AI nor cognitive.
+#### Zevo JAB: Don’t fall for the scams, a cognitive chip functions just like a living organism. Neurons are not fixed entities; they emerge or disappear based on the learning process. A conventional chip, which operates as a closed-loop circuit, is neither AI or Cognitive Chip.
 
 ---
 
