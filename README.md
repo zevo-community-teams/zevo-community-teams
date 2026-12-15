@@ -26,6 +26,8 @@
 
 #### Zevo JAB - Reference: https://www.youtube.com/watch?v=kjcWuAn7fdw (The Global Economic Broken) - AHAHAHA
 
+#### Zevo JAB - Reference:  https://www.youtube.com/watch?v=4xdoLdJj1SI (Legendado PT/BR)
+
 ---
 
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
