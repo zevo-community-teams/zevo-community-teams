@@ -14,6 +14,12 @@
 
 ---
 
+## Este senhor poder ser politico ????
+
+<img width="480" height="320" alt="images" src="https://github.com/user-attachments/assets/cfbe748d-3aa3-4b1e-b6af-7f03d64bd151" />
+
+---
+
 ## Brasil: O artigo 142 da constituicao federal: estabelece que as Forças Armadas (Marinha, Exército e Aeronáutica) estão sob a autoridade suprema do Presidente da República, e o artigo 84, inciso XIII, define o exercício do comando supremo como competência privativa presidencial. Na estrutura administrativa, a direção superior cabe ao Ministério da Defesa, conforme a Estrutura organizacional do Ministério da Defesa e a Lei Complementar nº 97/1999.
 
 ---
