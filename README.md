@@ -42,6 +42,21 @@ O Conselho de Justificação funciona como um processo em duas etapas:
 
 ---
 
+O artigo 29 da Lei nº 6.880/1980 (Estatuto dos Militares) proíbe que o militar da ativa exerça comércio, administre, gerencie ou participe de sociedades, com exceção da condição de acionista ou quotista em sociedades anônimas ou de responsabilidade limitada.
+Em resumo, as regras estabelecidas pelo artigo e seus desdobramentos determinam:
+• Atividade empresarial e societária: É vedada a participação ativa em negócios ou administração de empresas, ressalvado o papel de acionista ou quotista em S.A. ou Ltda..
+• Reserva convocada: Militares da reserva, quando chamados ao serviço, não podem tratar de interesses de empresas privadas em organizações militares ou repartições civis.
+• Gestão patrimonial: É permitida a administração direta de bens próprios pelo militar da ativa, desde que isso não afronte as vedações do artigo.
+• Área de saúde e veterinária: Oficiais titulares desses quadros podem exercer atividades técnico-profissionais no meio civil para desenvolvimento prático, sob a condição de não haver prejuízo ao serviço militar.
+O texto legal completo pode ser consultado no portal do Planalto.
+Se você quiser aprofundar o assunto, me diga qual é o seu foco:
+• Aplicação prática (o que caracteriza administração ou gestão proibida)
+• Exceções e casos específicos (como militares da Saúde/Veterinária ou reserva)
+• Consequências disciplinares em caso de descumprimento
+Assim posso te dar uma explicação mais direcionada ao que você precisa.
+
+---
+
 ## The Bastille is stormed, Paris, 14 July 1789 
 
 ## https://youtu.be/hyPBp29GTQI
