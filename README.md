@@ -1,4 +1,4 @@
-#### Zevo Note: When programming for AMD using AMD-V or Intel using VT-X, the results shown in the "bootchain" examples from the Spiking project may appear different, depending on how the processor has been implemented (FLOAT POINTERS).
+#### Zevo Note: When programming Expert System for AMD using AMD-V or Intel using VT-X, the results shown in the "bootchain" examples from the Spiking project may appear different, depending on how the processor has been implemented (FLOAT POINTERS).
 
 ---
 
