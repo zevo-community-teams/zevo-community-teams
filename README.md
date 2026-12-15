@@ -14,11 +14,12 @@
 
 ---
 
-## Segundo os Jornalistas Tupinikim Enrolados e Azedos, grita que existe direita tupinikim no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
+## Denuncia Publica feita pelo padrao ex-cabo sousa do gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
 
 ---
 
-## Denuncia Publica feita pelo padrao ex-cabo sousa do gabinete do cmt da 10 Regiao Militar aos tempos de Gen Laranjeira.
+## Segundo os Jornalistas Tupinikim Enrolados e Azedos, grita que existe direita tupinikim no Brazil, so queria saber que são ELES, Pois so encontro Esquerdopata Extremista, Centrista e Fabianista, com historia de ser pianista ??? AHAHAHA
+
 
 ---
 
