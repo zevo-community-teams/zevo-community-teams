@@ -18,6 +18,12 @@
 
 ---
 
+## Este senhor poder ser politico ???? Sim, ele pediu para sair da policia federal para ser politico
+
+<img width="645" height="388" alt="luis-boudens-e-eduardo-bolsonaro" src="https://github.com/user-attachments/assets/87330c2c-72ac-40a1-bd6f-43c4aafa33ca" />
+
+---
+
 ## O Regulamento permite militar reformado ser politizado ??? NAO SENHORES, E CRIME MILITAR SER POLITICO E ASSOCIADO.
 
 ---
