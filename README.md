@@ -5,7 +5,7 @@
 
 ---
 
-## My Firsts Electronics Games Development on Evo Neptune in D on Russian
+## My Firsts Electronics Games Development on Evo Neptune in D
 
 <img width="832" height="448" alt="sega" src="https://github.com/user-attachments/assets/ef2535b7-dfdf-4d56-b265-c5d538382cda" />
 
