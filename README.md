@@ -2,10 +2,6 @@
 
 ---
 
-<img width="832" height="448" alt="OHZ0NJih" src="https://github.com/user-attachments/assets/b28a782e-83d3-4e19-9e7f-2862e41947ef" />
-
----
-
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
