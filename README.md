@@ -46,6 +46,14 @@ Reference: https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12
 
 ---
 
+#### Zevo Bizu: References Books
+
+---
+
+<h3>Artificial Intelligence Using C - Herbert Schildt</h3>
+
+---
+
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
