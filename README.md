@@ -28,7 +28,7 @@
 
 ---
 
-### Zevo Bizu : on x86_64 Architecture adopting Low Memory on Baremetal Hypervisor System and High Memory on Virtualization Operation System
+### Zevo Bizu : on x86_64 Architecture in Baremetal Hypervisor System adopting Low Memory Address (LMA) and on the Virtualization Operation System adopting High Memory Address (HMA) or Virtual Memory Address (VMA)
 
 ---
 
