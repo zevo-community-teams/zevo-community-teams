@@ -79,6 +79,63 @@ For a **bare-metal hypervisor or early kernel core** on x86_64, keep hot inner l
 
 ```text
 
+Here is a focused technical breakdown covering all three parts—fixed-point multiplication in strict ANSI C89/90 on x86_64, hypervisor root vs. non-root execution states, and concrete Q-format choices for your SNN, STPD/Hebbian plasticity, Shannon entropy, and Mamdani fuzzy engine.
+
+---
+
+### 1. Comparing `Q16.16` vs. `Q32.32` Multiplication in Strict C90 on x86_64
+
+In strict C90 (`-ansi -pedantic -ffreestanding`), you cannot rely on C99 `long long` (though common on LP64 GCC/Clang, `long` is 64-bit on x86_64 SysV ABI) or non-standard `__int128`. Multiplication of two scaled fixed-point numbers requires scaling back down by $2^n$ while avoiding overflow:
+
+#### `Q16.16` (16-bit integer, 16-bit fractional; scale $2^{16} = 65{,}536$)
+* **Storage:** Fits in a 32-bit `long` on ILP32 or a 64-bit `long` on x86_64 LP64.
+* **Multiplication on x86_64 (`long` = 64-bit):** If `a` and `b` are `long` holding `Q16.16` values (`|val| < 2^15 * 65536`), `a * b` produces a `Q32.32` product inside a 64-bit `long` without overflowing 64 bits. Shifting right by `16` (`(a * b) >> 16`) returns `Q16.16` (note: arithmetic right shift of negative numbers in C is implementation-defined, so clamp or mask/sign-handle explicitly if strict portability matters).
+* **Strengths:** Fast single `imul` + shift on x86_64; generous dynamic range (`~±32768`) and ~`0.000015` step resolution.
+
+#### `Q32.32` (32-bit integer, 32-bit fractional; scale $2^{32} = 4{,}294{,}967{,}296$)
+* **Storage:** Requires 64-bit `long` on x86_64 LP64.
+* **Multiplication hazard:** Multiplying two `Q32.32` values produces a `Q64.64` result (128-bit total), which **cannot** fit in a single 64-bit `long` in strict C90.
+* **Strict C90 split-word multiply:** Decompose each operand into 32-bit high (`hi = v >> 32`) and low (`lo = v & 0xFFFFFFFFUL`) halves using `unsigned long` on x86_64:
+  * `(hi_a * hi_b) << 32` (high part)
+  * `((hi_a * lo_b) + (lo_a * hi_b))` (middle `Q32.32` part)
+  * `(lo_a * lo_b) >> 32` (fractional carry into `Q32.32`)
+* **When to pick which:** Use `Q16.16` whenever `±32768` range and ~`1.5e-5` step size suffice—it is simpler and less error-prone in C90. Use `Q32.32` only when accumulating very large counters/timestamps or high-precision phase integrators where `Q16.16` would saturate or quantize too coarsely.
+
+---
+
+### 2. x86_64 Root vs. Non-Root Hypervisor States
+
+On x86_64 hardware virtualization (Intel VMX / AMD SVM), CPUs separate hypervisor and guest execution into **root** and **non-root** modes, each with privilege rings (`Ring 0` .. `Ring 3`):
+
+| Dimension | Hypervisor Root Mode (Host) | Hypervisor Non-Root Mode (Guest) |
+| :--- | :--- | :--- |
+| **Role** | Runs the hypervisor (`VMM` / Xen hypervisor); manages physical hardware, memory mappings, and guest scheduling. | Runs guest OS/kernel (`Ring 0` guest) and guest user space (`Ring 3` guest). |
+| **Address Translation** | Uses host page tables (`CR3`); controls second-level address translation (`EPT` on Intel, `NPT`/RVI on AMD) mapping guest physical (`GPA`) to host physical (`HPA`). | Uses guest page tables (`GVA -> GPA`), which the hardware translates to `HPA` via `EPT`/`NPT` without a VM exit on normal hits. |
+| **Privileged / Sensitive Ops** | Direct access to `CR0..CR4`, `IA32_EFER`, MSRs, `IN`/`OUT`, `HLT`, `LGDT`/`LIDT`, and `VMXON`/`VMXOFF` or `SVM` controls. | Sensitive instructions or configured MSR/port/CR accesses trigger a **VM exit** back into root mode so the hypervisor can emulate or policy-check them. |
+| **Interrupts & Events** | Receives hardware interrupts, NMIs, and exceptions; can inject virtual interrupts/events or use posted interrupts / event channels into guests. | Receives virtualized interrupts/events; hypervisor state and guest state are swapped on VM entry / VM exit. |
+
+* **How this relates to Xen 4.22.1 & your boot chain:** Your `stage01..stage03` -> `kmain` sequence brings an x86_64 core into 64-bit mode (`Long Mode`). A bare-metal hypervisor runs in **root mode** (`Ring 0`), whereas a guest OS/unikernel runs in **non-root mode** (`Ring 0` guest) and communicates with the hypervisor via hypercalls, shared memory rings, and event channels.
+
+---
+
+### 3. Recommended Fixed-Point Formats for Your SNN, Plasticity, Entropy & Fuzzy Engine
+
+Keeping everything in integer/fixed-point arithmetic avoids FPU/SSE setup in early freestanding C90 code while matching each signal's range and update rate:
+
+| Subsystem / Variable | Recommended Format | Typical Scale / Range | Why This Format Fits |
+| :--- | :--- | :--- | :--- |
+| **Membrane potential & leak** (`V_mem`, threshold, leak) | **Q8.8** (in `long` for safe headroom) or **Q16.16** | Scale `256` (`Q8.8`) or `65536` (`Q16.16`) | `Q8.8` is compact for small 16-neuron networks; `Q16.16` prevents rounding drift during repeated exponential/multiplicative leak decay over many ticks. |
+| **Synaptic weights** (`w[post][pre]`, `STPD` + `Hebbian` `Δw`) | **Q16.16** (or **Q8.8** for small static prototypes) | Clamped to bounds (e.g., `[-0.5, +1.5]` in scaled units) | Small `STPD` (`LTP`/`LTD`) and `Hebbian` learning steps accumulate gradually; `Q16.16` preserves fine incremental weight changes without stair-stepping. |
+| **Shannon entropy score** (`H` across spike distribution) | **Q8.8** | Normalized `[0..256]` (`0.00` to `1.00`) | Entropy is bounded on `[0, 1]`; `256` (`0x0100`) maps cleanly to `0..100%` and compares directly against `LOW` / `MEDIUM` / `HIGH` thresholds. |
+| **Fuzzy memberships & Mamdani rule strengths** (`μ_LOW`, `μ_MED`, `μ_HIGH`, `MIN`/`MAX`) | **Q8.8** | Clamped `[0..256]` (`0.0` to `1.0`) | Triangular/trapezoidal memberships and `min`/`max` implication/aggregation stay naturally inside `[0, 1]`; `Q8.8` gives ~`0.004` resolution with fast integer `min`/`max`. |
+| **Mamdani defuzzified output gains** (drive gain, plasticity gain) | **Q8.8** or **Q16.16** | Around `1.0x` (`256` in Q8.8, `65536` in Q16.16) | Multiplies input currents or learning rates; `Q16.16` reduces rounding error when scaling small `Δw` increments. |
+
+``` 
+
+---
+
+```text
+
 In your cognitive spiking and fuzzy-inference code, **"Q8.8"** (often written casually as `q.8`), **"Q16.16"** (`q16`), and **"Q32.32"** (`q32`) refer to **fixed-point binary representations** (`Qm.n` = `m` integer bits + `n` fractional bits). They are distinct from x86_64 **register/operand widths** (`8-bit`, `16-bit`, `32-bit`, `64-bit`), though choosing a Q format determines how wide your C types and arithmetic instructions must be.
 
 ---
