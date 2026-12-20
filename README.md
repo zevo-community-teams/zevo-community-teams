@@ -2,6 +2,14 @@
 
 ---
 
+#### Davada Zaita Beni Elohim and Special Bob Cat 
+
+---
+
+<img width="832" height="448" alt="lDErF6bb" src="https://github.com/user-attachments/assets/285925fe-87c0-4eaa-9ec6-76ba9e67ba5b" />
+
+---
+
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
