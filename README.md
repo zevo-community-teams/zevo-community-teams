@@ -18,12 +18,12 @@
 
 ---
 
-#### Zevo Bizu: References Books
+## Zevo Bizu: References Books
+
+<h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Spiking Research (SNN + STDP + Hebbian Learning) </h3>
 
 ---
-
-<h3>Artificial Intelligence Using C - Herbert Schildt</h3>
-
+---
 ---
 
 ## Zevo Bizu: Zevo Spiking Gnu OS Support Legacy BIOS x86_64-Bits (also called PC/AT or CSM mode) boot components not are removed from these releases.
