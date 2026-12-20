@@ -42,7 +42,7 @@
 
 ---
 
-## Zevo Jab: Legacy BIOS boot support removal from future Windows releases
+### Zevo Jab: Legacy BIOS boot support removal from future Windows releases
 
 <h3>
 
