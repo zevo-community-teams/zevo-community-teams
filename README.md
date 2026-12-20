@@ -2,6 +2,10 @@
 
 ---
 
+<img width="640" height="476" alt="boot_uefi_bios_mode" src="https://github.com/user-attachments/assets/b3055292-8449-46f3-b1c8-b036bd1de2f5" />
+
+---
+
 <h3> Reference: https://github.com/zevo-community-teams/zevo_csrtos_bootchaim </h3>
 
 ---
