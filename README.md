@@ -26,6 +26,34 @@
 
 ---
 
+## Zevo Bizu: Zevo Spiking Gnu OS Support Legacy BIOS x86_64-Bits (also called PC/AT or CSM mode) boot components not are removed from these releases.
+
+---
+
+<img width="640" height="476" alt="boot_uefi_bios_mode" src="https://github.com/user-attachments/assets/b3055292-8449-46f3-b1c8-b036bd1de2f5" />
+
+---
+
+<h3> Reference: https://docs.oracle.com/cd/E41033_01/html/E48333/z40008cf1409006.html </h3>
+
+---
+
+<h3> Reference: https://github.com/zevo-community-teams/zevo_csrtos_bootchaim </h3>
+
+---
+
+## Zevo Jab: Legacy BIOS boot support removal from future Windows releases
+
+<h3>
+
+Starting with the next version of Windows 11 and Windows Server, Windows supports only devices and virtual machines (VMs) that start up using UEFI firmware. The Legacy BIOS (also called PC/AT or CSM mode) boot components are removed from these releases. Devices and VMs that start up using Legacy BIOS, including Hyper-V Generation 1 VMs, cannot install or upgrade to these releases.
+
+Reference: https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases
+
+</h3>
+
+---
+
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
