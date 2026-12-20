@@ -10,6 +10,14 @@
 
 ---
 
+### Portuguese Israeli Boba Cat Girl 
+
+---
+
+<img width="832" height="448" alt="EpDYMMkb" src="https://github.com/user-attachments/assets/d6ea7b9c-e4fd-4976-9914-753eb168dcfd" />
+
+---
+
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
