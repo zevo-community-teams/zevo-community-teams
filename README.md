@@ -18,6 +18,14 @@
 
 ---
 
+### Boba Root Vehicle from the big-hat crowd
+
+---
+
+<img width="832" height="448" alt="-3-avIfU" src="https://github.com/user-attachments/assets/7cabf6d7-32ef-4db9-8cf6-d9ab725f43a0" />
+
+---
+
 #### D programming language is equivalent ANSI C89/90 Freestanding extended In-line Assembly
 
 ---
