@@ -20,7 +20,7 @@
 
 ## Zevo Bizu: References Books
 
-<h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Zevo Spiking Research (SNN + STDP + Hebbian Learning within synaptic nodes and synaptic edges for calculation synaptic edge-weights using matrix 2⁸= 256 as [8][256] on Multidimensional Cartesian Plane System Render on Real Time 5 Axis on default 2D VGA message within x,y because standard VGA is a 2D raster signal (x column, y row, RGB color, and HSYNC/VSYNC) and serial log I/O) </h3>
+<h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Zevo Spiking Research (SNN + STDP + Hebbian Learning within synaptic nodes and synaptic edges for calculation synaptic edge-weights using matrix 2⁸= 256 as [8][256] on Multidimensional Cartesian Plane System Render on Real Time 5 Axis on default 2D VGA message within x,y because standard VGA is a 2D raster signal (x column, y row, RGB color, and HSYNC/VSYNC) and serial log I/O), using exclusive Posix Multi-thread within Pthreads, very important using static pure function wrappers within external library as OpenCL using GPGPU, only in user application running as service on operation system x86_64 architecture. </h3>
 
 ---
 
