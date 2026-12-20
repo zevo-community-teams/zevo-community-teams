@@ -10,7 +10,7 @@
 
 ---
 
-### Portuguese Israeli Boba Cat Girl 
+### Boba Cat Girl is Israeli beauty of Portuguese descent
 
 ---
 
