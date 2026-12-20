@@ -1,3 +1,15 @@
+## Zevo Jab: Legacy BIOS boot support removal from future Windows releases
+
+<h3>
+
+Starting with the next version of Windows 11 and Windows Server, Windows supports only devices and virtual machines (VMs) that start up using UEFI firmware. The Legacy BIOS (also called PC/AT or CSM mode) boot components are removed from these releases. Devices and VMs that start up using Legacy BIOS, including Hyper-V Generation 1 VMs, cannot install or upgrade to these releases.
+
+Reference: https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases
+
+</h3>
+
+---
+
 <img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
 ---
