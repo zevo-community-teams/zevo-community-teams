@@ -36,7 +36,7 @@
 
 ---
 
-<h3>On x86_64, notation like q.8 and q.16. and q.32 and q.64 x86_64 Architecture</h3>
+<h3>On x86_64, notation like q.8 and q.16. and q.32 and q.64 in x86_64 Architecture</h3>
 
 ---
 
