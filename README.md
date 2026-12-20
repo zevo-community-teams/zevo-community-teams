@@ -20,7 +20,7 @@
 
 ## Zevo Bizu: References Books
 
-<h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Spiking Research (SNN + STDP + Hebbian Learning) </h3>
+<h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Zevo Spiking Research (SNN + STDP + Hebbian Learning) </h3>
 
 ---
 ---
