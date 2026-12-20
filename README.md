@@ -10,7 +10,7 @@
 
 ---
 
-### Zevo Spiking Europe Vehicle Version
+### Zevo Spiking Europe Vehicle Prototype Version
 
 ---
 
