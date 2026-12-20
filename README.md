@@ -2,7 +2,7 @@
 
 ---
 
-#### Davada Zaita Beni Elohim and Special Bob Cat 
+#### Davada Zaita Beni Elohim and Bob Root Cat 
 
 ---
 
