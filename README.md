@@ -14,9 +14,13 @@
 
 ---
 
-## My Firsts Electronics Games Development on Evo Neptune in D
+### My Firsts Electronics Games Development on Evo Neptune in D within 14 Years Old
+
+---
 
 <img width="832" height="448" alt="sega" src="https://github.com/user-attachments/assets/ef2535b7-dfdf-4d56-b265-c5d538382cda" />
+
+---
 
 ## Evo Neptune AI 5A in 64 Bits Blue Ray in D Programming Language
 
