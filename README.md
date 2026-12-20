@@ -18,6 +18,14 @@
 
 ---
 
+#### Zevo Bizu: References Books
+
+---
+
+<h3>Artificial Intelligence Using C - Herbert Schildt</h3>
+
+---
+
 ## Zevo Bizu: Zevo Spiking Gnu OS Support Legacy BIOS x86_64-Bits (also called PC/AT or CSM mode) boot components not are removed from these releases.
 
 ---
@@ -43,14 +51,6 @@ Starting with the next version of Windows 11 and Windows Server, Windows support
 Reference: https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases
 
 </h3>
-
----
-
-#### Zevo Bizu: References Books
-
----
-
-<h3>Artificial Intelligence Using C - Herbert Schildt</h3>
 
 ---
 
