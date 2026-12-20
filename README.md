@@ -2,6 +2,10 @@
 
 ---
 
+<h3> Reference: https://github.com/zevo-community-teams/zevo_csrtos_bootchaim </h3>
+
+---
+
 ## Zevo Jab: Legacy BIOS boot support removal from future Windows releases
 
 <h3>
