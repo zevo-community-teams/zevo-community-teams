@@ -1,4 +1,4 @@
-## Zevo Bizu: Zevo Spiking Gnu OS Support Legacy BIOS (also called PC/AT or CSM mode) boot components not are removed from these releases.
+## Zevo Bizu: Zevo Spiking Gnu OS Support Legacy BIOS x86_64-Bits (also called PC/AT or CSM mode) boot components not are removed from these releases.
 
 ---
 
