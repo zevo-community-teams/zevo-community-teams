@@ -23,6 +23,12 @@
 <h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Zevo Spiking Research (SNN + STDP + Hebbian Learning) </h3>
 
 ---
+
+## Zevo GNU cognitive spiking hypervisor system from scratch for Legacy Bios
+
+<h3>Zevo GNU Bootchain stages within entry point kmain on kmain.c within headers and sources for building professional production cognitive spiking (SNN + STPD + Hebbian Learning) hypervisor system from scratch within FSM control anchored fuzzy logic within deterministic shannon entropy rules within low and medium and high entropy adopting non deterministic mandani inference available neural facts + spiking (SNN + STPD + Hebbian Learning) and anchored on KVM kernel source</h3>
+
+---
 ---
 ---
 
