@@ -36,6 +36,47 @@
 
 ---
 
+<h3>On x86_64, notation like q.8 and q.16. and q.32 and q.64 x86_64 Architecture</h3>
+
+---
+
+```text
+
+On **x86_64**, notation like `q.8`, `q.16`, `q.32`, and `q.64` usually comes up in one of two ways:
+1. **Fixed-point fractional bit widths (`Q<int>.<frac>`, e.g., `Q8.8`, `Q16.16`, `Q32.32`)**—where the number after the dot specifies fractional bits scaled by $2^n$.
+2. **Data/operand widths (`8-bit`, `16-bit`, `32-bit`, `64-bit`)**—written with a dot as shorthand for byte/word/doubleword/quadword or fixed-point formats in kernel notes (`q.8` = 8-bit/Q8, `q.16` = 16-bit/Q16, `q.32` = 32-bit/Q32, `q.64` = 64-bit/Q64).
+
+On **x86_64**, `long` is 64-bit (LP64 on Linux/SysV ABI), `int` is 32-bit, `short` is 16-bit, and `char` is 8-bit. Wide `Q32.32` (64-bit) or `Q64`-scale accumulators easily overflow during multiplication if you multiply two scaled values without shifting or using a wider intermediate (`__int128` where available, or splitting into high/low parts in strict ANSI C89/90).
+
+---
+
+### 1. Format & Width Behavior on x86_64
+
+* **`q.8` / `Q8.8` (8-bit unit / 16-bit Q8.8 with scale $256$):** Compact and fast, fits in a single byte (`8-bit`) or 16-bit register/halfword (`Q8.8`), but saturates quickly when summing across multiple inputs or neurons.
+* **`q.16` / `Q16.16` (16-bit unit / 32-bit Q16.16 with scale $65{,}536$):** Good balance of range and precision for control loops, gains, and weights; `a * b` produces a 64-bit product on x86_64 before shifting right by `16`.
+* **`q.32` / `Q32.32` (32-bit unit / 64-bit Q32.32 with scale $2^{32}$):** High range and fine resolution, but multiplying two `Q32.32` values needs a 128-bit intermediate or explicit high/low decomposition so upper bits are not lost.
+* **`q.64` (64-bit quadword / 64-bit value):** Matches native x86_64 general-purpose registers (`RAX..R15`), pointers, and `unsigned long` (`8` bytes). If used as a fixed-point scale or 64-bit accumulator, you cannot shift left by `64` inside a 64-bit integer—use `Q32.32` or a 128-bit/multi-word representation instead.
+
+---
+
+### 2. Bare-Metal Hypervisor vs. Virtualized OS on x86_64
+
+| Aspect | Bare-Metal Hypervisor (Host / Ring-0 / Root Mode) | Virtualized OS (Guest / Non-Root / DomU or VM) |
+| :--- | :--- | :--- |
+| **Hardware & Registers** | Directly programs `CR0`, `CR3`, `CR4`, `IA32_EFER`, GDT/IDT, APIC/IOMMU, and VMX/SVM (`VMCS`/`VMCB`). | Sees virtualized/shadowed control registers, guest physical addresses (`GPA` -> hypervisor `HPA` via EPT/NPT/stage-2 tables), and hypercalls. |
+| **Execution & Preemption** | Runs directly on physical cores; only preempted by hardware interrupts, NMIs, MCIs, or its own scheduler. | Can be preempted at any instruction when the hypervisor deschedules the vCPU or injects virtual interrupts/events. |
+| **FPU / SIMD State** | Must explicitly enable and save/restore x87/SSE/AVX/XSAVE state; early boot/hypervisor code often avoids FP to keep context switches lean. | Hypervisor manages host vs. guest FPU/SIMD state across VM exits; guest OS manages thread FPU state, though fixed-point still avoids FP state overhead. |
+| **Memory & Coherency** | Owns physical RAM layout and MMIO; must guard DMA/MMIO/shared structures with `volatile` and barriers (`mfence`/`lfence`/`sfence` or `dmb`-style ordering). | Shares memory/rings (such as Xen shared pages/grant tables/event channels) with the hypervisor; strict ordering and bounds checks prevent hypercall/ring races. |
+
+---
+
+### 3. Practical Takeaway for Your Kernel
+
+For a **bare-metal hypervisor or early kernel core** on x86_64, keep hot inner loops (`SNN`, `STPD`, `Hebbian`, entropy/fuzzy evaluation) on **integer/fixed-point math** (`Q8.8` for bounded weights/scores, `Q16.16` or `Q32.32` in 64-bit `long` accumulators where needed) so execution stays deterministic without enabling FPU/SIMD early. When running as a **virtualized guest OS**, keep the exact same fixed-point math for determinism, and add `volatile` / barrier discipline around any hypervisor-shared memory or event rings.
+
+``` 
+---
+
 ```text
 
 In your cognitive spiking and fuzzy-inference code, **"Q8.8"** (often written casually as `q.8`), **"Q16.16"** (`q16`), and **"Q32.32"** (`q32`) refer to **fixed-point binary representations** (`Qm.n` = `m` integer bits + `n` fractional bits). They are distinct from x86_64 **register/operand widths** (`8-bit`, `16-bit`, `32-bit`, `64-bit`), though choosing a Q format determines how wide your C types and arithmetic instructions must be.
