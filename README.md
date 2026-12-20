@@ -10,14 +10,6 @@
 
 ---
 
-### Boba cat girl is portuguese beauty descent from the big-hat crowd
-
----
-
-<img width="832" height="448" alt="EpDYMMkb" src="https://github.com/user-attachments/assets/d6ea7b9c-e4fd-4976-9914-753eb168dcfd" />
-
----
-
 ### Boba Root Cat Portuguese Vehicle from the big-hat crowd
 
 ---
