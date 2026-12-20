@@ -18,9 +18,9 @@
 
 ---
 
-## Zevo Bizu: References Books
+## Zevo Bizu: Zevo Spiking GNU Research - References Books
 
-<h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Zevo Spiking Research (SNN + STDP + Hebbian Learning within synaptic nodes and synaptic edges for calculation synaptic edge-weights using matrix 2⁸= 256 as [8][256] on Multidimensional Cartesian Plane System Render on Real Time within Zero Space within 5 Axis and 256 dimensions per Axis, Render Kernel Core Runtime in 2D VGA message within x,y because standard VGA is a 2D raster signal (x column, y row, RGB color, and HSYNC/VSYNC) and serial log I/O), using exclusive Posix Multi-thread within Pthreads, very important using static pure function wrappers within external library as OpenCL using GPGPU, only in user application running as service on Spiking Cognitive GNU Operation System x86_64 Architecture. </h3>
+<h3>C The Complete Reference - Herbert Schildt | Artificial Intelligence Using C - Herbert Schildt | Compiler Design In C - Allen I. Holub | Expert Systems - Principles and Programming - Giarranto & Riley and Zevo Spiking GNU Research (SNN + STDP + Hebbian Learning within synaptic nodes and synaptic edges for calculation synaptic edge-weights using matrix 2⁸= 256 as [8][256] on Multidimensional Cartesian Plane System Render on Real Time within Zero Space within 5 Axis and 256 dimensions per Axis, Render Kernel Core Runtime in 2D VGA message within x,y because standard VGA is a 2D raster signal (x column, y row, RGB color, and HSYNC/VSYNC) and serial log I/O), using exclusive Posix Multi-thread within Pthreads, very important using static pure function wrappers within external library as OpenCL using GPGPU, only in user application running as service on Spiking Cognitive GNU Operation System x86_64 Architecture. </h3>
 
 ---
 
@@ -32,7 +32,7 @@
 
 ---
 
-<h3>Zevo GNU Bootchain stages within entry point kmain on kmain.c within headers and sources for building professional production cognitive spiking (SNN + STPD + Hebbian Learning) hypervisor system from scratch within FSM control anchored fuzzy logic within deterministic shannon entropy rules within low and medium and high entropy adopting non deterministic mandani inference available neural facts + spiking (SNN + STPD + Hebbian Learning) and anchored on QEMU/KVM kernel source.</h3>
+<h3>Zevo GNU Bootchain stages within entry point kmain on kmain.c within headers and sources for building professional production spiking cognitive (SNN + STPD + Hebbian Learning) hypervisor system from scratch within FSM control anchored fuzzy logic within deterministic shannon entropy rules within low and medium and high entropy adopting non deterministic mandani inference available neural facts + spiking (SNN + STPD + Hebbian Learning) and anchored on QEMU/KVM kernel source.</h3>
 
 ---
 
