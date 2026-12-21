@@ -1,4 +1,4 @@
-#### This project is protected by international copyright laws, in accordance with the ISO-690:2021 standard and the GNU License. The Collaborative modification is freely permitted; however, cloning or forking the source code within written authorization from those responsible for the Zevo Spiking GNU projects is prohibited.
+### This project is protected by international copyright laws, in compliance with the ISO-690:2021 standard and the GNU License. Collaborative modification is freely permitted; however, cloning or creating forks of the source code is internationally prohibited without written authorization from those responsible for the Zevo Spiking GNU projects.
 
 ---
 
