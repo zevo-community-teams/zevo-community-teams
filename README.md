@@ -1,3 +1,7 @@
+### First step toward DevSecOps Ethical Hacker: Try to fuck yourself over computer.
+
+---
+
 ### Zevo JAB: The kernel KOKO produces this is a Shit Boot.
 
 <img width="1366" height="741" alt="23" src="https://github.com/user-attachments/assets/1eb9669b-66b5-4a91-a39d-44c5b9054f92" />
