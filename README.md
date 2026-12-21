@@ -1,3 +1,7 @@
+### The KOKO kernel produces this Shit.
+
+---
+
 ### This is a boot UEFI of a Fedora 45 (7.3.9-300.fc45.x86_64) kernel and initramfs inside QEMU (i440FX + PIIX) with rd.break on the kernel command line, captured via the serial console (ttyS0).
 
 ```text
