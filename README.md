@@ -1,3 +1,7 @@
+#### This project is protected by international copyright laws, in accordance with the ISO-690:2021 standard and the GNU License. The Collaborative modification is freely permitted; however, cloning or forking the source code within written authorization from those responsible for the Zevo Spiking GNU projects is prohibited.
+
+---
+
 <img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
 ---
