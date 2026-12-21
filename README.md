@@ -1,4 +1,4 @@
-#### Zevo JAB: The Ethical Hacker in DevSecOps:
+### Zevo JAB: The Ethical Hacker in DevSecOps:
 
 ---
 
