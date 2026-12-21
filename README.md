@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/fc752274-54bc-4497-a6ab-9d8c8284cedc
 
 ---
 
-### This is a boot UEFI of a Fedora 45 (7.3.9-300.fc45.x86_64) kernel and initramfs inside QEMU (i440FX + PIIX) with rd.break on the kernel command line, captured via the serial console (ttyS0).
+### This is a Dmesg Boot UEFI of a Fedora 45 (7.3.9-300.fc45.x86_64) kernel and initramfs inside QEMU (i440FX + PIIX) with rd.break on the kernel command line, captured via the serial console (ttyS0).
 
 ```text
 
