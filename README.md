@@ -1,4 +1,4 @@
-##### Zevo JAB: The first step toward becoming an ethical hacker in DevSecOps: try to screw yourself over via your computer.
+##### Zevo JAB: Ethical Hacker in DevSecOps: Try to screw yourself over via your computer.
 
 ---
 
