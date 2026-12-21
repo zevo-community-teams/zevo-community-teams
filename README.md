@@ -1,4 +1,8 @@
-#### Zevo JAB: The Ethical Hacker in DevSecOps: Try to screw yourself over via your computer.
+#### Zevo JAB: The Ethical Hacker in DevSecOps:
+
+---
+
+<h3>Try messing up your own computer first; with authorization, go ahead and mess up other people's computers too.</h3>
 
 ---
 
