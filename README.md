@@ -6,8 +6,25 @@ https://github.com/user-attachments/assets/fc752274-54bc-4497-a6ab-9d8c8284cedc
 
 ### This is a Dmesg Boot UEFI of a Fedora 45 (7.3.9-300.fc45.x86_64) kernel and initramfs inside QEMU (i440FX + PIIX) with rd.break on the kernel command line, captured via the serial console (ttyS0).
 
-```text
+---
 
+<h3>
+
+qemu-system-x86_64 \
+-kernel vmlinuz/vmlinuz-7.3.9-300.fc45.x86_64 \
+-initrd initramfs/initramfs-7.3.9-300.fc45.x86_64.img  \
+-m 2048 \
+-serial stdio \
+-display gtk,zoom-to-fit=on \
+-netdev user,id=net0 \
+-device virtio-net-pci,netdev=net0 \
+-append "console=ttyS0 rd.break"
+
+</h3>
+
+---
+
+```text
 evolutia@fedora:~/Documents/fedora-43$ qemu-system-x86_64 -kernel vmlinuz/vmlinuz-7.3.9-300.fc45.x86_64 -initrd initramfs/initramfs-7.3.9-300.fc45.x86_64.img  -m 2048 -serial stdio -display gtk,zoom-to-fit=on -netdev user,id=net0 -device virtio-net-pci,netdev=net0 -append "console=ttyS0 rd.break"
 [    0.000000] Linux version 7.3.9-300.fc45.x86_64 (mockbuild@a64bea9368b84bfaa8ec39b2982e1740) (gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3), GNU ld version 2.47.20260726) #1 SMP PREEMPT_DYNAMIC Mon Dec 14 15:21:30 UTC 2026
 [    0.000000] Command line: console=ttyS0 rd.break
