@@ -1,5 +1,9 @@
 ### Zevo JAB: The kernel KOKO produces this is a Shit Boot.
 
+<img width="1366" height="741" alt="23" src="https://github.com/user-attachments/assets/1eb9669b-66b5-4a91-a39d-44c5b9054f92" />
+
+---
+
 https://github.com/user-attachments/assets/fc752274-54bc-4497-a6ab-9d8c8284cedc
 
 ---
