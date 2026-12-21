@@ -1,4 +1,4 @@
-### The KOKO kernel produces this Shit.
+### Zevo JAB: The kernel KOKO produces this is a Shit.
 
 ---
 
