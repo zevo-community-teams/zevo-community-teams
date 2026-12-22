@@ -1,3 +1,7 @@
+<img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
+
+---
+
 ###  "Coming Soon" - The One - Matrix Guardians - European Movies Entertainment
 
 ---
@@ -26,10 +30,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
----
-
-<img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
 ---
 
