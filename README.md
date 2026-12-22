@@ -1,3 +1,7 @@
+<img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
+
+---
+
 ### Zevo Jab: Unified Bootchain GNU Sea Bios and GNU EFI Bios
 
 <img width="832" height="448" alt="82naOfz2" src="https://github.com/user-attachments/assets/99d81a75-6ecc-49da-9bb4-8e61b8b8eb98" />
@@ -13,10 +17,6 @@ https://github.com/user-attachments/assets/72f88f31-3880-46f0-96fd-82ac7c178029
 ---
 
 https://github.com/user-attachments/assets/ceaa0822-4c2c-4ff2-996c-9e3e30be698b
-
----
-
-<img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
 ---
 
