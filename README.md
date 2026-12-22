@@ -33,7 +33,7 @@ Here are some ideas to get you started:
 
 ---
 
-##### Coming Soon: The Galaxy Television on The 28 Channel on The Parabolic Satellite Antenna System  
+##### Coming Soon: The Galaxy Television on The 28 Channel on The Parabolic Antenna Satellite System  
 
 ---
 
