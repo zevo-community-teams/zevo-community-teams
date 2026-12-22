@@ -1,14 +1,14 @@
-#### The One - Matrix Guardians - European Movies Entertainment -  "Coming Soon" 
+### The One - Matrix Guardians - European Movies Entertainment -  "Coming Soon" 
 
 ---
 
-#### Dr. Root Davidson
+### Dr. Root Davidson
 
 <img width="832" height="448" alt="nPveuiI_" src="https://github.com/user-attachments/assets/6631793a-027c-4f00-a49f-10059c7b4e7f" />
 
 ---
 
-##### Dr. Jedikiah Smith 
+### Dr. Jedikiah Smith 
 
 <img width="832" height="448" alt="f5yBxCyn" src="https://github.com/user-attachments/assets/4a94bc74-69fc-4a2d-a98a-d02d2b8f2924" />
 
