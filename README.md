@@ -2,22 +2,6 @@
 
 ---
 
-### Zevo Jab: Unified Bootchain GNU Sea Bios and GNU EFI Bios
-
----
-
-https://github.com/user-attachments/assets/9a6ce6de-88c0-4326-b078-b9b8b66f273f
-
----
-
-https://github.com/user-attachments/assets/72f88f31-3880-46f0-96fd-82ac7c178029
-
----
-
-https://github.com/user-attachments/assets/ceaa0822-4c2c-4ff2-996c-9e3e30be698b
-
----
-
 ###  "Coming Soon" - The One - Matrix Guardians - European Movies Entertainment™
 
 ---
@@ -46,6 +30,8 @@ https://github.com/user-attachments/assets/ceaa0822-4c2c-4ff2-996c-9e3e30be698b
 
 <img width="832" height="448" alt="f5yBxCyn" src="https://github.com/user-attachments/assets/4a94bc74-69fc-4a2d-a98a-d02d2b8f2924" />
 
+---
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -62,12 +48,21 @@ Here are some ideas to get you started:
 -->
 
 ---
+---
 
-##### Coming Soon: The Galaxy Television on The 28 Channel on The Parabolic Antenna Satellite System  
+### Zevo Jab: Unified Bootchain GNU Sea Bios and GNU EFI Bios
 
 ---
 
-<img width="1280" height="720" alt="maxresdefault" src="https://github.com/user-attachments/assets/1b925988-2427-4f8f-bf15-55ae4d2edd2a" />
+https://github.com/user-attachments/assets/9a6ce6de-88c0-4326-b078-b9b8b66f273f
+
+---
+
+https://github.com/user-attachments/assets/72f88f31-3880-46f0-96fd-82ac7c178029
+
+---
+
+https://github.com/user-attachments/assets/ceaa0822-4c2c-4ff2-996c-9e3e30be698b
 
 ---
 
