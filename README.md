@@ -4,8 +4,6 @@
 
 ### Zevo Jab: Unified Bootchain GNU Sea Bios and GNU EFI Bios
 
-<img width="832" height="448" alt="82naOfz2" src="https://github.com/user-attachments/assets/99d81a75-6ecc-49da-9bb4-8e61b8b8eb98" />
-
 ---
 
 https://github.com/user-attachments/assets/9a6ce6de-88c0-4326-b078-b9b8b66f273f
@@ -27,6 +25,14 @@ https://github.com/user-attachments/assets/ceaa0822-4c2c-4ff2-996c-9e3e30be698b
 ### Dr. Root Davidson - The Universe Guardians
 
 <img width="832" height="448" alt="nPveuiI_" src="https://github.com/user-attachments/assets/6631793a-027c-4f00-a49f-10059c7b4e7f" />
+
+---
+
+### Dr. David Banner - The Universe Guardians
+
+---
+
+<img width="832" height="448" alt="82naOfz2" src="https://github.com/user-attachments/assets/99d81a75-6ecc-49da-9bb4-8e61b8b8eb98" />
 
 ---
 
