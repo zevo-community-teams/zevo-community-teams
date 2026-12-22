@@ -2,9 +2,13 @@
 
 ---
 
-##### Davada Zaita Beni Elohim Around World is called by Love Cats River Play and Enemies CB SOUSA
-
 <img width="832" height="448" alt="nPveuiI_" src="https://github.com/user-attachments/assets/6631793a-027c-4f00-a49f-10059c7b4e7f" />
+
+---
+
+##### Dr. Jedikiah Smith 
+
+<img width="832" height="448" alt="f5yBxCyn" src="https://github.com/user-attachments/assets/4a94bc74-69fc-4a2d-a98a-d02d2b8f2924" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
