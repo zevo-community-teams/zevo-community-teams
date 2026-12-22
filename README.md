@@ -1,4 +1,4 @@
-##### Europe News Today - The Satellite Parabolic Antenna Channel 28 Coming Soon 
+##### Europe News Today - The Satellite Parabolic Antenna - Galaxy Television Open Channel 28 Coming Soon 
 
 ##### The Davada Zaita Beni Elohim in Europe Filmed The One - Matrix Guardians - Called by Enemies CB SOUSA
 
