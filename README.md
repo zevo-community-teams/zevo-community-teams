@@ -27,7 +27,7 @@ Here are some ideas to get you started:
 
 ---
 
-##### Europe News Today - Coming Soon: The Galaxy Television Channel 26 on The Parabolic Satellite Antenna System  
+##### Europe News Today - Coming Soon: The Galaxy Television Channel 28 on The Parabolic Satellite Antenna System  
 
 ---
 
