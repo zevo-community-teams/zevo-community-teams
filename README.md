@@ -6,10 +6,6 @@
 
 ---
 
-<img width="832" height="448" alt="EChRZ5Bv" src="https://github.com/user-attachments/assets/70ba6eff-f1c7-4d41-b150-9b7b0bc2d0b7" />
-
----
-
 ### This Zevo Spiking GNU Opensource Projects is protected by international copyright laws, in compliance with the ISO-690:2021 standard and the GNU License. The collaborative opensource project is complete freely international permitted modification and replication mirror and citation; however, cloning or creating forks of the opensource project is internationally prohibited without written authorization from those responsible for the Zevo Spiking GNU Opensource Projects.
 
 ---
