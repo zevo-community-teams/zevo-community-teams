@@ -4,18 +4,8 @@
 
 ---
 
-### This Zevo Spiking GNU Opensource Projects is protected by international copyright laws, in compliance with the ISO-690:2021 standard and the GNU License. The collaborative opensource project is complete freely international permitted modification and replication mirror and citation; however, cloning or creating forks of the opensource project is internationally prohibited without written authorization from those responsible for the Zevo Spiking GNU Opensource Projects.
-
----
-
 <img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
-
-### Zevo Spiking Europe Vehicle Prototype Version
-
----
-
-<img width="832" height="448" alt="-3-avIfU" src="https://github.com/user-attachments/assets/7cabf6d7-32ef-4db9-8cf6-d9ab725f43a0" />
 
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -31,6 +21,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+---
+
+### This Zevo Spiking GNU Opensource Projects is protected by international copyright laws, in compliance with the ISO-690:2021 standard and the GNU License. The collaborative opensource project is complete freely international permitted modification and replication mirror and citation; however, cloning or creating forks of the opensource project is internationally prohibited without written authorization from those responsible for the Zevo Spiking GNU Opensource Projects.
 
 ---
 
