@@ -16,7 +16,7 @@
 
 ---
 
-<h3>Where one sees green, it is a mere contradiction.</h3>
+<h3>Where green is seen, it is merely a contradiction, intended to conceal the color red...</h3>
 
 ---
 
