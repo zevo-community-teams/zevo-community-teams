@@ -17,15 +17,17 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+---
+
+<img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
+
+---
+
 ##### Europe News Today - Coming Soon: The Galaxy Television on The 28 Open Channel - The Parabolic Satellite Antenna
 
 ---
 
 <img width="1280" height="720" alt="maxresdefault" src="https://github.com/user-attachments/assets/1b925988-2427-4f8f-bf15-55ae4d2edd2a" />
-
----
-
-<img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
 ---
 
