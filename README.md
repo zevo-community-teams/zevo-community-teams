@@ -14,6 +14,12 @@
 
 ### Agent Jedikiah Smith - The Matrix Guardians
 
+---
+
+<h3>Where one sees green, it is a mere contradiction.</h3>
+
+---
+
 <img width="832" height="448" alt="f5yBxCyn" src="https://github.com/user-attachments/assets/4a94bc74-69fc-4a2d-a98a-d02d2b8f2924" />
 
 <!--
