@@ -6,27 +6,37 @@
 
 ---
 
+<img width="832" height="448" alt="EChRZ5Bv" src="https://github.com/user-attachments/assets/70ba6eff-f1c7-4d41-b150-9b7b0bc2d0b7" />
+
+---
+
 ### This Zevo Spiking GNU Opensource Projects is protected by international copyright laws, in compliance with the ISO-690:2021 standard and the GNU License. The collaborative opensource project is complete freely international permitted modification and replication mirror and citation; however, cloning or creating forks of the opensource project is internationally prohibited without written authorization from those responsible for the Zevo Spiking GNU Opensource Projects.
 
 ---
 
 <img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
 
----
-
-#### Davada Zaita Beni Elohim and Bob Root Black Cat 
-
----
-
-<img width="832" height="448" alt="lDErF6bb" src="https://github.com/user-attachments/assets/285925fe-87c0-4eaa-9ec6-76ba9e67ba5b" />
-
----
 
 ### Zevo Spiking Europe Vehicle Prototype Version
 
 ---
 
 <img width="832" height="448" alt="-3-avIfU" src="https://github.com/user-attachments/assets/7cabf6d7-32ef-4db9-8cf6-d9ab725f43a0" />
+
+<!--
+**zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
 
 ---
 
@@ -249,21 +259,7 @@ Reference: https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12
 
 <img width="832" height="448" alt="MyZjbEuY" src="https://github.com/user-attachments/assets/59ee7739-8809-41d8-bfb2-4b250778ad15" />
 
-<!--
-**zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+---
 ---
 ---
 
