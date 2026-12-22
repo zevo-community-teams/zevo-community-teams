@@ -1,10 +1,14 @@
 ### Zevo Jab: Unified Bootchain GNU Sea Bios and GNU EFI
 
-https://github.com/user-attachments/assets/ceaa0822-4c2c-4ff2-996c-9e3e30be698b
+https://github.com/user-attachments/assets/9a6ce6de-88c0-4326-b078-b9b8b66f273f
 
 ---
 
 https://github.com/user-attachments/assets/72f88f31-3880-46f0-96fd-82ac7c178029
+
+---
+
+https://github.com/user-attachments/assets/ceaa0822-4c2c-4ff2-996c-9e3e30be698b
 
 ---
 
