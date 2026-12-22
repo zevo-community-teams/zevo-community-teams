@@ -12,7 +12,7 @@
 
 ---
 
-### Dr. Jedikiah Smith - The Dimensional Matrix Agent
+### Dr. Jedikiah Smith - The Matrix Guardians
 
 <img width="832" height="448" alt="f5yBxCyn" src="https://github.com/user-attachments/assets/4a94bc74-69fc-4a2d-a98a-d02d2b8f2924" />
 
