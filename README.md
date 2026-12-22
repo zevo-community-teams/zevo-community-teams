@@ -1,12 +1,4 @@
-### Zevo JAB: The Ethical Hacker in DevSecOps:
-
----
-
-<h3>Try messing up your own computer first; with authorization, go ahead and mess up other people's computers too.</h3>
-
----
-
-### Zevo JAB: The kernel KOKO produces this is a Shit Boot.
+### Zevo JAB: The kernel KOKO produces this is a Shit Boot powered by Toilette Tolete
 
 <img width="1366" height="741" alt="23" src="https://github.com/user-attachments/assets/1eb9669b-66b5-4a91-a39d-44c5b9054f92" />
 
