@@ -1,5 +1,7 @@
 ### The Davada Zaita Beni Elohim in The One - Matrix Guardians
 
+### Photo taken today in Europe for the lovely ladies as an end-of-year gift, during the festival of lights.
+
 <img width="832" height="448" alt="nPveuiI_" src="https://github.com/user-attachments/assets/6631793a-027c-4f00-a49f-10059c7b4e7f" />
 
 ---
