@@ -20,7 +20,7 @@
 
 ---
 
-### "Fantastic" programmer implementing fuzzy logic on a Basis 2 FPGA in VHDL
+### "Fantastic" programmer implementing fuzzy logic within VHDL on the FPGA Basis 2
 
 ---
 
