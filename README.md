@@ -20,6 +20,14 @@
 
 ---
 
+### "Fantastic" programmer implementing fuzzy logic on a Basis 2 FPGA in VHDL
+
+---
+
+<img width="600" height="371" alt="basys2-2" src="https://github.com/user-attachments/assets/9b40d7dc-b21c-4537-a74e-02d3818cac3d" />
+
+---
+
 ### Agent Jedikiah Smith - The Matrix Guardians
 
 ---
