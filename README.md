@@ -50,7 +50,7 @@ Here are some ideas to get you started:
 ---
 ---
 
-### Zevo Jab: Bootchain GNU Sea Bios and GNU EFI Bios and Gnu GRUB2
+### Zevo Jab: Bootchain GNU Sea Bios and GNU EFI Bios and GNU GRUB2 Minimal
 
 ---
 
