@@ -20,7 +20,7 @@
 
 ---
 
-### The "Fantastic" programmer implements a temperature meter within fuzzy logic in VHDL on a BASYS 2 FPGA.
+### The "Fantastic" programmer implements a temperature meter within fuzzy logic in VHDL on the FPGA Development Board BASYS 2.
 
 ---
 
