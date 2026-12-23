@@ -54,22 +54,6 @@ Here are some ideas to get you started:
 
 ---
 
-```bash
-mkdir -p iso_root/boot iso_root/EFI/BOOT && \
-cat <<'EOF' > iso_root/EFI/BOOT/grub.cfg
-set timeout=3
-set default=0
-
-menuentry "ZEVO-CSRTOS (BOOTX64.EFI)" {
-search --no-floppy --file --set=root /EFI/BOOT/BOOTX64.EFI
-chainloader /EFI/BOOT/BOOTX64.EFI
-}
-EOF
-
-```
-
----
-
 https://github.com/user-attachments/assets/cf8d2c5d-b24e-4307-a684-7dbc41b5c0bc
 
 ---
