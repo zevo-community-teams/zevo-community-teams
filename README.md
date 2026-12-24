@@ -14,6 +14,10 @@
 
 ---
 
+<img width="832" height="448" alt="EjAVI9SB" src="https://github.com/user-attachments/assets/c9469413-09a1-42df-b9a6-f7a5d9c87a8b" />
+
+---
+
 # Let’s see who the jerk is. Who’s going to get screwed over in this round?
 
 ---
