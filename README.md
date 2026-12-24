@@ -4,11 +4,11 @@
 
 ---
 
-### Long live the democracy forged by crossed weapons...
+#### Zevo Bizu: The 3D printing becomes a tool for Self Defense Weapons manufacturing
 
 ---
 
-#### Zevo Bizu: The 3D printing becomes a tool for Self Defense Weapons manufacturing
+### Long live the democracy forged by crossed weapons...
 
 ---
 
