@@ -8,6 +8,10 @@
 
 <img width="1298" height="359" alt="gionseiderone" src="https://github.com/user-attachments/assets/2133ba5f-1151-4c91-aebe-c609b7761e37" />
 
+---
+
+<img width="1298" height="359" alt="gionseidertwo" src="https://github.com/user-attachments/assets/2089d23f-135b-44a1-aabb-4ccce987bc18" />
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
