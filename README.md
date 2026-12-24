@@ -1,42 +1,8 @@
-<img width="832" height="448" alt="HdGnaCO-" src="https://github.com/user-attachments/assets/25f29e2b-900c-49f3-a914-e3d4b7995364" />
+# Evolution Techion Israeli - CEO Gion Seider Zaita 
 
 ---
 
-###  "Coming Soon" - The One - Matrix Guardians - European Movies Entertainment™
-
----
-
-### Dr. Root Davidson - The Universe Guardians
-
-<img width="832" height="448" alt="nPveuiI_" src="https://github.com/user-attachments/assets/6631793a-027c-4f00-a49f-10059c7b4e7f" />
-
----
-
-### Dr. David Banner - The Universe Guardians
-
----
-
-<img width="832" height="448" alt="82naOfz2" src="https://github.com/user-attachments/assets/99d81a75-6ecc-49da-9bb4-8e61b8b8eb98" />
-
----
-
-### The "Fantastic" programmer implements a temperature meter within fuzzy logic in VHDL on the FPGA Development Board BASYS 2.
-
----
-
-<img width="600" height="371" alt="basys2-2" src="https://github.com/user-attachments/assets/9b40d7dc-b21c-4537-a74e-02d3818cac3d" />
-
----
-
-### Agent Jedikiah Smith - The Matrix Guardians
-
----
-
-<h3>Where green is seen, it is merely a contradiction, intended to conceal the color red...</h3>
-
----
-
-<img width="832" height="448" alt="f5yBxCyn" src="https://github.com/user-attachments/assets/4a94bc74-69fc-4a2d-a98a-d02d2b8f2924" />
+<img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
 ---
 
