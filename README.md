@@ -8,6 +8,10 @@
 
 ---
 
+### The complete version printed using Evolution Wheels on Elastomeric polymer
+
+---
+
 <img width="832" height="448" alt="ZsQhXCdZ" src="https://github.com/user-attachments/assets/0c4737db-c812-4671-a99d-307979b86dcf" />
 
 ---
