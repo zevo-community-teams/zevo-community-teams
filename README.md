@@ -1,7 +1,5 @@
 # Evolutia Techion Corporation™ – מנכ"ל זיון זיידר זייטה 
 
----
-
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
 # I do not respect any agreement that has been made, as I have not entered into an agreement with anyone.
