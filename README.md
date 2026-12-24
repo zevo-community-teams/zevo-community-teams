@@ -16,6 +16,10 @@
 
 ---
 
+### Reference: https://www.cgtrader.com/3d-model-packs/m4a1-ar15-assault-rifle-modular-customizable
+
+---
+
 <img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer(3)" src="https://github.com/user-attachments/assets/bf9d621c-c469-4796-8a8c-5c6850cecf04" />
 
 ---
