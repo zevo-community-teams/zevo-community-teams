@@ -8,6 +8,10 @@
 
 ---
 
+<img width="832" height="448" alt="KJ9Nv0EZ" src="https://github.com/user-attachments/assets/d48d1147-c8e4-4ce9-8146-2cd991468017" />
+
+---
+
 # They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
 
 # I do not respect any agreement that may have been made, since I did not enter into any agreement with anyone.
