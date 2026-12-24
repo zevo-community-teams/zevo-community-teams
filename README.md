@@ -4,11 +4,15 @@
 
 ---
 
-## Zevo Bizu: How to create a professional models parts using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
+### Zevo Bizu Self Defense: How to create a professional models parts using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
 
 ---
 
 <img width="832" height="448" alt="KJ9Nv0EZ" src="https://github.com/user-attachments/assets/d48d1147-c8e4-4ce9-8146-2cd991468017" />
+
+---
+
+<img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer" src="https://github.com/user-attachments/assets/05d94fd2-37be-4073-8381-666b544b7893" />
 
 ---
 
@@ -17,11 +21,6 @@
 # I do not respect any agreement that may have been made, since I did not enter into any agreement with anyone.
 
 # Let’s see who the jerk is. Who’s going to get screwed over in this round?
-
----
----
-
-<img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer" src="https://github.com/user-attachments/assets/05d94fd2-37be-4073-8381-666b544b7893" />
 
 ---
 
