@@ -6,6 +6,8 @@
 
 ---
 
+<img width="1298" height="359" alt="gionseiderone" src="https://github.com/user-attachments/assets/2133ba5f-1151-4c91-aebe-c609b7761e37" />
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -21,7 +23,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
----
 ---
 
 ### Zevo Jab: Bootchain GNU Sea Bios and GNU EFI Bios and GNU GRUB2 Minimal
