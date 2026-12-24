@@ -2,15 +2,15 @@
 
 ---
 
+<img width="832" height="448" alt="z27Rhnwe" src="https://github.com/user-attachments/assets/2ccfd6bc-326d-4576-9802-a85f2a2da422" />
+
+---
+
 # Let’s see who the jerk is. Who’s going to get screwed over in this round?
 
 ---
 
 # They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
-
----
-
-<img width="832" height="448" alt="z27Rhnwe" src="https://github.com/user-attachments/assets/2ccfd6bc-326d-4576-9802-a85f2a2da422" />
 
 ---
 
