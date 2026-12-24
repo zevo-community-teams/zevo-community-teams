@@ -2,6 +2,12 @@
 
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
+---
+
+## How to create models using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
+
+---
+
 # They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
 
 # I do not respect any agreement that may have been made, since I did not enter into any agreement with anyone.
