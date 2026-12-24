@@ -16,6 +16,10 @@
 
 <img width="1299" height="349" alt="gionseidertree" src="https://github.com/user-attachments/assets/15957d8c-f4fc-43d9-bb08-cdcc37b5c2dd" />
 
+---
+
+<img width="1299" height="349" alt="gionseiderfour" src="https://github.com/user-attachments/assets/b59d227b-5b4f-49e8-a6ab-3020608e3b94" />
+
 <!--
 **zevo-community-teams/zevo-community-teams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
