@@ -6,6 +6,10 @@
 
 ---
 
+# "Se eu me esquecer de ti, ó Jerusalém" é אִם אֶשְׁכָּחֵךְ יְרוּשָׁלָיִם (Im eshkachech Yerushalayim)
+
+---
+
 <img width="1298" height="359" alt="gionseiderone" src="https://github.com/user-attachments/assets/2133ba5f-1151-4c91-aebe-c609b7761e37" />
 
 ---
