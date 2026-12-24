@@ -8,6 +8,10 @@
 
 ---
 
+#### Zevo Bizu: An inverted pyramid pointing downward favors NATO.
+
+---
+
 ### Long live the democracy forged by crossed weapons...
 
 ---
