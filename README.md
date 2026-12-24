@@ -2,7 +2,13 @@
 
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
-#### The Polycarbonate is actually a type of polymer
+---
+
+#### The Polycarbonate is actually a type of polymer using to replacement for iron and aluminum.
+
+---
+
+<img width="832" height="448" alt="CXsTEFo3" src="https://github.com/user-attachments/assets/fde12037-cb70-4fa7-8a02-5b8ec669e64e" />
 
 ---
 
