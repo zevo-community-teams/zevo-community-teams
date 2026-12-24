@@ -6,18 +6,6 @@
 
 ---
 
-<img width="832" height="448" alt="z27Rhnwe" src="https://github.com/user-attachments/assets/2ccfd6bc-326d-4576-9802-a85f2a2da422" />
-
----
-
-<img width="832" height="448" alt="qH9S8UUr" src="https://github.com/user-attachments/assets/19eafc30-e85e-4a6f-87b0-979204192907" />
-
----
-
-<img width="832" height="448" alt="EjAVI9SB" src="https://github.com/user-attachments/assets/c9469413-09a1-42df-b9a6-f7a5d9c87a8b" />
-
----
-
 <img width="832" height="448" alt="render" src="https://github.com/user-attachments/assets/2a1ac95a-faf4-4500-9032-67206a064bef" />
 
 ---
@@ -50,12 +38,15 @@
 
 ---
 
-# Let’s see who the jerk is. Who’s going to get screwed over in this round?
+<img width="832" height="448" alt="z27Rhnwe" src="https://github.com/user-attachments/assets/2ccfd6bc-326d-4576-9802-a85f2a2da422" />
 
 ---
 
-# They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
+<img width="832" height="448" alt="qH9S8UUr" src="https://github.com/user-attachments/assets/19eafc30-e85e-4a6f-87b0-979204192907" />
 
+---
+
+<img width="832" height="448" alt="EjAVI9SB" src="https://github.com/user-attachments/assets/c9469413-09a1-42df-b9a6-f7a5d9c87a8b" />
 
 ---
 
