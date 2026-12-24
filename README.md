@@ -8,7 +8,9 @@
 
 ---
 
-### The complete version printed using Evolution Wheels on Elastomeric polymer
+### The Zevo Spiking Printed and Laser within Evolution Wheels on Elastomeric polymer
+
+<img width="832" height="448" alt="R0F6CZMu" src="https://github.com/user-attachments/assets/576df584-709e-4c05-abe6-4e347fc0a9be" />
 
 ---
 
