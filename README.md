@@ -4,6 +4,10 @@
 
 ---
 
+### Long live democracy forged by arms
+
+---
+
 ### Zevo Bizu Self Defense: How to create a professional models parts using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
 
 ---
