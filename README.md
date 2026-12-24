@@ -2,11 +2,11 @@
 
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
+# They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
+
 # I do not respect any agreement that has been made, as I have not entered into an agreement with anyone.
 
 # Let’s see who the jerk is. Who’s going to get screwed over in this round?
-
-# They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
 
 ---
 ---
