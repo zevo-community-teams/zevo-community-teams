@@ -10,6 +10,10 @@
 
 ---
 
+<img width="832" height="448" alt="qH9S8UUr" src="https://github.com/user-attachments/assets/19eafc30-e85e-4a6f-87b0-979204192907" />
+
+---
+
 # Let’s see who the jerk is. Who’s going to get screwed over in this round?
 
 ---
