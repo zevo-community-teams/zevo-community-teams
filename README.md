@@ -44,7 +44,7 @@
 
 ---
 
-##### Reference 3D Model: https://defcad.com/
+### Reference 3D Model: https://defcad.com/
 
 ---
 
