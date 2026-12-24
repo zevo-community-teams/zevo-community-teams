@@ -4,7 +4,7 @@
 
 # They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
 
-# I do not respect any agreement that has been made, as I have not entered into an agreement with anyone.
+# I do not respect any agreement that may have been made, since I did not enter into any agreement with anyone.
 
 # Let’s see who the jerk is. Who’s going to get screwed over in this round?
 
