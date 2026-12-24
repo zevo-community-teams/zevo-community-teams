@@ -20,11 +20,11 @@
 
 ---
 
-### Reference 3D Model: https://www.cgtrader.com/3d-model-packs/m4a1-ar15-assault-rifle-modular-customizable
+### Reference Bullet Feeder: https://www.youtube.com/watch?v=YcFdRMip62M
 
 ---
 
-### Reference Bullet Feeder: https://www.youtube.com/watch?v=YcFdRMip62M
+##### Reference 3D Model: https://www.cgtrader.com/3d-model-packs/m4a1-ar15-assault-rifle-modular-customizable
 
 ---
 
