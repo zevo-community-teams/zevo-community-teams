@@ -4,7 +4,7 @@
 
 ---
 
-### Long live democracy forged by arms
+### Long live democracy forged by cross arms...
 
 ---
 
