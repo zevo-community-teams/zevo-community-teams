@@ -2,6 +2,8 @@
 
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
+#### The Polycarbonate is actually a type of polymer
+
 ---
 
 #### Zevo Bizu: The 3D printing becomes a tool for Self Defense Weapons manufacturing
