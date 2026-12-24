@@ -1,4 +1,4 @@
-# Evolutia Techion Corporation – מנכ"ל גיון סיידר זייטה 
+# Evolutia Techion Corporation – מנכ"ל גיון זיידר זייטה 
 
 ---
 
