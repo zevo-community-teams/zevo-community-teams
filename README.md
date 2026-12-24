@@ -2,7 +2,7 @@
 
 ---
 
-# We’ll see who the jerk is. Who’s going to get fucked this round?
+# Let’s see who the jerk is. Who’s going to get screwed over in this round?
 
 ---
 
