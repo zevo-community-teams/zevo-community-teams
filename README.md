@@ -4,7 +4,7 @@
 
 ---
 
-## How to create models using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
+## Zevo Bizu: How to create professional models using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
 
 ---
 
