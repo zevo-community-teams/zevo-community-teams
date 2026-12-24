@@ -8,7 +8,11 @@
 
 ---
 
-### Zevo Bizu Self Defense: How to create a professional models parts using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
+#### Zevo Bizu: The 3D printing becomes a tool for Self Defense Weapons manufacturing
+
+---
+
+#### How to create a professional models parts using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
 
 ---
 
