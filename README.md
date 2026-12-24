@@ -4,7 +4,7 @@
 
 ---
 
-#### The Polycarbonate is actually a type of polymer using to replacement for iron and aluminum.
+#### The Biodegradable polycarbonate is a type of polymer used as a substitute for iron and aluminum.
 
 ---
 
