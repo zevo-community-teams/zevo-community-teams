@@ -12,6 +12,10 @@
 
 ---
 
+<img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer(3)" src="https://github.com/user-attachments/assets/bf9d621c-c469-4796-8a8c-5c6850cecf04" />
+
+---
+
 <img width="832" height="448" alt="KJ9Nv0EZ" src="https://github.com/user-attachments/assets/d48d1147-c8e4-4ce9-8146-2cd991468017" />
 
 ---
