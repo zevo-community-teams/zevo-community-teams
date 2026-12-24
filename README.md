@@ -12,6 +12,10 @@
 
 ---
 
+<img width="3840" height="2160" alt="m4a1-ar15-assault-rifle-modular-customizable-3d-model-368ff264c7" src="https://github.com/user-attachments/assets/0341d1cf-092f-4008-8d4f-7636d81d0854" />
+
+---
+
 ### Reference: https://www.youtube.com/watch?v=79otfFw0tBQ
 
 ---
