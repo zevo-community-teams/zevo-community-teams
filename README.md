@@ -4,6 +4,12 @@
 
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
+# Let’s see who the jerk is. Who’s going to get screwed over in this round?
+
+# They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
+
+---
+---
 ---
 
 <img width="832" height="448" alt="render" src="https://github.com/user-attachments/assets/2a1ac95a-faf4-4500-9032-67206a064bef" />
