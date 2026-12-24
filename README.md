@@ -21,7 +21,7 @@
 ---
 ---
 
-<img width="832" height="448" alt="render" src="https://github.com/user-attachments/assets/2a1ac95a-faf4-4500-9032-67206a064bef" />
+<img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer" src="https://github.com/user-attachments/assets/05d94fd2-37be-4073-8381-666b544b7893" />
 
 ---
 
