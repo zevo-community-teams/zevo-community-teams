@@ -6,6 +6,8 @@
 
 # Anale Zatama, Atlantis - City of Peace, Atlantis™
 
+<img width="832" height="448" alt="Rz4bjM5y" src="https://github.com/user-attachments/assets/b4220ba2-267c-45c5-87b9-dbfb40cdda53" />
+
 <img width="832" height="448" alt="uTRIyPnw" src="https://github.com/user-attachments/assets/67a02006-bb21-4ebb-8310-9f93f71351b5" />
 
 <img width="832" height="448" alt="Ol_63mgB" src="https://github.com/user-attachments/assets/1ea8ec7d-a84a-4e12-bcde-46cca67a8561" />
