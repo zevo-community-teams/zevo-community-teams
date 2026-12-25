@@ -18,7 +18,7 @@
 
 ---
 
-### Long live the democracy forged by crossed rifle and grenade.
+### Long live the democracy forged by crossed rifles and a grenade.
 
 ---
 
