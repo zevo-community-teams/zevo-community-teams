@@ -4,7 +4,9 @@
 
 ---
 
-# Evolutia Techion Atlantis™
+# Evolutia Techion Corporation Atlantis™
+
+<img width="832" height="448" alt="fYYz_z-c" src="https://github.com/user-attachments/assets/f381ad47-f2b5-4a7d-a5b1-a82c50892bc7" />
 
 <img width="832" height="448" alt="AkQKFidg" src="https://github.com/user-attachments/assets/12090a35-e4b6-41dc-810f-3f8e429235b0" />
 
