@@ -1,3 +1,7 @@
+# Anale Zaitamia, Global Earth Federation Country™
+
+<img width="832" height="448" alt="s12XMeiS" src="https://github.com/user-attachments/assets/6072b3fd-c4c1-4459-8fc0-f04414a7bb09" />
+
 # Anale Zatama, Atlantis - City of Peace, Atlantis™
 
 <img width="832" height="448" alt="show" src="https://github.com/user-attachments/assets/dc28899b-881c-44f2-9e9b-184a3431e098" />
