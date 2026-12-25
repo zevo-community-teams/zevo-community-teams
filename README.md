@@ -4,7 +4,9 @@
 
 ---
 
-# Anale Zatamia, Atlantis™
+# Anale Zatama, Atlantis™
+
+<img width="832" height="448" alt="2Z37iaTh" src="https://github.com/user-attachments/assets/453f339f-93d8-42ef-8a77-700e1f96afbd" />
 
 <img width="832" height="448" alt="uTRIyPnw" src="https://github.com/user-attachments/assets/67a02006-bb21-4ebb-8310-9f93f71351b5" />
 
@@ -15,6 +17,8 @@
 <img width="832" height="448" alt="ImU-SEZ4" src="https://github.com/user-attachments/assets/72a161c6-22b4-403d-9ae6-bd3f0edbff2d" />
 
 <img width="832" height="448" alt="cgIiu6U_" src="https://github.com/user-attachments/assets/b432487b-c809-4d1b-bc73-4a2ec5df3017" />
+
+# Anale Zatamia, Atlantis™
 
 <img width="832" height="448" alt="fYYz_z-c" src="https://github.com/user-attachments/assets/f381ad47-f2b5-4a7d-a5b1-a82c50892bc7" />
 
