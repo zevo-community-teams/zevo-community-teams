@@ -1,5 +1,9 @@
 <h3>Deixa eles falar, quando eles começar a virar dindin de grozelha, vamos ver o que vão fazer. AHAHAHA</h3>
 
+# Zandona Beach, Atlantis™
+
+<img width="832" height="448" alt="vHs70HBF" src="https://github.com/user-attachments/assets/bfd9001d-40a0-4905-82e4-d94bfe6c3fe0" />
+
 # Nakata Beach, Atlantis™
 
 <img width="832" height="448" alt="N6MDip7u" src="https://github.com/user-attachments/assets/270f3daf-2fb8-4db4-8c1c-e4c8d81e561c" />
