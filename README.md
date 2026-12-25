@@ -4,6 +4,10 @@
 
 <img width="832" height="448" alt="s12XMeiS" src="https://github.com/user-attachments/assets/6072b3fd-c4c1-4459-8fc0-f04414a7bb09" />
 
+# American Parva Beach, Atlantis™
+
+<img width="832" height="448" alt="KG4X7pbC" src="https://github.com/user-attachments/assets/17504ecf-485d-4799-8961-d8cec37fc535" />
+
 # Natus Olympic Beach, Atlantis™
 
 <img width="832" height="448" alt="VFjR3iem" src="https://github.com/user-attachments/assets/3f0dc5cc-e54f-4e7f-a742-3439c5c85edf" />
