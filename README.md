@@ -4,85 +4,10 @@
 
 ---
 
-# Evolutia Techion Atlantis Corporation™
+# Evolutia Techion Atlantis™
 
 <img width="832" height="448" alt="AkQKFidg" src="https://github.com/user-attachments/assets/12090a35-e4b6-41dc-810f-3f8e429235b0" />
 
----
-
-#### The Biodegradable Evolymer ECO+ without bisphenol A, is used as substitute for iron and aluminum.
-
----
-
-### The Zevo Spiking Printed and Laser within Evolution Wheels on Elastomeric Evolymer
-
-<img width="832" height="448" alt="rLpDOVMV" src="https://github.com/user-attachments/assets/bad8b3ee-4e4b-4499-bfde-6fc44c3b5592" />
-
-<img width="832" height="448" alt="pxPp2gzQ" src="https://github.com/user-attachments/assets/80e59fd3-73ed-4804-9714-e2cf5ff606e0" />
-
-<img width="832" height="448" alt="R0F6CZMu" src="https://github.com/user-attachments/assets/576df584-709e-4c05-abe6-4e347fc0a9be" />
-
----
-
-### Long live the democracy forged by crossed rifles and a grenade.
-
----
-
-#### Zevo Bizu: The 3D printing becomes a Manufacturing Self Defense Weapons
-
----
-
-#### A professional 3D printer used for created models parts, to fabric AR-15 Assault Rifle casting the components using molten aluminum.
-
-<img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer(3)" src="https://github.com/user-attachments/assets/bf9d621c-c469-4796-8a8c-5c6850cecf04" />
-
----
-
-<img width="832" height="448" alt="KJ9Nv0EZ" src="https://github.com/user-attachments/assets/d48d1147-c8e4-4ce9-8146-2cd991468017" />
-
----
-
-<img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer" src="https://github.com/user-attachments/assets/05d94fd2-37be-4073-8381-666b544b7893" />
-
----
-
-<img width="832" height="448" alt="zevooo" src="https://github.com/user-attachments/assets/08d87ff2-29f8-4d5a-84df-c0b3980d8838" />
-
----
-
-<img width="832" height="448" alt="ddd" src="https://github.com/user-attachments/assets/c42d3dab-e22c-4612-8d8a-01dacc247c1d" />
-
----
-
-<img width="832" height="448" alt="zevospinking" src="https://github.com/user-attachments/assets/fdcc42a0-b941-4d23-b0a8-163b25be7646" />
-
----
-
-<img width="832" height="448" alt="aaa" src="https://github.com/user-attachments/assets/cda4678b-3bdd-466c-b5ad-0a7f4bd1b7f9" />
-
----
-
-<img width="832" height="448" alt="0Bf7c-qA" src="https://github.com/user-attachments/assets/0c383f85-ce72-422a-a712-ba9e8b98e105" />
-
----
-
-<img width="832" height="448" alt="8WMfbTVR" src="https://github.com/user-attachments/assets/9419b133-45fc-4991-8814-efeea3317e4f" />
-
----
-
-<img width="832" height="448" alt="mZWu1UIH" src="https://github.com/user-attachments/assets/7e5db65d-610e-493e-8343-d06400a0d0f5" />
-
----
-
-<img width="832" height="448" alt="z27Rhnwe" src="https://github.com/user-attachments/assets/2ccfd6bc-326d-4576-9802-a85f2a2da422" />
-
----
-
-<img width="832" height="448" alt="qH9S8UUr" src="https://github.com/user-attachments/assets/19eafc30-e85e-4a6f-87b0-979204192907" />
-
----
-
-<img width="832" height="448" alt="EjAVI9SB" src="https://github.com/user-attachments/assets/c9469413-09a1-42df-b9a6-f7a5d9c87a8b" />
 
 ---
 
