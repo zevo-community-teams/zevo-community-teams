@@ -1,6 +1,6 @@
 <h3>Deixa eles falar que é kibana artificiais, quando eles começar a virar dindin de grozelha, vamos ver o que vão falar. AHAHAHA</h3>
 
-# I doubt you know who this person was ascended to a higher plane...
+# I doubt you know who this person was ascended to a higher plane ???
 
 <img width="832" height="448" alt="k4jOutDM" src="https://github.com/user-attachments/assets/7cf0bfd0-05ba-4d42-acef-969adebc2414" />
 
