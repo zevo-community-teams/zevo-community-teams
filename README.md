@@ -2,6 +2,8 @@
 
 # I doubt you know who this person was ascended to a higher plane, now in Anale Zatama, Atlantis ???
 
+<img width="832" height="448" alt="felStEXJ" src="https://github.com/user-attachments/assets/e8b9e87b-908e-4259-96eb-ff540be011f3" />
+
 <img width="832" height="448" alt="7tHXZ9_l" src="https://github.com/user-attachments/assets/db649381-efe2-4d5e-a7a0-f4860f7b5cea" />
 
 <img width="832" height="448" alt="wXVaSVZC" src="https://github.com/user-attachments/assets/8f0e6b78-8d3f-4119-b07f-1e50e4bf81ca" />
