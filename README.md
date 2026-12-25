@@ -6,6 +6,8 @@
 
 # Anale Zatamia, Atlantis™
 
+<img width="832" height="448" alt="uTRIyPnw" src="https://github.com/user-attachments/assets/67a02006-bb21-4ebb-8310-9f93f71351b5" />
+
 <img width="832" height="448" alt="Ol_63mgB" src="https://github.com/user-attachments/assets/1ea8ec7d-a84a-4e12-bcde-46cca67a8561" />
 
 <img width="832" height="448" alt="AkQKFidg" src="https://github.com/user-attachments/assets/12090a35-e4b6-41dc-810f-3f8e429235b0" />
