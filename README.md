@@ -4,7 +4,7 @@
 
 ---
 
-#### The Biodegradable polycarbonate is a type of polymer used as a substitute for iron and aluminum.
+#### The Biodegradable Evolymer ECO+ without bisphenol A, is used as substitute for iron and aluminum.
 
 ---
 
