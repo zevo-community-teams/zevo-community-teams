@@ -1,3 +1,9 @@
+<h3>Deixa eles falar, quando eles começar a virar dindin de grozelha, vamos ver o que vão fazer. AHAHAHA</h3>
+
+# Zaiama Beach, Atlantis™
+
+<img width="832" height="448" alt="LCtK8TT8" src="https://github.com/user-attachments/assets/136c055b-f95d-4e85-994a-153a5c7fba66" />
+
 # Anale Zaitamia, Global Earth Federation Country™
 
 <img width="832" height="448" alt="s12XMeiS" src="https://github.com/user-attachments/assets/6072b3fd-c4c1-4459-8fc0-f04414a7bb09" />
