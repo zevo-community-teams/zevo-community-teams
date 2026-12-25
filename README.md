@@ -18,15 +18,15 @@
 
 ---
 
-#### Zevo Bizu: The 3D printing becomes a Manufacturing Self Defense Weapons
-
----
-
 ### Long live the democracy forged by crossed weapons...
 
 ---
 
-#### A professional 3D printer used for created models parts, to fabric assault rifle casting the components using molten aluminum.
+#### Zevo Bizu: The 3D printing becomes a Manufacturing Self Defense Weapons
+
+---
+
+#### A professional 3D printer used for created models parts, to fabric AR-15 Assault Rifle casting the components using molten aluminum.
 
 <img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer(3)" src="https://github.com/user-attachments/assets/bf9d621c-c469-4796-8a8c-5c6850cecf04" />
 
