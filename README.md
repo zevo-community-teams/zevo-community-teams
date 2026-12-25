@@ -1,4 +1,4 @@
-<h3>Deixa eles falar, quando eles começar a virar dindin de grozelha, vamos ver o que vão fazer. AHAHAHA</h3>
+<h3>Deixa eles falar que é kibana artificiais, quando eles começar a virar dindin de grozelha, vamos ver o que vão fazer. AHAHAHA</h3>
 
 # Anale Zaitamia, Global Earth Federation Country™
 
