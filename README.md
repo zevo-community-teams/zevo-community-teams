@@ -30,37 +30,7 @@
 
 ---
 
-#### How to create a professional models parts using a 3D printer, for assault rifle parts in order to cast the components using molten aluminum.
-
----
-
-<img width="3840" height="2160" alt="m4a1-ar15-assault-rifle-modular-customizable-3d-model-368ff264c7" src="https://github.com/user-attachments/assets/0341d1cf-092f-4008-8d4f-7636d81d0854" />
-
----
-
-#### I 3D-Printed a Glock to See How Far Homemade Guns Have Come
-
----
-
-<h3>https://www.youtube.com/watch?v=C4dBuPJ9p7A</h3>
-
----
-
-### Reference 3D Casting: https://www.youtube.com/watch?v=79otfFw0tBQ
-
----
-
-### Reference 3D Bullet Feeder: https://www.youtube.com/watch?v=YcFdRMip62M
-
----
-
-### Reference 3D Bullet Casting: https://www.youtube.com/watch?v=s8X0ITquTYQ
-
----
-
-### Reference 3D Model: https://defcad.com/
-
----
+#### A professional models parts using a 3D printer, fabric assault rifle parts in order to cast the components using molten aluminum.
 
 <img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer(3)" src="https://github.com/user-attachments/assets/bf9d621c-c469-4796-8a8c-5c6850cecf04" />
 
@@ -71,14 +41,6 @@
 ---
 
 <img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer" src="https://github.com/user-attachments/assets/05d94fd2-37be-4073-8381-666b544b7893" />
-
----
-
-# They’ve forgotten about the firepower of the Dava Defense Forces that I have at my disposal.
-
-# I do not respect any agreement that may have been made, since I did not enter into any agreement with anyone.
-
-# Let’s see who the jerk is. Who’s going to get screwed over in this round?
 
 ---
 
