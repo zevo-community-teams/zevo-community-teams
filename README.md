@@ -4,6 +4,10 @@
 
 <img width="832" height="448" alt="s12XMeiS" src="https://github.com/user-attachments/assets/6072b3fd-c4c1-4459-8fc0-f04414a7bb09" />
 
+# Vladimis Beach, Atlantis™
+
+<img width="832" height="448" alt="kFzdED57" src="https://github.com/user-attachments/assets/268c1f73-983c-4a16-bc8f-80e2ac4c4e7c" />
+
 # Nabaia Beach, Atlantis™
 
 <img width="832" height="448" alt="L3fLIEyQ" src="https://github.com/user-attachments/assets/28b73cf6-d4ca-466c-b4b1-1b77d4b94359" />
