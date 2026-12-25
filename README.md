@@ -1,6 +1,6 @@
 <h3>Deixa eles falar que é kibana artificiais, quando eles começar a virar dindin de groselha, vamos ver o que eles vão falar. AHAHAHA</h3>
 
-# I doubt you know who this person was ascended to a higher plane, now in Anale Zaitama, Atlantis ???
+# I doubt you know who this person was ascended to a higher plane, now in Anale Zatama, Atlantis ???
 
 <img width="832" height="448" alt="nBAGCiEp" src="https://github.com/user-attachments/assets/94cca84f-8ae2-47e9-9ea7-50d09e5468a7" />
 
