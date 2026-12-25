@@ -1,9 +1,3 @@
-# Evolutia Techion Corporation™ – מנכ"ל זיון זיידר זייטה 
-
-<img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
-
----
-
 # Anale Zatama, Atlantis - City of Peace, Atlantis™
 
 <img width="832" height="448" alt="show" src="https://github.com/user-attachments/assets/dc28899b-881c-44f2-9e9b-184a3431e098" />
@@ -26,7 +20,9 @@
 
 ---
 
-# עיר דוד בירושלים
+# Evolutia Techion Corporation™ – מנכ"ל זיון זיידר זייטה - עיר דוד בירושלים
+
+<img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
 ---
 
