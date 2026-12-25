@@ -18,11 +18,7 @@
 
 ---
 
-#### Zevo Bizu: The 3D printing becomes a tool for Self Defense Weapons manufacturing
-
----
-
-#### Zevo Bizu: An inverted pyramid pointing downward favors NATO.
+#### Zevo Bizu: The 3D printing becomes a Manufacturing Self Defense Weapons
 
 ---
 
@@ -30,7 +26,7 @@
 
 ---
 
-#### A professional models parts using a 3D printer, fabric assault rifle parts in order to cast the components using molten aluminum.
+#### A professional 3D printer used for created models parts, to fabric assault rifle casting the components using molten aluminum.
 
 <img width="832" height="448" alt="render-a-professional-models-parts-using-a-3d-printer(3)" src="https://github.com/user-attachments/assets/bf9d621c-c469-4796-8a8c-5c6850cecf04" />
 
