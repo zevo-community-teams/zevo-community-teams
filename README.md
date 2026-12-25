@@ -1,5 +1,9 @@
 <h3>Deixa eles falar, quando eles começar a virar dindin de grozelha, vamos ver o que vão fazer. AHAHAHA</h3>
 
+# Nakaima Beach, Atlantis™
+
+<img width="832" height="448" alt="f2HLdMDe" src="https://github.com/user-attachments/assets/0b45755c-a209-42ee-9e57-67754717361f" />
+
 # Zaiama Beach, Atlantis™
 
 <img width="832" height="448" alt="LCtK8TT8" src="https://github.com/user-attachments/assets/136c055b-f95d-4e85-994a-153a5c7fba66" />
