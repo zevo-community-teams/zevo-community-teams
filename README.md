@@ -8,6 +8,8 @@
 
 <img width="832" height="448" alt="VFjR3iem" src="https://github.com/user-attachments/assets/3f0dc5cc-e54f-4e7f-a742-3439c5c85edf" />
 
+<img width="832" height="448" alt="DxGNl0u4" src="https://github.com/user-attachments/assets/023cc793-ef33-4ebe-9c8b-9c342bad5133" />
+
 # Vladimis Beach, Atlantis™
 
 <img width="832" height="448" alt="kFzdED57" src="https://github.com/user-attachments/assets/268c1f73-983c-4a16-bc8f-80e2ac4c4e7c" />
