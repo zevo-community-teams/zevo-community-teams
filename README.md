@@ -1,4 +1,4 @@
-<h3>Deixa eles falar que é kibana artificiais, quando eles começar a virar dindin de grozelha, vamos ver o que vão falar. AHAHAHA</h3>
+<h3>Deixa eles falar que é kibana artificiais, quando eles começar a virar dindin de groselha, vamos ver o que eles vão falar. AHAHAHA</h3>
 
 # I doubt you know who this person was ascended to a higher plane ???
 
