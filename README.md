@@ -10,11 +10,11 @@
 
 ---
 
-### What is the music Lombardini???
+### What is the music Lombardini ???
 
 ## Modern Talking - Cheri Cheri Lady (Official Video) 
 
-<h3>https://youtu.be/eNvUS-6PTbs?list=OLAK5uy_k7PWZC4-fs1vMgVUuZ4AjTaB06lmYhGUQ</h3>
+<h3>https://www.youtube.com/watch?v=eNvUS-6PTbs</h3>
 
 ---
 
