@@ -4,6 +4,10 @@
 
 ---
 
+#### The Cognitive Games on The Spiking Visual Studio in DSPL™
+
+<img width="832" height="448" alt="xGiaK4lU" src="https://github.com/user-attachments/assets/159d688a-2e0b-4366-bcca-04e0b97351ba" />
+
 #### The Commercial CS-RTOS and CS-RTHS on The Davada Semantic Programming Language (DSPL™)
 
 <img width="832" height="448" alt="L9651ip-" src="https://github.com/user-attachments/assets/64f1f4a8-5d1c-49dc-9734-3b2f23d4f851" />
