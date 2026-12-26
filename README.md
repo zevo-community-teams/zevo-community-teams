@@ -4,17 +4,17 @@
 
 ---
 
+#### Spiking in monte carlo monaco
+
+<img width="832" height="448" alt="9uE47CGB" src="https://github.com/user-attachments/assets/8c3349c6-e245-44f5-a573-dd5f416fac45" />
+
+---
+
 ### What is the music Lombardini???
 
 ## Modern Talking - Cheri Cheri Lady (Official Video) 
 
 <h3>https://youtu.be/eNvUS-6PTbs?list=OLAK5uy_k7PWZC4-fs1vMgVUuZ4AjTaB06lmYhGUQ</h3>
-
----
-
-#### Spiking in monte carlo monaco
-
-<img width="832" height="448" alt="9uE47CGB" src="https://github.com/user-attachments/assets/8c3349c6-e245-44f5-a573-dd5f416fac45" />
 
 ---
 
