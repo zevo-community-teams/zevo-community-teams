@@ -4,7 +4,9 @@
 
 ---
 
-#### The Cognitive Games on The Spiking Visual Studio in DSPL™
+#### The Cognitive Spiking Games on The Cognitive Spiking Visual Studio in DSPL™
+
+<img width="832" height="448" alt="DDEpMg46" src="https://github.com/user-attachments/assets/2fc0b6da-67ef-41f1-8ad8-860b397ba361" />
 
 <img width="832" height="448" alt="TmZqszY9" src="https://github.com/user-attachments/assets/1923cb1c-1fa9-4a34-beb6-6b8418390b0c" />
 
