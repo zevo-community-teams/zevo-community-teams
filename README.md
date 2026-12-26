@@ -4,7 +4,7 @@
 
 ---
 
-#### Cognitive Spiking Super Truck Competition™ 
+#### Cognitive Spiking Autonomous Super Truck Competition™ 
 
 <img width="832" height="448" alt="uaV5o6XH" src="https://github.com/user-attachments/assets/207aa2ae-e574-4fc1-be42-18ade084ba26" />
 
