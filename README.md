@@ -1,14 +1,12 @@
-# Anale Zaitamia, Global Earth Federation Country™
-
-<img width="832" height="448" alt="s12XMeiS" src="https://github.com/user-attachments/assets/6072b3fd-c4c1-4459-8fc0-f04414a7bb09" />
-
----
-
 ### Evolutia Techion Corporation™ – מנכ"ל זיון זיידר זייטה - עיר דוד בירושלים
 
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
 ---
+
+#### The Commercial CS-RTOS and CS-RTHS on The D Semantic Programming Language
+
+<img width="832" height="448" alt="wkt7C-Zs" src="https://github.com/user-attachments/assets/afb6255c-66eb-4e5c-af72-0756f130c3ab" />
 
 #### The Spiking PPA Academic Protoboard supports biological brain emulation in an open-circuit looping.
 
