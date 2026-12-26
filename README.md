@@ -2,8 +2,14 @@
 
 <img width="832" height="448" alt="Dm9udhTm" src="https://github.com/user-attachments/assets/ee694417-7690-49c9-a4ad-e54581d9ce8e" />
 
+## Pq tudo ate agora e prototipo, pq estou esperando eles jogar a carta deles - AKAKAKA
 
-### The Cognitive Spiking FGA Protoboard 
+
+### The Cognitive Spiking FGA Protoboard Basys 2
+
+---
+
+<img width="832" height="448" alt="BzkJ6Hua" src="https://github.com/user-attachments/assets/6421d2f8-67c0-48bb-8cf7-f28fb7399f20" />
 
 ---
 
