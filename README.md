@@ -6,6 +6,14 @@
 
 #### The Cognitive Spiking Games on The Cognitive Spiking Visual Studio in CSPL™
 
+<img width="832" height="448" alt="5Q6KPT62" src="https://github.com/user-attachments/assets/b4f4b0fc-f199-468b-8e4c-6e582014410f" />
+
+<img width="832" height="448" alt="TmZqszY9" src="https://github.com/user-attachments/assets/1923cb1c-1fa9-4a34-beb6-6b8418390b0c" />
+
+<img width="832" height="448" alt="xGiaK4lU" src="https://github.com/user-attachments/assets/159d688a-2e0b-4366-bcca-04e0b97351ba" />
+
+---
+
 <img width="832" height="448" alt="CrbdcTKn" src="https://github.com/user-attachments/assets/1f8517ef-5b94-4f43-8afc-1bc08f62555a" />
 
 <img width="832" height="448" alt="e4lzj58d" src="https://github.com/user-attachments/assets/94e771eb-c36a-4b98-b978-d62734f4d024" />
@@ -14,11 +22,7 @@
 
 <img width="832" height="448" alt="DDEpMg46" src="https://github.com/user-attachments/assets/2fc0b6da-67ef-41f1-8ad8-860b397ba361" />
 
-<img width="832" height="448" alt="TmZqszY9" src="https://github.com/user-attachments/assets/1923cb1c-1fa9-4a34-beb6-6b8418390b0c" />
-
-<img width="832" height="448" alt="xGiaK4lU" src="https://github.com/user-attachments/assets/159d688a-2e0b-4366-bcca-04e0b97351ba" />
-
-#### The Commercial CS-RTOS and CS-RTHS on The Davada Semantic Programming Language (DSPL™)
+#### The Commercial CS-RTOS and CS-RTHS on The Cognitive Semantic Programming Language (CSPL™)
 
 <img width="832" height="448" alt="L9651ip-" src="https://github.com/user-attachments/assets/64f1f4a8-5d1c-49dc-9734-3b2f23d4f851" />
 
