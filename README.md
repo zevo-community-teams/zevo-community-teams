@@ -6,6 +6,8 @@
 
 #### Cognitive Spiking Autonomous Super Truck Competition™ 
 
+<img width="832" height="448" alt="aM-68-nw" src="https://github.com/user-attachments/assets/b6e4f978-0490-4e41-a49b-d59896e1f3d3" />
+
 <img width="832" height="448" alt="uaV5o6XH" src="https://github.com/user-attachments/assets/207aa2ae-e574-4fc1-be42-18ade084ba26" />
 
 ---
