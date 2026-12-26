@@ -6,6 +6,8 @@
 
 #### The Cognitive Spiking Hardware and Software Prototype™
 
+<img width="832" height="448" alt="A0bS3Hdf" src="https://github.com/user-attachments/assets/31522efe-73b9-48c1-9a41-fa582f009420" />
+
 <img width="832" height="448" alt="R3b6JbZc" src="https://github.com/user-attachments/assets/d91b750d-0c57-4634-ac27-081c1c22b6ea" />
 
 ---
