@@ -14,6 +14,8 @@
 
 ## The Play boy music voando do fogo do Diabo
 
+## GIGI D'AGOSTINO - L'AMOUR TOUJOURS ( OFFICIAL VIDEO )
+
 <h3>https://www.youtube.com/watch?v=w15oWDh02K4</h3>
 
 ## Modern Talking - Cheri Cheri Lady (Official Video) 
