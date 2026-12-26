@@ -10,6 +10,12 @@
 
 ---
 
+### Spiking PPA Protoboard Student 2 - Equivalent FPGA Open Circuit Loop
+
+<img width="832" height="448" alt="49L-YNWq" src="https://github.com/user-attachments/assets/93982750-94dc-4a65-b9a7-c0a8bf02347f" />
+
+---
+
 #### אִם אֶשְׁכָּחֵךְ יְרוּשָׁלָיִם תִּשְׁכַּח יְמִינִי תִּדְבַּק לְשׁוֹנִי לְחִכִּי אִם לֹא אֶזְכְּרֵכִי אִם לֹא אַעֲלֶה אֶת יְרוּשָׁלַיִם עַל רֹאשׁ שִׂמְחָתִי:
 
 ---
