@@ -10,7 +10,7 @@
 
 ---
 
-#### The Spiking PPA Protoboard Student 2, Supports Biological Brain Emulation in Open Circuit Looping.
+#### The Spiking PPA Academic Protoboard supports biological brain emulation in an open-circuit looping.
 
 <img width="832" height="448" alt="49L-YNWq" src="https://github.com/user-attachments/assets/93982750-94dc-4a65-b9a7-c0a8bf02347f" />
 
