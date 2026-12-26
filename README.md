@@ -4,6 +4,14 @@
 
 ---
 
+---
+
+#### Spiking in monte carlo monaco
+
+<img width="832" height="448" alt="9uE47CGB" src="https://github.com/user-attachments/assets/8c3349c6-e245-44f5-a573-dd5f416fac45" />
+
+---
+
 #### Cognitive Spiking Autonomous Super Truck Competition™ 
 
 <img width="832" height="448" alt="aM-68-nw" src="https://github.com/user-attachments/assets/b6e4f978-0490-4e41-a49b-d59896e1f3d3" />
