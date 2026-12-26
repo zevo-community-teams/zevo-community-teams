@@ -4,6 +4,10 @@
 
 ---
 
+#### The Cognitive Spiking Arpanet Surfing™
+
+<img width="832" height="448" alt="rZrf84QF" src="https://github.com/user-attachments/assets/bc37950b-36af-48bc-b0bf-9caad7dc19cf" />
+
 #### The Cognitive Spiking Hardware and Software Prototype™
 
 <img width="832" height="448" alt="BdEfKN1W" src="https://github.com/user-attachments/assets/bfc16317-9c71-4963-a065-f10163ee54ff" />
