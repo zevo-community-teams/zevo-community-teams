@@ -18,9 +18,9 @@
 
 <h3>https://www.youtube.com/watch?v=w15oWDh02K4</h3>
 
-## Modern Talking - Cheri Cheri Lady (Official Video) 
+##  Magic Box - If You... [Official Video]  
 
-<h3>https://www.youtube.com/watch?v=eNvUS-6PTbs</h3>
+<h3>https://www.youtube.com/watch?v=mN9ZEQfJuO8</h3>
 
 ---
 
