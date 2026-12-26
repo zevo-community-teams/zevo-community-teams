@@ -8,6 +8,8 @@
 
 <img width="832" height="448" alt="QY3_omDT" src="https://github.com/user-attachments/assets/18204199-2f7b-4663-88e0-cb21d0a005b1" />
 
+<img width="832" height="448" alt="tuMHwyo5" src="https://github.com/user-attachments/assets/514e1c66-1752-4868-a339-48752b856beb" />
+
 <img width="832" height="448" alt="wkt7C-Zs" src="https://github.com/user-attachments/assets/afb6255c-66eb-4e5c-af72-0756f130c3ab" />
 
 #### The Commercial Spiking PPA Academic Protoboard supports biological brain emulation in an open-circuit looping™.
