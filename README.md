@@ -4,6 +4,12 @@
 
 ---
 
+#### The Cognitive Spiking Hardware and Software Prototype™
+
+<img width="832" height="448" alt="R3b6JbZc" src="https://github.com/user-attachments/assets/d91b750d-0c57-4634-ac27-081c1c22b6ea" />
+
+---
+
 #### The Cognitive Spiking Games on The Cognitive Spiking Visual Studio in CSPL™
 
 <img width="832" height="448" alt="berGLr8E" src="https://github.com/user-attachments/assets/f234cc01-737f-4dfe-bbb1-1802c224e6f2" />
