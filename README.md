@@ -4,6 +4,12 @@
 
 ---
 
+#### The Cognitive Spiking Real Time Operation System™ - Baremetal Hardware Scanner and Baremetal Virtualization Scanner
+
+<img width="4080" height="3060" alt="2026" src="https://github.com/user-attachments/assets/7ce6ddd7-04b2-4859-b932-ac83a5a3acaf" />
+
+---
+
 #### The Cognitive Spiking Arpanet Surfing™
 
 <img width="832" height="448" alt="rrX9CxhF" src="https://github.com/user-attachments/assets/1158e6b6-f698-4658-ba61-c366cbbc3531" />
