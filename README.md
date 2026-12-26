@@ -12,7 +12,7 @@
 
 ### What is the music Lombardini ???
 
-## Gion Sheider Dede - Jumper all fires of diablo
+## Gion Sheider Dede - Jumper all fires of diablo - Eh bom o JC Crispin comecar agir, pq ja anda ruim pra karaia - akakaka
 
 ## Lasgo - Something (OFFICIAL VIDEO) 
 
