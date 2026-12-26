@@ -6,13 +6,17 @@
 
 #### The Commercial CS-RTOS and CS-RTHS on The Davada Semantic Programming Language (DSPL™)
 
+<img width="832" height="448" alt="L9651ip-" src="https://github.com/user-attachments/assets/64f1f4a8-5d1c-49dc-9734-3b2f23d4f851" />
+
+<img width="832" height="448" alt="wkt7C-Zs" src="https://github.com/user-attachments/assets/afb6255c-66eb-4e5c-af72-0756f130c3ab" />
+
+---
+
 <img width="832" height="448" alt="_mCSa65O" src="https://github.com/user-attachments/assets/0e9417c7-dc7d-4672-9e12-5dcb28fdece0" />
 
 <img width="832" height="448" alt="QY3_omDT" src="https://github.com/user-attachments/assets/18204199-2f7b-4663-88e0-cb21d0a005b1" />
 
 <img width="832" height="448" alt="tuMHwyo5" src="https://github.com/user-attachments/assets/514e1c66-1752-4868-a339-48752b856beb" />
-
-<img width="832" height="448" alt="wkt7C-Zs" src="https://github.com/user-attachments/assets/afb6255c-66eb-4e5c-af72-0756f130c3ab" />
 
 #### The Commercial Spiking PPA Academic Protoboard supports biological brain emulation in an open-circuit looping™.
 
