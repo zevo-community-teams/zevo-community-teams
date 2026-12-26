@@ -6,6 +6,8 @@
 
 #### The Cognitive Spiking Arpanet Surfing™
 
+<img width="832" height="448" alt="rrX9CxhF" src="https://github.com/user-attachments/assets/1158e6b6-f698-4658-ba61-c366cbbc3531" />
+
 <img width="832" height="448" alt="IOGxxE75" src="https://github.com/user-attachments/assets/4138c2e9-58a6-42e6-a589-50c7b6e97bf4" />
 
 <img width="832" height="448" alt="6DgyGL0v" src="https://github.com/user-attachments/assets/ae3c6c32-8ff2-4c97-a3be-20d1423f99ae" />
