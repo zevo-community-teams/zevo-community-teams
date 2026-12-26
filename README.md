@@ -6,6 +6,8 @@
 
 #### The Cognitive Spiking Games on The Cognitive Spiking Visual Studio in CSPL™
 
+<img width="832" height="448" alt="CrbdcTKn" src="https://github.com/user-attachments/assets/1f8517ef-5b94-4f43-8afc-1bc08f62555a" />
+
 <img width="832" height="448" alt="e4lzj58d" src="https://github.com/user-attachments/assets/94e771eb-c36a-4b98-b978-d62734f4d024" />
 
 <img width="832" height="448" alt="Y7Q5tx_a" src="https://github.com/user-attachments/assets/b5f0f7aa-5300-4b2c-90ec-3f081866c3de" />
